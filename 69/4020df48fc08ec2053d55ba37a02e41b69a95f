@@ -1,0 +1,23 @@
+public/favicon.svg
+  s_7cb232349c6b20::t_59f5729981f098 1-7
+resources/views/app.html
+  s_7cb232349c6b20::t_59f5729981f098 5
+assets/branding/logo-hawse/brand-presentation.pdf
+  s_7cb232349c6b20::t_87263895fffa59 1-341
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "694020df48fc08ec2053d55ba37a02e41b69a95f",
+  "prompts": {},
+  "sessions": {
+    "s_7cb232349c6b20": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a24cc1-ba2d-7d81-be02-d53355275b9e",
+        "model": "gpt-6.1-terra"
+      },
+      "human_author": "Mahmoud <mahmoudnjoya99@gmail.com>"
+    }
+  }
+}
