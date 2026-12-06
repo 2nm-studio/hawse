@@ -1,0 +1,241 @@
+AGENTS.md
+  s_9c6df9bafc0693::t_1c4a7adb63ec1b 1-72
+backlog/config.yml
+  s_9c6df9bafc0693::t_12e1b925996218 1-16
+"backlog/milestones/m-0 - architecture.md"
+  s_9c6df9bafc0693::t_daf3115ead983e 1-8
+"backlog/milestones/m-1 - socle.md"
+  s_9c6df9bafc0693::t_39250b17ae700b 1-8
+"backlog/milestones/m-2 - explorateur.md"
+  s_9c6df9bafc0693::t_dd89c693dcbf49 1-8
+"backlog/milestones/m-3 - oci-et-gouvernance.md"
+  s_9c6df9bafc0693::t_675f621f352f6c 1-8
+"backlog/milestones/m-4 - mcp-et-copilote.md"
+  s_9c6df9bafc0693::t_4b00d689448838 1-8
+"backlog/milestones/m-5 - découpage-et-schéma.md"
+  s_9c6df9bafc0693::t_641c142835a0d9 1-8
+"backlog/tasks/task-1 - Documenter-le-vocabulaire-sans-créer-de-tables.md"
+  s_9c6df9bafc0693::t_975d9ae166c185 1-20
+"backlog/tasks/task-17 - Notifications-Distribution.md"
+  s_9c6df9bafc0693::t_4919792f59d198 1-18
+"backlog/tasks/task-18 - Testeur-de-glob-et-jeton-CI.md"
+  s_9c6df9bafc0693::t_93265423027768 1-19
+"backlog/tasks/task-19 - Tool-MCP-inspecter-un-tag.md"
+  s_9c6df9bafc0693::t_120d6f43387300 1-19
+"backlog/tasks/task-2 - Écrire-la-topologie-déclarée-et-la-distinguer-du-vérifié.md"
+  s_9c6df9bafc0693::t_38d383dd903129 1-20
+"backlog/tasks/task-20 - Tiroir-copilote.md"
+  s_9c6df9bafc0693::t_233bcab352a3ed 1-19
+"backlog/tasks/task-21 - Action-lire-un-manifeste-derrière-un-trait.md"
+  s_9c6df9bafc0693::t_339925d3f93c4c 1-20
+"backlog/tasks/task-22 - Page-et-tool-appellent-la-même-action.md"
+  s_9c6df9bafc0693::t_87a4254741b0d4 1-18
+"backlog/tasks/task-23 - Choisir-la-variante-dACL-avant-toute-migration.md"
+  s_9c6df9bafc0693::t_7eaefda9f5bec1 1-19
+bun.lock
+  s_9c6df9bafc0693::t_543f928e445100 1-608
+links.txt
+  s_9c6df9bafc0693::t_0e7cf72bc5d297 1-27
+plans/hawse/00-master-architecture.plan.md
+  s_9c6df9bafc0693::t_15f9162c56eff6 1-58
+plans/hawse/01-slice-foundation-core.plan.md
+  s_9c6df9bafc0693::t_ad5d796acd76c4 1-81
+plans/hawse/02-slice-registry-explorer-ux.plan.md
+  s_9c6df9bafc0693::t_74a8e7bfc4468f 1-38
+plans/hawse/03-slice-oci-deep-inspection-governance.plan.md
+  s_9c6df9bafc0693::t_cd30089ddc10ec 1-49
+plans/hawse/04-slice-ai-native-mcp.plan.md
+  s_9c6df9bafc0693::t_cd585491e149cd 1-44
+plans/hawse/05-slice-architecture.plan.md
+  s_9c6df9bafc0693::t_2773178838147d 1-59
+plans/hawse/README.md
+  s_9c6df9bafc0693::t_fc8eb6fda7a51d 1-17
+plans/hawse/links.txt
+  s_9c6df9bafc0693::t_010a73421cc176 1-27
+plans/legacy/00-master-architecture.plan.md
+  s_9c6df9bafc0693::t_c4d5c448c28809 1-161
+plans/legacy/01-slice-foundation-core.plan.md
+  s_9c6df9bafc0693::t_80a812eeafa581 1-358
+plans/legacy/02-slice-registry-explorer-ux.plan.md
+  s_9c6df9bafc0693::t_be91b790cc3067 1-241
+plans/legacy/03-slice-oci-deep-inspection-governance.plan.md
+  s_9c6df9bafc0693::t_3870fd1efd188a 1-189
+plans/legacy/04-slice-ai-native-fastmcp.plan.md
+  s_9c6df9bafc0693::t_302854bd4b8233 1-353
+plans/legacy/05-slice-hexagonal-architecture.plan.md
+  s_9c6df9bafc0693::t_6d032e6b1f8077 1-435
+plans/legacy/modernization.plan.md
+  s_9c6df9bafc0693::t_06b6f2709aec9d 1-684
+.agents/skills/auth-and-authorization/SKILL.md
+  s_9c6df9bafc0693::t_f7ef762d3dbb09 1-45
+.agents/skills/database-and-models/SKILL.md
+  s_9c6df9bafc0693::t_c6bf84bf5432e2 1-71
+.agents/skills/inertia-frontend/SKILL.md
+  s_9c6df9bafc0693::t_3ddd9d09773d27 1-47
+.agents/skills/queues-and-workflows/SKILL.md
+  s_9c6df9bafc0693::t_35d921e9df6715 1-48
+.agents/skills/testing-laravel-rust-apps/SKILL.md
+  s_9c6df9bafc0693::t_0b768758e9df85 1-147
+.agents/skills/upgrading-laravel-rust/SKILL.md
+  s_9c6df9bafc0693::t_2e03872de57c42 1-88
+.agents/skills/validation-and-input/SKILL.md
+  s_9c6df9bafc0693::t_b5eacc904e03dd 1-51
+.agents/skills/writing-laravel-rust-apps/SKILL.md
+  s_9c6df9bafc0693::t_b680156dec3110 1-181
+.agents/skills/writing-laravel-rust-apps/scripts/docs-path.sh
+  s_9c6df9bafc0693::t_1a7e1c156e1efd 1-16
+.cargo/config.toml
+  s_9c6df9bafc0693::t_765a0bd37129f6 1-4
+.env.example
+  s_9c6df9bafc0693::t_28067a34c78bf3 1-80
+.gitattributes
+  s_9c6df9bafc0693::t_aa519872fbf533 1-6
+.github/workflows/ci.yml
+  s_9c6df9bafc0693::t_843326f78e719e 1-79
+.gitignore
+  s_9c6df9bafc0693::t_9175caadcd58ad 1-17
+CLAUDE.md
+  s_9c6df9bafc0693::t_834db1090753f1 1
+Cargo.lock
+  s_9c6df9bafc0693::t_fd3ffbe67362f8 1-4972
+Cargo.toml
+  s_9c6df9bafc0693::t_1bbe6653219f1c 1-26
+LICENSE.md
+  s_9c6df9bafc0693::t_47b471db1a8430 1-22
+README.md
+  s_9c6df9bafc0693::t_93852804003e49 1-34
+"backlog/tasks/task-10 - Garder-les-secrets-hors-de-Git.md"
+  s_9c6df9bafc0693::t_6ec970d810edde 1-19
+"backlog/tasks/task-11 - Palette-de-commandes.md"
+  s_9c6df9bafc0693::t_60a79986e883f5 1-18
+"backlog/tasks/task-12 - Catalogue-cartes-et-tableau.md"
+  s_9c6df9bafc0693::t_8c26f430292dfe 1-19
+"backlog/tasks/task-13 - Extrait-docker-pull.md"
+  s_9c6df9bafc0693::t_1a5203639c334f 1-18
+"backlog/tasks/task-14 - Page-dépôt.md"
+  s_9c6df9bafc0693::t_9fbd9c21d03d2b 1-19
+"backlog/tasks/task-15 - Lire-un-catalogue-v2-et-un-catalogue-v3.md"
+  s_9c6df9bafc0693::t_d937300f0d3f87 1-18
+"backlog/tasks/task-16 - Tag-multi-arch-et-referrers.md"
+  s_9c6df9bafc0693::t_a11d816b436469 1-19
+"backlog/tasks/task-3 - Passer-le-frontend-sous-Bun.md"
+  s_9c6df9bafc0693::t_d7b4789ee2c490 1-26
+"backlog/tasks/task-4 - Connexion-par-mot-de-passe.md"
+  s_9c6df9bafc0693::t_0ccf2dcd03e7ec 1-20
+"backlog/tasks/task-5 - Lien-magique-par-e-mail.md"
+  s_9c6df9bafc0693::t_57d5a31446b143 1-19
+"backlog/tasks/task-6 - Code-à-usage-unique-par-e-mail.md"
+  s_9c6df9bafc0693::t_a44c0dbeaf0f0d 1-20
+"backlog/tasks/task-7 - Connexion-Google.md"
+  s_9c6df9bafc0693::t_1c59fb129d81e2 1-20
+"backlog/tasks/task-8 - Écrans-Fluid-en-Base-UI.md"
+  s_9c6df9bafc0693::t_88dd5e7611bda0 1-21
+"backlog/tasks/task-9 - Dockerfile-pour-un-build-distant.md"
+  s_9c6df9bafc0693::t_cdf2fd644c50d3 1-20
+build.rs
+  s_9c6df9bafc0693::t_f55bf07b38ecd1 1-4
+database/migrations/0001_01_01_000000_create_users_table.rs
+  s_9c6df9bafc0693::t_67542c62d65dbe 1-26
+database/migrations/0001_01_01_000001_create_cache_table.rs
+  s_9c6df9bafc0693::t_bfee7655fd7032 1
+database/migrations/0001_01_01_000002_create_jobs_table.rs
+  s_9c6df9bafc0693::t_339797f889199f 1
+database/seeders/mod.rs
+  s_9c6df9bafc0693::t_f842a41d995db1 1-17
+package.json
+  s_9c6df9bafc0693::t_df21d4d60e8760 1-48
+plans/legacy/README.md
+  s_9c6df9bafc0693::t_71334417103d68 1-5
+resources/css/app.css
+  s_9c6df9bafc0693::t_72fffdaa5969c9 1-14
+resources/images/laravel.svg
+  s_9c6df9bafc0693::t_31525114b750fd 1-68
+resources/js/app.tsx
+  s_9c6df9bafc0693::t_54135e7d8a1629 1-16
+resources/js/pages/Error.tsx
+  s_9c6df9bafc0693::t_30db298ff0873a 1-21
+resources/js/pages/Welcome.tsx
+  s_9c6df9bafc0693::t_a78b77c8ba2d73 1-77
+resources/js/welcome/terrain.ts
+  s_9c6df9bafc0693::t_71ae4ad1a0fa1d 1-50
+resources/js/welcome/terrain.wgsl
+  s_9c6df9bafc0693::t_683f6a2ec2e44f 1-108
+resources/views/app.html
+  s_9c6df9bafc0693::t_39b64e7bbabee3 1-16
+rustfmt.toml
+  s_9c6df9bafc0693::t_69595493e32b64 1
+src/app.rs
+  s_9c6df9bafc0693::t_aea49963ed040a 1-34
+src/config/cors.rs
+  s_9c6df9bafc0693::t_9c56f47454bf12 1-17
+src/config/database.rs
+  s_9c6df9bafc0693::t_e02cb1cfd29f36 1-16
+src/config/mod.rs
+  s_9c6df9bafc0693::t_4e4ce11d6a60af 1-3
+src/config/services.rs
+  s_9c6df9bafc0693::t_1d18af6dccd2b5 1-7
+src/console/inspire.rs
+  s_9c6df9bafc0693::t_5614c10ce0da10 1-9
+src/console/mod.rs
+  s_9c6df9bafc0693::t_2cafcadc8f044b 1-8
+src/events/mod.rs
+  s_9c6df9bafc0693::t_63e92a7e187a32 1-6
+src/http/handlers/mod.rs
+  s_9c6df9bafc0693::t_c5b379e2e23791 1
+src/http/handlers/welcome.rs
+  s_9c6df9bafc0693::t_17c6b3444ead06 1-5
+src/http/middleware/handle_inertia_requests.rs
+  s_9c6df9bafc0693::t_d7668142b86582 1-17
+src/http/middleware/mod.rs
+  s_9c6df9bafc0693::t_1ef1b680605fa7 1-11
+src/http/mod.rs
+  s_9c6df9bafc0693::t_a4154d5bb65887 1-2
+src/lib.rs
+  s_9c6df9bafc0693::t_d217e829c86cbf 1-13
+src/listeners/mod.rs
+  s_9c6df9bafc0693::t_94ec82e14adc63 1-8
+src/main.rs
+  s_9c6df9bafc0693::t_56c6bf6149b62d 1-9
+src/models/mod.rs
+  s_9c6df9bafc0693::t_43b93ae8bcdb67 1-3
+src/models/user.rs
+  s_9c6df9bafc0693::t_271984f7008cfa 1-37
+src/routes/api.rs
+  s_9c6df9bafc0693::t_a11da485bca32c 1-8
+src/routes/channels.rs
+  s_9c6df9bafc0693::t_c11e9f5bc79cc9 1-5
+src/routes/mod.rs
+  s_9c6df9bafc0693::t_bef2c8d53184ae 1-3
+src/routes/web.rs
+  s_9c6df9bafc0693::t_bf9a63541d336a 1-12
+src/testing.rs
+  s_9c6df9bafc0693::t_83f852550d7c73 1-29
+storage/app/.gitignore
+  s_9c6df9bafc0693::t_340c61f2ce0b64 1-2
+storage/logs/.gitignore
+  s_9c6df9bafc0693::t_7f63746d30a999 1-2
+tests/api.rs
+  s_9c6df9bafc0693::t_22a7f93b203d5e 1-9
+tests/welcome.rs
+  s_9c6df9bafc0693::t_2239e789c39945 1-6
+tsconfig.json
+  s_9c6df9bafc0693::t_c207aa3a123583 1-19
+vite.config.ts
+  s_9c6df9bafc0693::t_7342e24ca19824 1-36
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "68e14c4d7c02d8248da842e68d2716e79a00d01d",
+  "prompts": {},
+  "sessions": {
+    "s_9c6df9bafc0693": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "6ec30e42-22bd-4fb4-9b85-cfbbe721df76",
+        "model": "grok-4.7"
+      },
+      "human_author": "Mahmoud <mahmoudnjoya99@gmail.com>"
+    }
+  }
+}
