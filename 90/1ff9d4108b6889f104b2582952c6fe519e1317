@@ -1,0 +1,50 @@
+tests/welcome.rs
+  s_7cb232349c6b20::t_803a44a59c83a6 1,5-13,15
+src/routes/web.rs
+  s_7cb232349c6b20::t_386c7845061e41 6,9-22
+resources/js/pages/auth/Register.tsx
+  s_7cb232349c6b20::t_85d2a0f95efbfe 6,11-13,53
+src/http/middleware/mod.rs
+  s_7cb232349c6b20::t_ed0b0978753751 12-19
+"backlog/tasks/task-28 - Configurer-le-premier-super-administrateur.md"
+  s_7cb232349c6b20::t_1c603b8aef7607 4-6,13-17,44-47,49-51
+  s_7cb232349c6b20::t_e6a1eb6bdb9785 8,59-60
+  s_7cb232349c6b20::t_34abc4bb9ae533 48,57-58
+  s_7cb232349c6b20::t_f61c36025ecf36 26
+  s_7cb232349c6b20::t_f9cf5d624a51c4 27
+  s_7cb232349c6b20::t_00500c32dbc749 25
+  s_7cb232349c6b20::t_d5a62bfbbba91b 20
+  s_7cb232349c6b20::t_3260f0c81a170b 21
+  s_7cb232349c6b20::t_cf1e7cafaf9d6a 22
+  s_7cb232349c6b20::t_64678914fb5fb1 23
+  s_7cb232349c6b20::t_73451da7c0eec1 52-56,61
+  s_7cb232349c6b20::t_3e975351683daa 24
+src/http/handlers/registrations.rs
+  s_7cb232349c6b20::t_ab7688dd597245 7,23-24,31-35,39,42-47,50-53
+  s_7cb232349c6b20::t_0886e14c400828 48-49
+  s_7cb232349c6b20::t_8b921ac316bcfa 2,41
+  s_7cb232349c6b20::t_c829a5626cd970 25,27-30
+  s_7cb232349c6b20::t_117747bf5ddced 40
+  s_7cb232349c6b20::t_7176888f19d492 26
+tests/authentication.rs
+  s_7cb232349c6b20::t_0886e14c400828 18-20,57-65
+  s_7cb232349c6b20::t_99bbab62cd342c 4,9,21-23
+  s_7cb232349c6b20::t_8034845135d1b7 50-56,66
+  s_7cb232349c6b20::t_45bf6768940146 67-68
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "901ff9d4108b6889f104b2582952c6fe519e1317",
+  "prompts": {},
+  "sessions": {
+    "s_7cb232349c6b20": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a24cc1-ba2d-7d81-be02-d53355275b9e",
+        "model": "gpt-6.1-terra"
+      },
+      "human_author": "Mahmoud <mahmoudnjoya99@gmail.com>"
+    }
+  }
+}
