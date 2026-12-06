@@ -1,6 +1,6 @@
 # Architecture : Hawse
 
-Hawse est une interface de registre de conteneurs et d'artefacts OCI, livrée en un conteneur Docker. Elle parle à CNCF Distribution **v2 et v3** (pas à la v1). Le produit reprend l'intention des plans registryo ; le code de registryo n'est pas porté.
+Hawse est le service d’autorisation et l’interface de gestion d’un registre de conteneurs et d’artefacts OCI, livré en un conteneur Docker. Le cœur du produit est d’autoriser les opérations des clients Docker et CI selon les droits définis dans Hawse. Elle parle à CNCF Distribution **v2 et v3** (pas à la v1). Le produit reprend l'intention des plans registryo ; le code de registryo n'est pas porté.
 
 Le dépôt `inmagik/registryo` n'a pas de fichier `LICENSE`. Hawse est une réécriture. Les plans de [../legacy/](../legacy/) servent d'intention, pas de source à copier.
 
@@ -44,7 +44,7 @@ La question ouverte « un conteneur » est conservée : une image Hawse, un proc
 | 4 | [04-slice-ai-native-mcp.plan.md](04-slice-ai-native-mcp.plan.md) | MCP et copilote, mêmes actions que l'UI |
 | 5 | [05-slice-architecture.plan.md](05-slice-architecture.plan.md) | Découpage Laravel Rust, schéma encore ouvert |
 
-L'ordre de construction est 1, puis 5 comme règle de découpage dès les premières actions métier, puis 2, 3, 4. La tranche 5 ne fige pas les tables.
+Après le socle minimal et le premier compte administrateur, prioriser le parcours complet d’autorisation du registre : configuration Distribution, identité, règles et émission des jetons. Appliquer les règles de découpage de la tranche 5 dès les premières actions métier ; l’exploration, l’inspection avancée et MCP suivent. Le glossaire et le parcours sont dans Backlog doc-8 ; TASK-24 suit la réalisation. La tranche 5 ne fige pas les tables.
 
 ## Instances à reprendre plus tard
 
@@ -55,4 +55,4 @@ Le passage v2 vers v3 d'un registre est un changement d'image (`registry:3`) et 
 
 ## Hors de la première livraison de code
 
-Le premier code après ces plans est le dépôt `hawse/`, l'image Docker, et l'authentification de la tranche 1. Le catalogue, le client OCI, les ACL, l'import registryo et le serveur MCP attendent les tranches suivantes, et le schéma attend une décision explicite.
+La première livraison utile comprend le socle d’identité nécessaire et l’autorisation effective des clients du registre. L’exploration avancée, les méthodes de connexion supplémentaires, l’import registryo et MCP suivent. Le schéma de règles attend une décision explicite.
