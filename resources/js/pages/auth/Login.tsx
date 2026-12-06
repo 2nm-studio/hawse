@@ -40,9 +40,6 @@ export default function Login() {
                         </>
                     )}
                 </Form>
-                <p className="auth-switch">
-                    Pas encore de compte ? <Link href="/register">Créer un compte</Link>
-                </p>
             </div>
         </main>
     );

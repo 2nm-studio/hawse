@@ -3,14 +3,14 @@ import { Form, Head, Link } from '@inertiajs/react';
 export default function Register() {
     return (
         <main className="auth-page">
-            <Head title="Créer un compte — Hawse" />
+            <Head title="Configurer Hawse" />
             <div className="auth-panel">
                 <Link className="auth-brand" href="/">
                     hawse.
                 </Link>
-                <h1>Bienvenue.</h1>
-                <p>Créez votre compte pour commencer.</p>
-                <Form action="/register" method="post">
+                <h1>Bienvenue sur Hawse.</h1>
+                <p>Créez le premier compte administrateur de cette installation.</p>
+                <Form action="/setup" method="post">
                     {({ errors, processing }) => (
                         <>
                             <label>
@@ -50,14 +50,11 @@ export default function Register() {
                                 />
                             </label>
                             <button disabled={processing} type="submit">
-                                {processing ? 'Création…' : 'Créer mon compte'}
+                                {processing ? 'Création…' : 'Créer le compte administrateur'}
                             </button>
                         </>
                     )}
                 </Form>
-                <p className="auth-switch">
-                    Vous avez déjà un compte ? <Link href="/login">Se connecter</Link>
-                </p>
             </div>
         </main>
     );
