@@ -1,9 +1,10 @@
 ---
 id: TASK-9
 title: Dockerfile pour un build distant
-status: To Do
+status: Done
 assignee: []
 created_date: '2026-12-06T16:27:38Z'
+updated_date: '2026-12-06T18:03:42Z'
 labels: []
 milestone: m-1
 dependencies: []

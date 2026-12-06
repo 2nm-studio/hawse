@@ -6,6 +6,7 @@ https://www.fluidfunctionalism.com/docs
 https://architecture.md/
 https://inertiajs.com/
 https://laravel.com/rust/docs/authentication
+https://dotenvx.com/
 
 # Liens ouverts pendant la recherche du socle
 https://laravel.com/rust/docs/social-login

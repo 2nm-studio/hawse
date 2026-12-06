@@ -1,0 +1,12 @@
+.git
+.agents
+.groma
+backlog
+groma
+node_modules
+target
+storage
+.env
+.env.keys
+plans
+tests

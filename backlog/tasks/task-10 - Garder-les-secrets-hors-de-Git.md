@@ -1,9 +1,10 @@
 ---
 id: TASK-10
 title: Garder les secrets hors de Git
-status: To Do
+status: Done
 assignee: []
 created_date: '2026-12-06T16:27:40Z'
+updated_date: '2026-12-06T18:03:42Z'
 labels: []
 milestone: m-1
 dependencies: []

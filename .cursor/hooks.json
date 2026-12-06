@@ -1,0 +1,7 @@
+[
+  {
+    "event": "afterFileEdit",
+    "type": "command",
+    "command": "archgate check ${filePath} --json 2>/dev/null || true"
+  }
+]

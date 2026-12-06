@@ -1,9 +1,10 @@
 ---
 id: TASK-2
 title: Écrire la topologie déclarée et la distinguer du vérifié
-status: To Do
+status: Done
 assignee: []
 created_date: '2026-12-06T16:27:19Z'
+updated_date: '2026-12-06T18:03:42Z'
 labels: []
 milestone: m-0
 dependencies: []

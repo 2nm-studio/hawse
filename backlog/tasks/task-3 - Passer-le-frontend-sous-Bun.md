@@ -1,9 +1,10 @@
 ---
 id: TASK-3
 title: Passer le frontend sous Bun
-status: In Progress
+status: Done
 assignee: []
 created_date: '2026-12-06T16:27:22Z'
+updated_date: '2026-12-06T18:03:42Z'
 labels: []
 milestone: m-1
 dependencies: []
