@@ -1,77 +1,55 @@
-import { useEffect, useRef, useState } from 'react';
+import { Head } from '@inertiajs/react';
 
-import laravel from '../../images/laravel.svg';
-import sky from '../../images/sky.webp';
+const underway = [
+    {
+        title: 'Distribution v2 et v3',
+        text: 'Le protocole visé. La version 1 est hors du périmètre.',
+    },
+    {
+        title: 'Un seul processus',
+        text: 'Hawse sert les pages et l’API. Le registre n’est pas dans son image.',
+    },
+    {
+        title: 'Le registre à côté',
+        text: 'registry:2 ou registry:3 reste un conteneur voisin. Rien ne l’appelle encore.',
+    },
+];
 
-interface Props {
-    laravelVersion: string;
-}
-
-const docs = 'https://laravel.com/rust/docs';
-
-export default function Welcome({ laravelVersion }: Props) {
+export default function Welcome() {
     return (
         <>
-            <div className="relative flex min-h-screen flex-col items-center justify-center overflow-hidden bg-white text-[#706f6c]">
-                <Terrain />
+            <Head title="Hawse" />
+            <main className="min-h-screen bg-background text-foreground">
+                <div className="mx-auto flex min-h-screen max-w-3xl flex-col px-6 py-10 sm:px-10">
+                    <header className="flex items-baseline justify-between gap-6">
+                        <p className="text-sm font-medium tracking-wide">Hawse</p>
+                        <p className="text-sm text-muted-foreground">En construction</p>
+                    </header>
 
-                <footer className="absolute inset-x-0 bottom-6 flex items-center justify-center gap-4">
-                    <img
-                        src={laravel}
-                        alt="Laravel"
-                        title={`Laravel for Rust v${laravelVersion}`}
-                        className="h-6 w-auto opacity-65"
-                    />
-                    <a
-                        href={docs}
-                        target="_blank"
-                        className="font-medium text-zinc-400 underline decoration-zinc-500/30 underline-offset-4 transition hover:decoration-zinc-500 text-[11px]"
-                    >
-                        Documentation
-                    </a>
-                </footer>
-            </div>
-        </>
-    );
-}
+                    <section className="flex flex-1 flex-col justify-center py-16">
+                        <h1 className="max-w-xl text-4xl font-medium tracking-tight text-balance sm:text-5xl">
+                            L’interface d’un registre d’images.
+                        </h1>
+                        <p className="mt-6 max-w-xl text-lg leading-relaxed text-muted-foreground">
+                            Hawse est le processus HTTP devant un registre CNCF Distribution. Cette page annonce le
+                            chantier. L’explorateur, l’authentification et les règles d’accès ne sont pas construits.
+                        </p>
 
-/** Draws the WebGPU terrain, keeping the sky image for browsers without WebGPU. */
-function Terrain() {
-    const canvas = useRef<HTMLCanvasElement>(null);
-    const [rendering, setRendering] = useState(false);
+                        <ul className="mt-12 grid gap-8 border-t border-border pt-8 sm:grid-cols-3">
+                            {underway.map((item) => (
+                                <li key={item.title}>
+                                    <h2 className="text-sm font-medium">{item.title}</h2>
+                                    <p className="mt-2 text-sm leading-relaxed text-muted-foreground">{item.text}</p>
+                                </li>
+                            ))}
+                        </ul>
+                    </section>
 
-    useEffect(() => {
-        let stop: (() => void) | undefined;
-        let cancelled = false;
-
-        import('../welcome/terrain')
-            .then(({ renderTerrain }) => {
-                if (cancelled || !canvas.current) return;
-                return renderTerrain(canvas.current);
-            })
-            .then((dispose) => {
-                if (!dispose) return;
-                if (cancelled) return dispose();
-                stop = dispose;
-                setRendering(true);
-            })
-            .catch(() => undefined);
-
-        return () => {
-            cancelled = true;
-            stop?.();
-        };
-    }, []);
-
-    return (
-        <>
-            {!rendering && (
-                <div
-                    className="absolute inset-0 bg-cover bg-top bg-no-repeat opacity-20"
-                    style={{ backgroundImage: `url(${sky})` }}
-                />
-            )}
-            <canvas ref={canvas} aria-hidden className="pointer-events-none absolute inset-0 size-full" />
+                    <footer className="text-sm text-muted-foreground">
+                        La suite commence par le choix du modèle d’accès, avant toute table de registre.
+                    </footer>
+                </div>
+            </main>
         </>
     );
 }
