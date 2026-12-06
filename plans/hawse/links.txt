@@ -1,0 +1,27 @@
+# Liens fournis pour le socle Hawse
+https://yousef-aman.github.io/are-we-laravel-rust-yet/
+https://www.tasteskill.dev/
+https://archgate.dev/
+https://www.fluidfunctionalism.com/docs
+https://architecture.md/
+https://inertiajs.com/
+https://laravel.com/rust/docs/authentication
+
+# Liens ouverts pendant la recherche du socle
+https://laravel.com/rust/docs/social-login
+https://laravel.com/rust/docs/0.x/installation.md
+https://laravel.com/rust/
+https://laravel.com/rust/docs/development
+https://laravel.com/blog/introducing-laravel-for-rust
+https://herd.laravel.com/docs/macos/guides/laravel-rust
+https://www.fluidfunctionalism.com/r/registry.json
+https://www.fluidfunctionalism.com/changelog.md
+https://www.fluidfunctionalism.com/docs/skill.md
+https://filamentphp.com/rust
+https://github.com/distribution/distribution/releases/tag/v3.0.0
+https://github.com/distribution/distribution/discussions/4615
+https://distribution.github.io/distribution/about/configuration/
+https://distribution.github.io/distribution/
+https://distribution.github.io/distribution/spec/auth/token/
+https://distribution.github.io/distribution/recipes/notifications/
+https://builddaily.io/resources/distribution-registry/
