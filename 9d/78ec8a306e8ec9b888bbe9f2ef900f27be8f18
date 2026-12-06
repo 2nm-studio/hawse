@@ -1,0 +1,3105 @@
+.env.example
+  s_9c6df9bafc0693::t_4e83b7c0c08c69 14
+  s_9c6df9bafc0693::t_8574f10297f037 15-16
+src/config/database.rs
+  s_9c6df9bafc0693::t_5cb0d6aed3a752 11-13
+.env
+  h_67b583662427de 1-80
+  s_9c6df9bafc0693::t_b75add13bd83b3 81-87
+links.txt
+  s_9c6df9bafc0693::t_69cd6f831f4d8a 9
+.dockerignore
+  s_9c6df9bafc0693::t_c74356e1f8827d 1-12
+.gitignore
+  s_9c6df9bafc0693::t_a7a023eab9b1c9 15
+  s_9c6df9bafc0693::t_96a50d83b43339 16,18-20
+  s_9c6df9bafc0693::t_95945e844b797d 21-23
+resources/css/app.css
+  s_9c6df9bafc0693::t_aa2425b80c2d31 24
+  s_9c6df9bafc0693::t_72781f7b890c98 16-17,20,63,98,132,144
+  s_9c6df9bafc0693::t_b67668758dda8e 2-6,15,18-19
+  s_9c6df9bafc0693::t_492c57f0d2dec8 21-23,25-62,64-97,99-131,133-143,145-267,269-271
+Dockerfile
+  s_9c6df9bafc0693::t_630cebd9950268 1-31
+package.json
+  s_9c6df9bafc0693::t_f4f78519cfbeb3 9-10
+  s_9c6df9bafc0693::t_7c17672205f1dc 5
+  s_9c6df9bafc0693::t_94087e3fb97b0c 6
+  s_9c6df9bafc0693::t_713d00f2e077e5 20-22,29-32,35,37,43-45,48
+ARCHITECTURE.md
+  s_9c6df9bafc0693::t_5d0bbd62b049ca 1-49
+.gitattributes
+  s_9c6df9bafc0693::t_7e17b22a886ac7 3-5
+scripts/pglite-server.ts
+  s_9c6df9bafc0693::t_6ffd349cf9eab8 2
+  s_9c6df9bafc0693::t_4f2a8bffe2d5a0 23-28,31-34
+  s_9c6df9bafc0693::t_15e23b3d323948 30
+  s_9c6df9bafc0693::t_d47a799d631796 16-21
+  s_9c6df9bafc0693::t_7ba5e978ed10d7 1,3-11,13-15,29,35-66
+  s_9c6df9bafc0693::t_8859788cfa1a17 12,22
+.agents/skills/fluid-functionalism/SKILL.md
+  s_9c6df9bafc0693::t_fa53fe044a3a46 1-396
+.agents/skills/fluid-functionalism/references/components.md
+  s_9c6df9bafc0693::t_fb45e09d8b9bb7 1-136
+.agents/skills/fluid-functionalism/references/craft.md
+  s_9c6df9bafc0693::t_3a00adc7b73bbe 1-848
+.agents/skills/fluid-functionalism/references/custom-motion.md
+  s_9c6df9bafc0693::t_5c08740086853b 1-399
+.agents/skills/fluid-functionalism/references/stack-audit.md
+  s_9c6df9bafc0693::t_6bb9723e0b93b2 1-451
+.agents/skills/fluid-functionalism/scripts/audit.mjs
+  s_9c6df9bafc0693::t_a4cfab13476740 1-540
+.agents/skills/fluid-functionalism/scripts/package.json
+  s_9c6df9bafc0693::t_59ae61e5d9ed11 1-9
+.agents/skills/fluid-functionalism/scripts/stack.mjs
+  s_9c6df9bafc0693::t_d05a4d29abbcfe 1-721
+.agents/skills/fluid-functionalism/scripts/upgrade.mjs
+  s_9c6df9bafc0693::t_15575f3e0cdf5e 1-274
+.archgate/adrs/GEN-001-example.md
+  s_9c6df9bafc0693::t_cca3dd6943ec31 1-54
+.archgate/config.json
+  s_9c6df9bafc0693::t_6dba03ab397005 1-4
+.archgate/lint/README.md
+  s_9c6df9bafc0693::t_1359e1007139ee 1-29
+.cursor/hooks.json
+  s_9c6df9bafc0693::t_96abdb31298075 1-7
+.impeccable/config.json
+  s_9c6df9bafc0693::t_e6c2cab61dcb4d 1-14
+AGENTS.md
+  s_9c6df9bafc0693::t_7a1d30562c151b 73-78
+CLAUDE.md
+  s_9c6df9bafc0693::t_0531b155320abc 2-7
+"backlog/docs/plans/doc-1 - Plan-00-Architecture.md"
+  s_9c6df9bafc0693::t_121332884cdd54 1-67
+"backlog/docs/plans/doc-2 - Plan-01-Socle.md"
+  s_9c6df9bafc0693::t_7038ceed39569c 1-90
+"backlog/docs/plans/doc-3 - Plan-02-Explorateur.md"
+  s_9c6df9bafc0693::t_6c4ed5c0d72303 1-47
+"backlog/docs/plans/doc-4 - Plan-03-OCI-et-gouvernance.md"
+  s_9c6df9bafc0693::t_42a85e0f1db352 1-58
+"backlog/docs/plans/doc-5 - Plan-04-MCP.md"
+  s_9c6df9bafc0693::t_683f99c66e3c79 1-53
+"backlog/docs/plans/doc-6 - Plan-05-Découpage-et-schéma.md"
+  s_9c6df9bafc0693::t_9193be9b7fbccd 1-68
+"backlog/tasks/task-10 - Garder-les-secrets-hors-de-Git.md"
+  s_9c6df9bafc0693::t_9828376a7bcaca 4,7
+"backlog/tasks/task-2 - Écrire-la-topologie-déclarée-et-la-distinguer-du-vérifié.md"
+  s_9c6df9bafc0693::t_a08d0713218434 4,7
+"backlog/tasks/task-3 - Passer-le-frontend-sous-Bun.md"
+  s_9c6df9bafc0693::t_70b1362a12afbe 4,7
+"backlog/tasks/task-9 - Dockerfile-pour-un-build-distant.md"
+  s_9c6df9bafc0693::t_6551535b2151b7 4,7
+bun.lock
+  s_9c6df9bafc0693::t_109e3e4432f254 7-9,16-19,22,24,30-32,35,49,51-97,101-110,113-150,157-158,169-171,173-177,265-270,305-306,337-338,411-416,423-424,429-432,449-450,457-462,469-474,477-484,489-490,493-494,497-498,501-510,515-516,519-524,529-532,539-540,543-544,547-554,559-560,563-564,567-570,573-576,581-584,603-606,609-612,615-616,621-626,629-642,647-658,687-694,699-708,711-718,725-726,731-734,737-742,747-760,769-770,775-778,781-784,787-788,797-810,817-822,825-826,831-838,843-844,847-848,851-854,857-858,863-864,883-886,891-894,899-900,903-914,929-930,935-936,939-940,943-944,949-952,959-972,977,979,983-994,997-1000,1005-1006,1009-1018,1021-1023,1025-1029,1052-1099
+components.json
+  s_9c6df9bafc0693::t_9b0c2e88d618bc 1-27
+groma/config.json
+  s_9c6df9bafc0693::t_4a67d650d9d091 1-5
+groma/index.md
+  s_9c6df9bafc0693::t_7695c9c566ada2 1-7
+groma/project.md
+  s_9c6df9bafc0693::t_b39796e5c1dbee 1-8
+mise.toml
+  s_9c6df9bafc0693::t_11d043bbce9d48 1-2
+resources/js/components/ui/button.tsx
+  s_9c6df9bafc0693::t_57f8a57dc7daf6 1-388
+resources/js/lib/font-weight.ts
+  s_9c6df9bafc0693::t_bf09936548b51a 1-5
+resources/js/lib/icon-context.tsx
+  s_9c6df9bafc0693::t_bfd548a6c4f7e6 1-236
+resources/js/lib/key-cap.tsx
+  s_9c6df9bafc0693::t_9c4b94ae78a211 1-83
+resources/js/lib/omit.ts
+  s_9c6df9bafc0693::t_0f940922f1eb0c 1-8
+resources/js/lib/shape-context.tsx
+  s_9c6df9bafc0693::t_f4336de9319264 1-185
+resources/js/lib/size-context.tsx
+  s_9c6df9bafc0693::t_90601aed0e0bc3 1-196
+resources/js/lib/type-scale.ts
+  s_9c6df9bafc0693::t_b265400c788559 1-103
+resources/js/lib/utils.ts
+  s_9c6df9bafc0693::t_7ff180754e32a5 1
+.agents/skills/design-taste-frontend/SKILL.md
+  s_9c6df9bafc0693::t_0d9ab8645897cc 1-381
+.agents/skills/design-taste-frontend/assets/backgrounds/backgrounds.css
+  s_9c6df9bafc0693::t_3dcdeaa74b6239 1-516
+.agents/skills/design-taste-frontend/assets/backgrounds/backgrounds.js
+  s_9c6df9bafc0693::t_0c1c1c35e214d8 1-123
+.agents/skills/design-taste-frontend/assets/backgrounds/check.html
+  s_9c6df9bafc0693::t_074e6232f297b9 1-45
+.agents/skills/design-taste-frontend/assets/backgrounds/check.mjs
+  s_9c6df9bafc0693::t_9d278d165ddd30 1-178
+.agents/skills/design-taste-frontend/assets/backgrounds/demo.html
+  s_9c6df9bafc0693::t_e2cdcd920e8ab7 1-376
+.agents/skills/design-taste-frontend/assets/backgrounds/index.json
+  s_9c6df9bafc0693::t_2c8d0be382ebbf 1-794
+.agents/skills/design-taste-frontend/assets/backgrounds/pick.mjs
+  s_9c6df9bafc0693::t_2464d23e6212fb 1-205
+.agents/skills/design-taste-frontend/assets/components/_lab.html
+  s_9c6df9bafc0693::t_5f77f9510e82ab 1-96
+.agents/skills/design-taste-frontend/assets/components/base.css
+  s_9c6df9bafc0693::t_8de6d8a2cea00a 1-142
+.agents/skills/design-taste-frontend/assets/components/fx-avatar/component.css
+  s_9c6df9bafc0693::t_e9691d76582cf3 1-42
+.agents/skills/design-taste-frontend/assets/components/fx-avatar/component.html
+  s_9c6df9bafc0693::t_34ed334457532b 1-17
+.agents/skills/design-taste-frontend/assets/components/fx-avatar/component.js
+  s_9c6df9bafc0693::t_82681332f20425 1-55
+.agents/skills/design-taste-frontend/assets/components/fx-avatar/meta.json
+  s_9c6df9bafc0693::t_3bd0ee9e2b521b 1-10
+.agents/skills/design-taste-frontend/assets/components/fx-band/component.css
+  s_9c6df9bafc0693::t_c8c5f80dbba432 1-22
+.agents/skills/design-taste-frontend/assets/components/fx-band/component.html
+  s_9c6df9bafc0693::t_7e2b37bc71555c 1-9
+.agents/skills/design-taste-frontend/assets/components/fx-band/component.js
+  s_9c6df9bafc0693::t_aa1db43cfc71d4 1-51
+.agents/skills/design-taste-frontend/assets/components/fx-band/meta.json
+  s_9c6df9bafc0693::t_bc6c0f57963ca1 1-22
+.agents/skills/design-taste-frontend/assets/components/fx-bars/component.css
+  s_9c6df9bafc0693::t_eb1439aba27b27 1-48
+.agents/skills/design-taste-frontend/assets/components/fx-bars/component.html
+  s_9c6df9bafc0693::t_9144b86cdf50c6 1-22
+.agents/skills/design-taste-frontend/assets/components/fx-bars/component.js
+  s_9c6df9bafc0693::t_ee7e066d43a84a 1-35
+.agents/skills/design-taste-frontend/assets/components/fx-bars/meta.json
+  s_9c6df9bafc0693::t_33f31fda03deeb 1-10
+.agents/skills/design-taste-frontend/assets/components/fx-button/component.css
+  s_9c6df9bafc0693::t_13a151ba258569 1-26
+.agents/skills/design-taste-frontend/assets/components/fx-button/component.html
+  s_9c6df9bafc0693::t_40a9d6953391c8 1-13
+.agents/skills/design-taste-frontend/assets/components/fx-button/component.js
+  s_9c6df9bafc0693::t_33be53f7fc68f1 1-70
+.agents/skills/design-taste-frontend/assets/components/fx-button/meta.json
+  s_9c6df9bafc0693::t_1ac4f48fbc61e7 1-10
+.agents/skills/design-taste-frontend/assets/components/fx-chart/component.css
+  s_9c6df9bafc0693::t_038520aeff3377 1-47
+.agents/skills/design-taste-frontend/assets/components/fx-chart/component.html
+  s_9c6df9bafc0693::t_7d19afe599bd26 1-25
+.agents/skills/design-taste-frontend/assets/components/fx-chart/component.js
+  s_9c6df9bafc0693::t_e0dc020bf024a8 1-95
+.agents/skills/design-taste-frontend/assets/components/fx-chart/meta.json
+  s_9c6df9bafc0693::t_25129d557cd6ce 1-10
+.agents/skills/design-taste-frontend/assets/components/fx-dither-object/component.css
+  s_9c6df9bafc0693::t_3b8866b1c382c0 1-7
+.agents/skills/design-taste-frontend/assets/components/fx-dither-object/component.html
+  s_9c6df9bafc0693::t_087ee3aab110c9 1-3
+.agents/skills/design-taste-frontend/assets/components/fx-dither-object/component.js
+  s_9c6df9bafc0693::t_dc7af3db30ad57 1-480
+.agents/skills/design-taste-frontend/assets/components/fx-dither-object/meta.json
+  s_9c6df9bafc0693::t_49b3522f4b062b 1-22
+.agents/skills/design-taste-frontend/assets/components/fx-feature-card/component.css
+  s_9c6df9bafc0693::t_e95d32197e8bad 1-161
+.agents/skills/design-taste-frontend/assets/components/fx-feature-card/component.html
+  s_9c6df9bafc0693::t_d663e9e675f18d 1-109
+.agents/skills/design-taste-frontend/assets/components/fx-feature-card/component.js
+  s_9c6df9bafc0693::t_153c1f40ac3556 1-247
+.agents/skills/design-taste-frontend/assets/components/fx-feature-card/meta.json
+  s_9c6df9bafc0693::t_d3af5699a13b79 1-24
+.agents/skills/design-taste-frontend/assets/components/fx-globe/component.css
+  s_9c6df9bafc0693::t_487bbbdf43da53 1-29
+.agents/skills/design-taste-frontend/assets/components/fx-globe/component.html
+  s_9c6df9bafc0693::t_04a619a78c166a 1-24
+.agents/skills/design-taste-frontend/assets/components/fx-globe/component.js
+  s_9c6df9bafc0693::t_ec133c73c93c62 1-31
+.agents/skills/design-taste-frontend/assets/components/fx-globe/meta.json
+  s_9c6df9bafc0693::t_2298756003cee5 1-10
+.agents/skills/design-taste-frontend/assets/components/fx-headline/component.css
+  s_9c6df9bafc0693::t_19a24797eb0a16 1-29
+.agents/skills/design-taste-frontend/assets/components/fx-headline/component.html
+  s_9c6df9bafc0693::t_980e63b339b640 1-13
+.agents/skills/design-taste-frontend/assets/components/fx-headline/component.js
+  s_9c6df9bafc0693::t_390f1850d3decf 1-15
+.agents/skills/design-taste-frontend/assets/components/fx-headline/meta.json
+  s_9c6df9bafc0693::t_9745e9877f4ef6 1-10
+.agents/skills/design-taste-frontend/assets/components/fx-icon-tiles/component.css
+  s_9c6df9bafc0693::t_f5d5b64d8f7ec3 1-23
+.agents/skills/design-taste-frontend/assets/components/fx-icon-tiles/component.html
+  s_9c6df9bafc0693::t_78e7b34ca15155 1-35
+.agents/skills/design-taste-frontend/assets/components/fx-icon-tiles/component.js
+  s_9c6df9bafc0693::t_37933accfe8302 1-29
+.agents/skills/design-taste-frontend/assets/components/fx-icon-tiles/meta.json
+  s_9c6df9bafc0693::t_344df869cd4409 1-10
+.agents/skills/design-taste-frontend/assets/components/fx-logos/component.css
+  s_9c6df9bafc0693::t_ea57de8fd90b93 1-30
+.agents/skills/design-taste-frontend/assets/components/fx-logos/component.html
+  s_9c6df9bafc0693::t_2b008771bda6a5 1-11
+.agents/skills/design-taste-frontend/assets/components/fx-logos/component.js
+  s_9c6df9bafc0693::t_626553dd933074 1-21
+.agents/skills/design-taste-frontend/assets/components/fx-logos/meta.json
+  s_9c6df9bafc0693::t_9b8a6147e91d04 1-10
+.agents/skills/design-taste-frontend/assets/components/fx-map/bake.mjs
+  s_9c6df9bafc0693::t_ff8830d2e86c83 1-485
+.agents/skills/design-taste-frontend/assets/components/fx-map/component.css
+  s_9c6df9bafc0693::t_27d7593f89a06a 1-168
+.agents/skills/design-taste-frontend/assets/components/fx-map/component.html
+  s_9c6df9bafc0693::t_18a7d8bbea5437 1-21
+.agents/skills/design-taste-frontend/assets/components/fx-map/component.js
+  s_9c6df9bafc0693::t_822fa266098499 1-263
+.agents/skills/design-taste-frontend/assets/components/fx-map/meta.json
+  s_9c6df9bafc0693::t_1b1993202dcce0 1-20
+.agents/skills/design-taste-frontend/assets/components/fx-map/sample-map.json
+  s_9c6df9bafc0693::t_62e5151d5c32d2 1
+.agents/skills/design-taste-frontend/assets/components/fx-photo/component.css
+  s_9c6df9bafc0693::t_1ae03247d65e20 1-30
+.agents/skills/design-taste-frontend/assets/components/fx-photo/component.html
+  s_9c6df9bafc0693::t_5143621acf0f33 1-10
+.agents/skills/design-taste-frontend/assets/components/fx-photo/component.js
+  s_9c6df9bafc0693::t_66086cbf603442 1-30
+.agents/skills/design-taste-frontend/assets/components/fx-photo/meta.json
+  s_9c6df9bafc0693::t_a8349b86b0efdc 1-16
+.agents/skills/design-taste-frontend/assets/components/fx-pricing/component.css
+  s_9c6df9bafc0693::t_3d4a94a64197df 1-55
+.agents/skills/design-taste-frontend/assets/components/fx-pricing/component.html
+  s_9c6df9bafc0693::t_70817c3db2bd72 1-40
+.agents/skills/design-taste-frontend/assets/components/fx-pricing/component.js
+  s_9c6df9bafc0693::t_a31978e6527795 1-30
+.agents/skills/design-taste-frontend/assets/components/fx-pricing/meta.json
+  s_9c6df9bafc0693::t_cece73811e0ae1 1-10
+.agents/skills/design-taste-frontend/assets/components/fx-progress/component.css
+  s_9c6df9bafc0693::t_502e6585520f0d 1-33
+.agents/skills/design-taste-frontend/assets/components/fx-progress/component.html
+  s_9c6df9bafc0693::t_072cbf151ed16e 1-30
+.agents/skills/design-taste-frontend/assets/components/fx-progress/component.js
+  s_9c6df9bafc0693::t_93a7dcc1a2138e 1-85
+.agents/skills/design-taste-frontend/assets/components/fx-progress/meta.json
+  s_9c6df9bafc0693::t_ecbc0f5e35089e 1-20
+.agents/skills/design-taste-frontend/assets/components/fx-prompt/component.css
+  s_9c6df9bafc0693::t_e4b4e98f84736f 1-50
+.agents/skills/design-taste-frontend/assets/components/fx-prompt/component.html
+  s_9c6df9bafc0693::t_e76ed9d3162a0e 1-19
+.agents/skills/design-taste-frontend/assets/components/fx-prompt/component.js
+  s_9c6df9bafc0693::t_f2f80ba6567863 1-24
+.agents/skills/design-taste-frontend/assets/components/fx-prompt/meta.json
+  s_9c6df9bafc0693::t_c8b1767dde90dd 1-10
+.agents/skills/design-taste-frontend/assets/components/fx-search/component.css
+  s_9c6df9bafc0693::t_ff2b1f51bcfa7a 1-38
+.agents/skills/design-taste-frontend/assets/components/fx-search/component.html
+  s_9c6df9bafc0693::t_38a2b9eb646b00 1-17
+.agents/skills/design-taste-frontend/assets/components/fx-search/component.js
+  s_9c6df9bafc0693::t_9b060a022b0cbf 1-104
+.agents/skills/design-taste-frontend/assets/components/fx-search/meta.json
+  s_9c6df9bafc0693::t_7c68192f1e204f 1-10
+.agents/skills/design-taste-frontend/assets/components/fx-spotlight/component.css
+  s_9c6df9bafc0693::t_642166bd721b96 1-31
+.agents/skills/design-taste-frontend/assets/components/fx-spotlight/component.html
+  s_9c6df9bafc0693::t_e10cdbd7cec436 1-27
+.agents/skills/design-taste-frontend/assets/components/fx-spotlight/component.js
+  s_9c6df9bafc0693::t_f16c2b7413fc5b 1-80
+.agents/skills/design-taste-frontend/assets/components/fx-spotlight/meta.json
+  s_9c6df9bafc0693::t_7fd81ad2ea2dff 1-10
+.agents/skills/design-taste-frontend/assets/components/fx-stat/component.css
+  s_9c6df9bafc0693::t_ab00c0d270d11a 1-22
+.agents/skills/design-taste-frontend/assets/components/fx-stat/component.html
+  s_9c6df9bafc0693::t_d87dca20c9e1c5 1-17
+.agents/skills/design-taste-frontend/assets/components/fx-stat/component.js
+  s_9c6df9bafc0693::t_b66fbdc04a1187 1-24
+.agents/skills/design-taste-frontend/assets/components/fx-stat/meta.json
+  s_9c6df9bafc0693::t_4a12db11575d91 1-10
+.agents/skills/design-taste-frontend/assets/components/fx-tabs/component.css
+  s_9c6df9bafc0693::t_36783336cc9d65 1-64
+.agents/skills/design-taste-frontend/assets/components/fx-tabs/component.html
+  s_9c6df9bafc0693::t_044f7721159d89 1-46
+.agents/skills/design-taste-frontend/assets/components/fx-tabs/component.js
+  s_9c6df9bafc0693::t_7a7225756ab986 1-66
+.agents/skills/design-taste-frontend/assets/components/fx-tabs/meta.json
+  s_9c6df9bafc0693::t_fe635796cdc12d 1-10
+.agents/skills/design-taste-frontend/assets/components/index.html
+  s_9c6df9bafc0693::t_d96f8ae77e1ad9 1-365
+.agents/skills/design-taste-frontend/assets/components/shared.js
+  s_9c6df9bafc0693::t_d4a21727f9f302 1-569
+.agents/skills/design-taste-frontend/assets/diagrams/demo.html
+  s_9c6df9bafc0693::t_ffa795d4d09742 1-168
+.agents/skills/design-taste-frontend/assets/diagrams/diagram.css
+  s_9c6df9bafc0693::t_23181ba24c1f78 1-377
+.agents/skills/design-taste-frontend/assets/diagrams/diagram.js
+  s_9c6df9bafc0693::t_e71155d76efa51 1-1688
+.agents/skills/design-taste-frontend/assets/diagrams/lab.html
+  s_9c6df9bafc0693::t_50d6da52365e92 1-164
+.agents/skills/design-taste-frontend/assets/diagrams/mount.js
+  s_9c6df9bafc0693::t_1320484202056f 1-12
+.agents/skills/design-taste-frontend/assets/diagrams/presets.json
+  s_9c6df9bafc0693::t_452ef10877cccd 1-1270
+.agents/skills/design-taste-frontend/assets/effects/README.md
+  s_9c6df9bafc0693::t_5191c0427c6727 1-153
+.agents/skills/design-taste-frontend/assets/effects/ascii-shade/effect.js
+  s_9c6df9bafc0693::t_c30114130a71f8 1-390
+.agents/skills/design-taste-frontend/assets/effects/ascii-shade/meta.json
+  s_9c6df9bafc0693::t_a23071b5f21cf7 1-11
+.agents/skills/design-taste-frontend/assets/effects/aurora-curtains/effect.js
+  s_9c6df9bafc0693::t_addfb93244270e 1-192
+.agents/skills/design-taste-frontend/assets/effects/aurora-curtains/meta.json
+  s_9c6df9bafc0693::t_85821c7ea7dfa4 1-11
+.agents/skills/design-taste-frontend/assets/effects/bayer-dither/effect.js
+  s_9c6df9bafc0693::t_eebae4a5c7c526 1-133
+.agents/skills/design-taste-frontend/assets/effects/bayer-dither/meta.json
+  s_9c6df9bafc0693::t_7495a6484d68dd 1-10
+.agents/skills/design-taste-frontend/assets/effects/caustics/effect.js
+  s_9c6df9bafc0693::t_926d7790a7556f 1-157
+.agents/skills/design-taste-frontend/assets/effects/caustics/meta.json
+  s_9c6df9bafc0693::t_6613ea36d48f8d 1-11
+.agents/skills/design-taste-frontend/assets/effects/contour-lines/effect.js
+  s_9c6df9bafc0693::t_2a9f0be3b057ef 1-174
+.agents/skills/design-taste-frontend/assets/effects/contour-lines/meta.json
+  s_9c6df9bafc0693::t_fee0c500c4536c 1-10
+.agents/skills/design-taste-frontend/assets/effects/dot-terrain/effect.js
+  s_9c6df9bafc0693::t_a67506784203f3 1-184
+.agents/skills/design-taste-frontend/assets/effects/dot-terrain/meta.json
+  s_9c6df9bafc0693::t_1b9d3f813a3166 1-10
+.agents/skills/design-taste-frontend/assets/effects/dotted-globe/effect.js
+  s_9c6df9bafc0693::t_bae30362691c33 1-1007
+.agents/skills/design-taste-frontend/assets/effects/dotted-globe/meta.json
+  s_9c6df9bafc0693::t_1489d6acf5000f 1-15
+.agents/skills/design-taste-frontend/assets/effects/duotone-grade/effect.js
+  s_9c6df9bafc0693::t_06b173b371f913 1-703
+.agents/skills/design-taste-frontend/assets/effects/duotone-grade/meta.json
+  s_9c6df9bafc0693::t_72fa47a49b663b 1-12
+.agents/skills/design-taste-frontend/assets/effects/edge-glow/effect.js
+  s_9c6df9bafc0693::t_a2ca86d8b62ae9 1-227
+.agents/skills/design-taste-frontend/assets/effects/edge-glow/meta.json
+  s_9c6df9bafc0693::t_5cd373e7515f6c 1-12
+.agents/skills/design-taste-frontend/assets/effects/film-light-leak/effect.js
+  s_9c6df9bafc0693::t_4f0d8b42efa055 1-228
+.agents/skills/design-taste-frontend/assets/effects/film-light-leak/meta.json
+  s_9c6df9bafc0693::t_8d787de89fc708 1-11
+.agents/skills/design-taste-frontend/assets/effects/fluted-glass/effect.js
+  s_9c6df9bafc0693::t_755ec034f9e1ef 1-206
+.agents/skills/design-taste-frontend/assets/effects/fluted-glass/meta.json
+  s_9c6df9bafc0693::t_064eb60e68852e 1-10
+.agents/skills/design-taste-frontend/assets/effects/fx.js
+  s_9c6df9bafc0693::t_01df22e5cfe139 1-955
+.agents/skills/design-taste-frontend/assets/effects/gallery.html
+  s_9c6df9bafc0693::t_c43594002e9bfe 1-528
+.agents/skills/design-taste-frontend/assets/effects/god-rays/effect.js
+  s_9c6df9bafc0693::t_bbca8468024933 1-184
+.agents/skills/design-taste-frontend/assets/effects/god-rays/meta.json
+  s_9c6df9bafc0693::t_0bb327e33211ac 1-11
+.agents/skills/design-taste-frontend/assets/effects/gradient-mesh/effect.js
+  s_9c6df9bafc0693::t_d5d2851c4006c7 1-211
+.agents/skills/design-taste-frontend/assets/effects/gradient-mesh/meta.json
+  s_9c6df9bafc0693::t_bc91d1f79f0b53 1-10
+.agents/skills/design-taste-frontend/assets/effects/grain-gradient/effect.js
+  s_9c6df9bafc0693::t_6df3da61f68b13 1-179
+.agents/skills/design-taste-frontend/assets/effects/grain-gradient/meta.json
+  s_9c6df9bafc0693::t_3037b41c142f7a 1-10
+.agents/skills/design-taste-frontend/assets/effects/grid-pulse/effect.js
+  s_9c6df9bafc0693::t_5496a70d2b32ec 1-414
+.agents/skills/design-taste-frontend/assets/effects/grid-pulse/meta.json
+  s_9c6df9bafc0693::t_f26648871d5882 1-10
+.agents/skills/design-taste-frontend/assets/effects/halftone-screen/effect.js
+  s_9c6df9bafc0693::t_58e1250118ef5e 1-253
+.agents/skills/design-taste-frontend/assets/effects/halftone-screen/meta.json
+  s_9c6df9bafc0693::t_4d4ffd03345466 1-10
+.agents/skills/design-taste-frontend/assets/effects/index.json
+  s_9c6df9bafc0693::t_614f55bc8cb7a0 1-2279
+.agents/skills/design-taste-frontend/assets/effects/lab.html
+  s_9c6df9bafc0693::t_8d338368285960 1-390
+.agents/skills/design-taste-frontend/assets/effects/line-engraving/effect.js
+  s_9c6df9bafc0693::t_74160ad91b43dd 1-260
+.agents/skills/design-taste-frontend/assets/effects/line-engraving/meta.json
+  s_9c6df9bafc0693::t_3afeb70ab70d57 1-10
+.agents/skills/design-taste-frontend/assets/effects/orb-sphere/effect.js
+  s_9c6df9bafc0693::t_3bf090973aa397 1-293
+.agents/skills/design-taste-frontend/assets/effects/orb-sphere/meta.json
+  s_9c6df9bafc0693::t_6f92990854df55 1-11
+.agents/skills/design-taste-frontend/assets/effects/painterly-landscape/effect.js
+  s_9c6df9bafc0693::t_260035c5f217de 1-249
+.agents/skills/design-taste-frontend/assets/effects/painterly-landscape/meta.json
+  s_9c6df9bafc0693::t_dd5d680c6b37a7 1-10
+.agents/skills/design-taste-frontend/assets/effects/pick.js
+  s_9c6df9bafc0693::t_da967b337352cb 1-172
+.agents/skills/design-taste-frontend/assets/effects/prism-dispersion/effect.js
+  s_9c6df9bafc0693::t_b76415e83e88b7 1-200
+.agents/skills/design-taste-frontend/assets/effects/prism-dispersion/meta.json
+  s_9c6df9bafc0693::t_413307a5e91666 1-11
+.agents/skills/design-taste-frontend/assets/effects/ridgeline/effect.js
+  s_9c6df9bafc0693::t_79d746466c5954 1-404
+.agents/skills/design-taste-frontend/assets/effects/ridgeline/meta.json
+  s_9c6df9bafc0693::t_387509387f48c3 1-13
+.agents/skills/design-taste-frontend/assets/effects/ruled-grounds/effect.js
+  s_9c6df9bafc0693::t_639116f05bd08f 1-224
+.agents/skills/design-taste-frontend/assets/effects/ruled-grounds/meta.json
+  s_9c6df9bafc0693::t_b56cf7b7fa24ad 1-10
+.agents/skills/design-taste-frontend/assets/effects/silk-folds/effect.js
+  s_9c6df9bafc0693::t_ede08765bbe93e 1-227
+.agents/skills/design-taste-frontend/assets/effects/silk-folds/meta.json
+  s_9c6df9bafc0693::t_4dd6d153e6eefc 1-10
+.agents/skills/design-taste-frontend/assets/effects/soft-light-bars/effect.js
+  s_9c6df9bafc0693::t_7cda5bb5ea9055 1-403
+.agents/skills/design-taste-frontend/assets/effects/soft-light-bars/meta.json
+  s_9c6df9bafc0693::t_1f0dfcea5703e5 1-11
+.agents/skills/design-taste-frontend/assets/effects/spotlight-cone/effect.js
+  s_9c6df9bafc0693::t_5277921a3aa187 1-155
+.agents/skills/design-taste-frontend/assets/effects/spotlight-cone/meta.json
+  s_9c6df9bafc0693::t_c68384fcc68f04 1-11
+.agents/skills/design-taste-frontend/assets/icons/demo.html
+  s_9c6df9bafc0693::t_2b8457eb4c3cca 1-78
+.agents/skills/design-taste-frontend/assets/icons/demo/adyen.svg
+  s_9c6df9bafc0693::t_7601cfc2246f97 1-3
+.agents/skills/design-taste-frontend/assets/icons/demo/after-effects.svg
+  s_9c6df9bafc0693::t_5044afc6751a9f 1-4
+.agents/skills/design-taste-frontend/assets/icons/demo/ai.svg
+  s_9c6df9bafc0693::t_c665ecf0d146de 1
+.agents/skills/design-taste-frontend/assets/icons/demo/airbnb.svg
+  s_9c6df9bafc0693::t_2c6accd9f59688 1-3
+.agents/skills/design-taste-frontend/assets/icons/demo/airbyte.svg
+  s_9c6df9bafc0693::t_141c22be2153ce 1-3
+.agents/skills/design-taste-frontend/assets/icons/demo/airflow.svg
+  s_9c6df9bafc0693::t_8c341882a25aee 1-11
+.agents/skills/design-taste-frontend/assets/icons/demo/airtable.svg
+  s_9c6df9bafc0693::t_c91c8b4775d0eb 1-6
+.agents/skills/design-taste-frontend/assets/icons/demo/akamai.svg
+  s_9c6df9bafc0693::t_e1613abe2cc711 1-4
+.agents/skills/design-taste-frontend/assets/icons/demo/algolia.svg
+  s_9c6df9bafc0693::t_bf1bcd03dcd41b 1-5
+.agents/skills/design-taste-frontend/assets/icons/demo/alpinejs.svg
+  s_9c6df9bafc0693::t_e5184b484ca064 1-4
+.agents/skills/design-taste-frontend/assets/icons/demo/amd.svg
+  s_9c6df9bafc0693::t_49c3767a73f2b4 1-4
+.agents/skills/design-taste-frontend/assets/icons/demo/amex.svg
+  s_9c6df9bafc0693::t_8bf1673fd91f22 1-5
+.agents/skills/design-taste-frontend/assets/icons/demo/amplitude.svg
+  s_9c6df9bafc0693::t_2b91ba4f4cd063 1-3
+.agents/skills/design-taste-frontend/assets/icons/demo/android.svg
+  s_9c6df9bafc0693::t_e6206eebb8a743 1-5
+.agents/skills/design-taste-frontend/assets/icons/demo/angular.svg
+  s_9c6df9bafc0693::t_bd4510380bd296 1-18
+.agents/skills/design-taste-frontend/assets/icons/demo/ansible.svg
+  s_9c6df9bafc0693::t_58d2ca0405709c 1-15
+.agents/skills/design-taste-frontend/assets/icons/demo/anthropic.svg
+  s_9c6df9bafc0693::t_bfd4c033a9eaba 1-4
+.agents/skills/design-taste-frontend/assets/icons/demo/app-store.svg
+  s_9c6df9bafc0693::t_540612d22644c9 1-10
+.agents/skills/design-taste-frontend/assets/icons/demo/apple-pay.svg
+  s_9c6df9bafc0693::t_ac1ccfa7ab2b0f 1-3
+.agents/skills/design-taste-frontend/assets/icons/demo/apple.svg
+  s_9c6df9bafc0693::t_8da57163d209fb 1-3
+.agents/skills/design-taste-frontend/assets/icons/demo/arc.svg
+  s_9c6df9bafc0693::t_e72aef82cd1162 1-9
+.agents/skills/design-taste-frontend/assets/icons/demo/archlinux.svg
+  s_9c6df9bafc0693::t_7284bdfc68d495 1-3
+.agents/skills/design-taste-frontend/assets/icons/demo/arduino.svg
+  s_9c6df9bafc0693::t_877e5ea9605d0b 1-14
+.agents/skills/design-taste-frontend/assets/icons/demo/argo.svg
+  s_9c6df9bafc0693::t_c4571d261d6685 1-27
+.agents/skills/design-taste-frontend/assets/icons/demo/arm.svg
+  s_9c6df9bafc0693::t_c1d9483411ecf4 1-3
+.agents/skills/design-taste-frontend/assets/icons/demo/asana.svg
+  s_9c6df9bafc0693::t_5d4e71b8a9fcaa 1-3
+.agents/skills/design-taste-frontend/assets/icons/demo/astro.svg
+  s_9c6df9bafc0693::t_47d6c9ad4893af 1-11
+.agents/skills/design-taste-frontend/assets/icons/demo/audio.svg
+  s_9c6df9bafc0693::t_d260292de5479f 1
+.agents/skills/design-taste-frontend/assets/icons/demo/auth0.svg
+  s_9c6df9bafc0693::t_c735ee326bdd31 1-3
+.agents/skills/design-taste-frontend/assets/icons/demo/aws.svg
+  s_9c6df9bafc0693::t_69571512e7d7e1 1-4
+.agents/skills/design-taste-frontend/assets/icons/demo/azure.svg
+  s_9c6df9bafc0693::t_4b48cdcdb64395 1-23
+.agents/skills/design-taste-frontend/assets/icons/demo/babel.svg
+  s_9c6df9bafc0693::t_4922b4573ed648 1-4
+.agents/skills/design-taste-frontend/assets/icons/demo/basecamp.svg
+  s_9c6df9bafc0693::t_918f42a999c903 1-3
+.agents/skills/design-taste-frontend/assets/icons/demo/baseten.svg
+  s_9c6df9bafc0693::t_e68899bd7d192b 1-3
+.agents/skills/design-taste-frontend/assets/icons/demo/bash.svg
+  s_9c6df9bafc0693::t_2c7bb50c7f97fe 1-6
+.agents/skills/design-taste-frontend/assets/icons/demo/battle-net.svg
+  s_9c6df9bafc0693::t_6e41daabe2896a 1
+.agents/skills/design-taste-frontend/assets/icons/demo/behance.svg
+  s_9c6df9bafc0693::t_4f08ff6267c3a7 1-10
+.agents/skills/design-taste-frontend/assets/icons/demo/bitbucket.svg
+  s_9c6df9bafc0693::t_1853e512928df1 1-11
+.agents/skills/design-taste-frontend/assets/icons/demo/bitcoin.svg
+  s_9c6df9bafc0693::t_2a8103bba62833 1-10
+.agents/skills/design-taste-frontend/assets/icons/demo/blender.svg
+  s_9c6df9bafc0693::t_701ac6cb6404fd 1-5
+.agents/skills/design-taste-frontend/assets/icons/demo/bluesky.svg
+  s_9c6df9bafc0693::t_b9163397ddb36c 1-3
+.agents/skills/design-taste-frontend/assets/icons/demo/bootstrap.svg
+  s_9c6df9bafc0693::t_35fcd440dced2e 1-3
+.agents/skills/design-taste-frontend/assets/icons/demo/box.svg
+  s_9c6df9bafc0693::t_13e6d3d853bab7 1-3
+.agents/skills/design-taste-frontend/assets/icons/demo/brave.svg
+  s_9c6df9bafc0693::t_40a61a584e6a2c 1-21
+.agents/skills/design-taste-frontend/assets/icons/demo/broadcom.svg
+  s_9c6df9bafc0693::t_60058d50c99017 1-4
+.agents/skills/design-taste-frontend/assets/icons/demo/buildkite.svg
+  s_9c6df9bafc0693::t_338c5c8cf4376c 1-6
+.agents/skills/design-taste-frontend/assets/icons/demo/bun.svg
+  s_9c6df9bafc0693::t_91541f53afea00 1-22
+.agents/skills/design-taste-frontend/assets/icons/demo/c-plusplus.svg
+  s_9c6df9bafc0693::t_b4d879dc95f029 1-7
+.agents/skills/design-taste-frontend/assets/icons/demo/c-sharp.svg
+  s_9c6df9bafc0693::t_509a049e263ca8 1-10
+.agents/skills/design-taste-frontend/assets/icons/demo/calendly.svg
+  s_9c6df9bafc0693::t_85a32daf06cbdb 1
+.agents/skills/design-taste-frontend/assets/icons/demo/capacitorjs.svg
+  s_9c6df9bafc0693::t_d6ecc9591595f9 1-8
+.agents/skills/design-taste-frontend/assets/icons/demo/cardano.svg
+  s_9c6df9bafc0693::t_747f0786c06b49 1-3
+.agents/skills/design-taste-frontend/assets/icons/demo/cassandra.svg
+  s_9c6df9bafc0693::t_7ba5b427bfbaa4 1-33
+.agents/skills/design-taste-frontend/assets/icons/demo/cerebras.svg
+  s_9c6df9bafc0693::t_47907be96175fc 1-4
+.agents/skills/design-taste-frontend/assets/icons/demo/cert.svg
+  s_9c6df9bafc0693::t_b5d03ccce4e6b1 1
+.agents/skills/design-taste-frontend/assets/icons/demo/chartjs.svg
+  s_9c6df9bafc0693::t_e7267fb1641d16 1-6
+.agents/skills/design-taste-frontend/assets/icons/demo/chroma.svg
+  s_9c6df9bafc0693::t_dfa378675496d4 1-5
+.agents/skills/design-taste-frontend/assets/icons/demo/chrome.svg
+  s_9c6df9bafc0693::t_193981fbfdaadf 1-7
+.agents/skills/design-taste-frontend/assets/icons/demo/circleci.svg
+  s_9c6df9bafc0693::t_2b60955609219a 1-4
+.agents/skills/design-taste-frontend/assets/icons/demo/claude-code.svg
+  s_9c6df9bafc0693::t_fbe881ccb0a972 1-3
+.agents/skills/design-taste-frontend/assets/icons/demo/claude.svg
+  s_9c6df9bafc0693::t_6c250a8a65edae 1-3
+.agents/skills/design-taste-frontend/assets/icons/demo/clerk.svg
+  s_9c6df9bafc0693::t_ab4ba0065f7960 1-5
+.agents/skills/design-taste-frontend/assets/icons/demo/clickup.svg
+  s_9c6df9bafc0693::t_a82f100fbc2948 1-14
+.agents/skills/design-taste-frontend/assets/icons/demo/cline.svg
+  s_9c6df9bafc0693::t_1522ced606eaac 1-3
+.agents/skills/design-taste-frontend/assets/icons/demo/cloudflare-workers.svg
+  s_9c6df9bafc0693::t_9dfd130b66163e 1-45
+.agents/skills/design-taste-frontend/assets/icons/demo/cloudflare.svg
+  s_9c6df9bafc0693::t_98c9180287cc39 1-4
+.agents/skills/design-taste-frontend/assets/icons/demo/coda.svg
+  s_9c6df9bafc0693::t_ac18c91698a388 1-3
+.agents/skills/design-taste-frontend/assets/icons/demo/codecademy.svg
+  s_9c6df9bafc0693::t_f93e844a11085c 1-14
+.agents/skills/design-taste-frontend/assets/icons/demo/codex.svg
+  s_9c6df9bafc0693::t_588731f71b0138 1-3
+.agents/skills/design-taste-frontend/assets/icons/demo/cohere.svg
+  s_9c6df9bafc0693::t_91d8384824a080 1-5
+.agents/skills/design-taste-frontend/assets/icons/demo/confluence.svg
+  s_9c6df9bafc0693::t_d851b155cba913 1-14
+.agents/skills/design-taste-frontend/assets/icons/demo/consul.svg
+  s_9c6df9bafc0693::t_a7f0a087cded05 1-3
+.agents/skills/design-taste-frontend/assets/icons/demo/contentful.svg
+  s_9c6df9bafc0693::t_fa4315d75aadcb 1-7
+.agents/skills/design-taste-frontend/assets/icons/demo/coreweave.svg
+  s_9c6df9bafc0693::t_473dbc3d1d0ee7 1-4
+.agents/skills/design-taste-frontend/assets/icons/demo/couchdb.svg
+  s_9c6df9bafc0693::t_8bdcb1901db188 1-3
+.agents/skills/design-taste-frontend/assets/icons/demo/coursera.svg
+  s_9c6df9bafc0693::t_d677872f552be5 1-3
+.agents/skills/design-taste-frontend/assets/icons/demo/crewai.svg
+  s_9c6df9bafc0693::t_6f39ec03924c2a 1-6
+.agents/skills/design-taste-frontend/assets/icons/demo/css.svg
+  s_9c6df9bafc0693::t_8f67b81c5ecb1b 1
+.agents/skills/design-taste-frontend/assets/icons/demo/curl.svg
+  s_9c6df9bafc0693::t_59f5d51cd81927 1-6
+.agents/skills/design-taste-frontend/assets/icons/demo/curseforge.svg
+  s_9c6df9bafc0693::t_f6b3387d5050f0 1
+.agents/skills/design-taste-frontend/assets/icons/demo/cursor.svg
+  s_9c6df9bafc0693::t_d07cd063d55031 1-3
+.agents/skills/design-taste-frontend/assets/icons/demo/cypress.svg
+  s_9c6df9bafc0693::t_d80ac63c4189e0 1-27
+.agents/skills/design-taste-frontend/assets/icons/demo/d3.svg
+  s_9c6df9bafc0693::t_fe326be398fa8f 1-34
+.agents/skills/design-taste-frontend/assets/icons/demo/dart.svg
+  s_9c6df9bafc0693::t_be8c5f0663451d 1-17
+.agents/skills/design-taste-frontend/assets/icons/demo/dashlane.svg
+  s_9c6df9bafc0693::t_48c1650d6ce360 1-3
+.agents/skills/design-taste-frontend/assets/icons/demo/databricks.svg
+  s_9c6df9bafc0693::t_352ddb95e9ab28 1-3
+.agents/skills/design-taste-frontend/assets/icons/demo/datadog.svg
+  s_9c6df9bafc0693::t_9fbbd12c768e9b 1-3
+.agents/skills/design-taste-frontend/assets/icons/demo/datocms.svg
+  s_9c6df9bafc0693::t_ceb39587721ea6 1-9
+.agents/skills/design-taste-frontend/assets/icons/demo/db.svg
+  s_9c6df9bafc0693::t_51e91ed14859f4 1
+.agents/skills/design-taste-frontend/assets/icons/demo/dbt.svg
+  s_9c6df9bafc0693::t_c9402f30e3b51c 1-3
+.agents/skills/design-taste-frontend/assets/icons/demo/debian.svg
+  s_9c6df9bafc0693::t_83ebabca3bc3ae 1-14
+.agents/skills/design-taste-frontend/assets/icons/demo/deepgram.svg
+  s_9c6df9bafc0693::t_8663a3187d11ef 1-3
+.agents/skills/design-taste-frontend/assets/icons/demo/deepseek.svg
+  s_9c6df9bafc0693::t_57257af5d6d73e 1-3
+.agents/skills/design-taste-frontend/assets/icons/demo/default.svg
+  s_9c6df9bafc0693::t_d38287f09d101e 1
+.agents/skills/design-taste-frontend/assets/icons/demo/deno.svg
+  s_9c6df9bafc0693::t_71ce92afbab127 1-5
+.agents/skills/design-taste-frontend/assets/icons/demo/dify.svg
+  s_9c6df9bafc0693::t_4d42bd232f98f9 1-5
+.agents/skills/design-taste-frontend/assets/icons/demo/digitalocean.svg
+  s_9c6df9bafc0693::t_7134b3bc365862 1-3
+.agents/skills/design-taste-frontend/assets/icons/demo/discord.svg
+  s_9c6df9bafc0693::t_774827a08f7be6 1-3
+.agents/skills/design-taste-frontend/assets/icons/demo/django.svg
+  s_9c6df9bafc0693::t_4b4327aef66cc0 1-4
+.agents/skills/design-taste-frontend/assets/icons/demo/docker.svg
+  s_9c6df9bafc0693::t_ea1e1d62a99240 1-3
+.agents/skills/design-taste-frontend/assets/icons/demo/docx.svg
+  s_9c6df9bafc0693::t_b73b39d976aaec 1
+.agents/skills/design-taste-frontend/assets/icons/demo/dotnet.svg
+  s_9c6df9bafc0693::t_458b9cb2040526 1-4
+.agents/skills/design-taste-frontend/assets/icons/demo/dribbble.svg
+  s_9c6df9bafc0693::t_365eca1128cf6f 1-4
+.agents/skills/design-taste-frontend/assets/icons/demo/drizzle-orm.svg
+  s_9c6df9bafc0693::t_2fd9a8cc16b3a0 1-3
+.agents/skills/design-taste-frontend/assets/icons/demo/dropbox.svg
+  s_9c6df9bafc0693::t_d36ea657b5370a 1-7
+.agents/skills/design-taste-frontend/assets/icons/demo/drupal.svg
+  s_9c6df9bafc0693::t_e1e3ac68c72cd2 1-3
+.agents/skills/design-taste-frontend/assets/icons/demo/dynatrace.svg
+  s_9c6df9bafc0693::t_b01854bd68362a 1-8
+.agents/skills/design-taste-frontend/assets/icons/demo/ea.svg
+  s_9c6df9bafc0693::t_fed5e665eecb0c 1
+.agents/skills/design-taste-frontend/assets/icons/demo/elasticsearch.svg
+  s_9c6df9bafc0693::t_1d1558268d1a97 1-5
+.agents/skills/design-taste-frontend/assets/icons/demo/electron.svg
+  s_9c6df9bafc0693::t_1a519bbbedf66c 1-3
+.agents/skills/design-taste-frontend/assets/icons/demo/elevenlabs.svg
+  s_9c6df9bafc0693::t_f1b61ba8bde23b 1-3
+.agents/skills/design-taste-frontend/assets/icons/demo/eml.svg
+  s_9c6df9bafc0693::t_b36152ff3082df 1
+.agents/skills/design-taste-frontend/assets/icons/demo/envoy.svg
+  s_9c6df9bafc0693::t_c0ecd3dfc467bb 1-5
+.agents/skills/design-taste-frontend/assets/icons/demo/epic-games.svg
+  s_9c6df9bafc0693::t_278d1fcc3d62af 1
+.agents/skills/design-taste-frontend/assets/icons/demo/epub.svg
+  s_9c6df9bafc0693::t_035e4c632e19df 1
+.agents/skills/design-taste-frontend/assets/icons/demo/esbuild.svg
+  s_9c6df9bafc0693::t_7e31a7104be525 1-4
+.agents/skills/design-taste-frontend/assets/icons/demo/eslint.svg
+  s_9c6df9bafc0693::t_68493e5b9888dc 1-4
+.agents/skills/design-taste-frontend/assets/icons/demo/ethereum.svg
+  s_9c6df9bafc0693::t_8fc1462982db86 1-8
+.agents/skills/design-taste-frontend/assets/icons/demo/evernote.svg
+  s_9c6df9bafc0693::t_744b0eb62f972c 1
+.agents/skills/design-taste-frontend/assets/icons/demo/expo.svg
+  s_9c6df9bafc0693::t_1f6f4700e7805b 1-3
+.agents/skills/design-taste-frontend/assets/icons/demo/express.svg
+  s_9c6df9bafc0693::t_cffed7f1fb4202 1-3
+.agents/skills/design-taste-frontend/assets/icons/demo/facebook.svg
+  s_9c6df9bafc0693::t_4d5bbeb953d34a 1-4
+.agents/skills/design-taste-frontend/assets/icons/demo/fastapi.svg
+  s_9c6df9bafc0693::t_85b1ccfeb145ba 1-3
+.agents/skills/design-taste-frontend/assets/icons/demo/fastify.svg
+  s_9c6df9bafc0693::t_3eebb37c95cf15 1-3
+.agents/skills/design-taste-frontend/assets/icons/demo/fastly.svg
+  s_9c6df9bafc0693::t_cfa7d0454c1fb0 1-3
+.agents/skills/design-taste-frontend/assets/icons/demo/fedora.svg
+  s_9c6df9bafc0693::t_c52324fc08c064 1-5
+.agents/skills/design-taste-frontend/assets/icons/demo/figma-file.svg
+  s_9c6df9bafc0693::t_46dddb50d176fd 1-7
+.agents/skills/design-taste-frontend/assets/icons/demo/figma.svg
+  s_9c6df9bafc0693::t_ba4cfd1bb09fb4 1-7
+.agents/skills/design-taste-frontend/assets/icons/demo/firebase.svg
+  s_9c6df9bafc0693::t_19ad9b279f33c6 1-6
+.agents/skills/design-taste-frontend/assets/icons/demo/firefox.svg
+  s_9c6df9bafc0693::t_b467303412aa6c 1-106
+.agents/skills/design-taste-frontend/assets/icons/demo/flask.svg
+  s_9c6df9bafc0693::t_afb2795c655671 1-10
+.agents/skills/design-taste-frontend/assets/icons/demo/flutter.svg
+  s_9c6df9bafc0693::t_d4de74d5fc2f58 1-18
+.agents/skills/design-taste-frontend/assets/icons/demo/fly.svg
+  s_9c6df9bafc0693::t_1d745e88c5da49 1-12
+.agents/skills/design-taste-frontend/assets/icons/demo/font.svg
+  s_9c6df9bafc0693::t_ba96fb340e1f70 1
+.agents/skills/design-taste-frontend/assets/icons/demo/framer.svg
+  s_9c6df9bafc0693::t_3b55a7ab0b0a99 1-3
+.agents/skills/design-taste-frontend/assets/icons/demo/frontapp.svg
+  s_9c6df9bafc0693::t_c851f9e61a469e 1-11
+.agents/skills/design-taste-frontend/assets/icons/demo/game-analytics.svg
+  s_9c6df9bafc0693::t_06fe3a28963480 1-3
+.agents/skills/design-taste-frontend/assets/icons/demo/gdoc.svg
+  s_9c6df9bafc0693::t_40d2ae29549feb 1
+.agents/skills/design-taste-frontend/assets/icons/demo/gemini.svg
+  s_9c6df9bafc0693::t_c31a64bacbaa3a 1-103
+.agents/skills/design-taste-frontend/assets/icons/demo/getyourguide.svg
+  s_9c6df9bafc0693::t_8bd951cb36d72a 1-3
+.agents/skills/design-taste-frontend/assets/icons/demo/ghost.svg
+  s_9c6df9bafc0693::t_12098b5db6fe69 1-16
+.agents/skills/design-taste-frontend/assets/icons/demo/git.svg
+  s_9c6df9bafc0693::t_d3558ef080a257 1-3
+.agents/skills/design-taste-frontend/assets/icons/demo/github-actions.svg
+  s_9c6df9bafc0693::t_f612344c655969 1-6
+.agents/skills/design-taste-frontend/assets/icons/demo/github-copilot.svg
+  s_9c6df9bafc0693::t_92da85cee7009b 1-3
+.agents/skills/design-taste-frontend/assets/icons/demo/github.svg
+  s_9c6df9bafc0693::t_13a83d949a60d6 1-3
+.agents/skills/design-taste-frontend/assets/icons/demo/gitlab.svg
+  s_9c6df9bafc0693::t_aad1ada197304a 1-6
+.agents/skills/design-taste-frontend/assets/icons/demo/gmail.svg
+  s_9c6df9bafc0693::t_d8b52d8845c704 1-25
+.agents/skills/design-taste-frontend/assets/icons/demo/go.svg
+  s_9c6df9bafc0693::t_ca6aeed82042f3 1-3
+.agents/skills/design-taste-frontend/assets/icons/demo/godot.svg
+  s_9c6df9bafc0693::t_5b200622ea97ab 1-6
+.agents/skills/design-taste-frontend/assets/icons/demo/gog.svg
+  s_9c6df9bafc0693::t_82149ba47a7d1f 1
+.agents/skills/design-taste-frontend/assets/icons/demo/google-ads.svg
+  s_9c6df9bafc0693::t_ce920964ca3f6f 1-5
+.agents/skills/design-taste-frontend/assets/icons/demo/google-analytics.svg
+  s_9c6df9bafc0693::t_b71b2aeeaedb0b 1-4
+.agents/skills/design-taste-frontend/assets/icons/demo/google-bard.svg
+  s_9c6df9bafc0693::t_58d3380d00f221 1-22
+.agents/skills/design-taste-frontend/assets/icons/demo/google-calendar.svg
+  s_9c6df9bafc0693::t_4d486ce6554100 1-32
+.agents/skills/design-taste-frontend/assets/icons/demo/google-chat.svg
+  s_9c6df9bafc0693::t_a9b87d62910ddb 1
+.agents/skills/design-taste-frontend/assets/icons/demo/google-chrome.svg
+  s_9c6df9bafc0693::t_314c6e34884143 1-7
+.agents/skills/design-taste-frontend/assets/icons/demo/google-cloud.svg
+  s_9c6df9bafc0693::t_d61ca09c1b9451 1-6
+.agents/skills/design-taste-frontend/assets/icons/demo/google-docs.svg
+  s_9c6df9bafc0693::t_7c74411ec8cd3e 1
+.agents/skills/design-taste-frontend/assets/icons/demo/google-drive.svg
+  s_9c6df9bafc0693::t_2652661cdc65ba 1-28
+.agents/skills/design-taste-frontend/assets/icons/demo/google-forms.svg
+  s_9c6df9bafc0693::t_a7d9d2e6d8ff8a 1
+.agents/skills/design-taste-frontend/assets/icons/demo/google-keep.svg
+  s_9c6df9bafc0693::t_34482e0eea1723 1-49
+.agents/skills/design-taste-frontend/assets/icons/demo/google-maps.svg
+  s_9c6df9bafc0693::t_79a456455d6149 1-7
+.agents/skills/design-taste-frontend/assets/icons/demo/google-meet.svg
+  s_9c6df9bafc0693::t_938d92cf8bca74 1-32
+.agents/skills/design-taste-frontend/assets/icons/demo/google-pay.svg
+  s_9c6df9bafc0693::t_a31d9f08a1c936 1-9
+.agents/skills/design-taste-frontend/assets/icons/demo/google-photos.svg
+  s_9c6df9bafc0693::t_8f80dbf11c8282 1-24
+.agents/skills/design-taste-frontend/assets/icons/demo/google-play.svg
+  s_9c6df9bafc0693::t_61624f6db030d6 1-6
+.agents/skills/design-taste-frontend/assets/icons/demo/google-sheets.svg
+  s_9c6df9bafc0693::t_8edcfe130abbef 1
+.agents/skills/design-taste-frontend/assets/icons/demo/google-slides.svg
+  s_9c6df9bafc0693::t_fed0756581006d 1
+.agents/skills/design-taste-frontend/assets/icons/demo/google-tasks.svg
+  s_9c6df9bafc0693::t_46b30965133a69 1
+.agents/skills/design-taste-frontend/assets/icons/demo/gradio.svg
+  s_9c6df9bafc0693::t_7f0d0a78896135 1-19
+.agents/skills/design-taste-frontend/assets/icons/demo/grafana.svg
+  s_9c6df9bafc0693::t_bd765047760ff2 1-9
+.agents/skills/design-taste-frontend/assets/icons/demo/graphql.svg
+  s_9c6df9bafc0693::t_548d208871d55b 1-3
+.agents/skills/design-taste-frontend/assets/icons/demo/grok.svg
+  s_9c6df9bafc0693::t_a2494e3c8ae426 1-3
+.agents/skills/design-taste-frontend/assets/icons/demo/groq.svg
+  s_9c6df9bafc0693::t_bd359d96848bd4 1-3
+.agents/skills/design-taste-frontend/assets/icons/demo/grpc.svg
+  s_9c6df9bafc0693::t_adeaddbe9deb3e 1-16
+.agents/skills/design-taste-frontend/assets/icons/demo/gsap.svg
+  s_9c6df9bafc0693::t_ee73386a5c85bf 1-3
+.agents/skills/design-taste-frontend/assets/icons/demo/gsheet.svg
+  s_9c6df9bafc0693::t_67b72248792632 1
+.agents/skills/design-taste-frontend/assets/icons/demo/gslides.svg
+  s_9c6df9bafc0693::t_3a478ff972af00 1
+.agents/skills/design-taste-frontend/assets/icons/demo/gusto.svg
+  s_9c6df9bafc0693::t_1b62f517c4f87d 1-3
+.agents/skills/design-taste-frontend/assets/icons/demo/hashicorp.svg
+  s_9c6df9bafc0693::t_76c2e3c03275c2 1-3
+.agents/skills/design-taste-frontend/assets/icons/demo/hashnode.svg
+  s_9c6df9bafc0693::t_91ccd1f3dca064 1-3
+.agents/skills/design-taste-frontend/assets/icons/demo/haskell.svg
+  s_9c6df9bafc0693::t_80207b0861ab51 1-5
+.agents/skills/design-taste-frontend/assets/icons/demo/heap.svg
+  s_9c6df9bafc0693::t_8cfd52395b5a6a 1-6
+.agents/skills/design-taste-frontend/assets/icons/demo/helm.svg
+  s_9c6df9bafc0693::t_9a19fb0f748c48 1-4
+.agents/skills/design-taste-frontend/assets/icons/demo/helpscout.svg
+  s_9c6df9bafc0693::t_5ac0e73a69af94 1-3
+.agents/skills/design-taste-frontend/assets/icons/demo/heroku.svg
+  s_9c6df9bafc0693::t_9dd127224597ae 1-3
+.agents/skills/design-taste-frontend/assets/icons/demo/homebrew.svg
+  s_9c6df9bafc0693::t_b3c50494d1a0ac 1-9
+.agents/skills/design-taste-frontend/assets/icons/demo/hono.svg
+  s_9c6df9bafc0693::t_58d69779de15ea 1-4
+.agents/skills/design-taste-frontend/assets/icons/demo/hotjar.svg
+  s_9c6df9bafc0693::t_5cad183eac9e24 1-3
+.agents/skills/design-taste-frontend/assets/icons/demo/html.svg
+  s_9c6df9bafc0693::t_0090e4b607d273 1
+.agents/skills/design-taste-frontend/assets/icons/demo/htmx.svg
+  s_9c6df9bafc0693::t_b518a1843b3942 1-5
+.agents/skills/design-taste-frontend/assets/icons/demo/httpie.svg
+  s_9c6df9bafc0693::t_38a270a56098fc 1-3
+.agents/skills/design-taste-frontend/assets/icons/demo/hubspot.svg
+  s_9c6df9bafc0693::t_23f81729ab313b 1-9
+.agents/skills/design-taste-frontend/assets/icons/demo/hugging-face.svg
+  s_9c6df9bafc0693::t_b1dcc1a12696dd 1-8
+.agents/skills/design-taste-frontend/assets/icons/demo/ibm.svg
+  s_9c6df9bafc0693::t_86d0e1a3661cee 1-3
+.agents/skills/design-taste-frontend/assets/icons/demo/icons-credits.json
+  s_9c6df9bafc0693::t_2783608b7b4b52 1-10672
+.agents/skills/design-taste-frontend/assets/icons/demo/illustrator.svg
+  s_9c6df9bafc0693::t_0cf3e2d255f868 1-4
+.agents/skills/design-taste-frontend/assets/icons/demo/image.svg
+  s_9c6df9bafc0693::t_177ba5baa106fb 1
+.agents/skills/design-taste-frontend/assets/icons/demo/indesign.svg
+  s_9c6df9bafc0693::t_52c49a6ac1357e 1-4
+.agents/skills/design-taste-frontend/assets/icons/demo/influxdb.svg
+  s_9c6df9bafc0693::t_26400f298e03af 1-3
+.agents/skills/design-taste-frontend/assets/icons/demo/insomnia.svg
+  s_9c6df9bafc0693::t_4daaddfb9e2eb5 1-11
+.agents/skills/design-taste-frontend/assets/icons/demo/instagram.svg
+  s_9c6df9bafc0693::t_9101604b16c6c2 1-3
+.agents/skills/design-taste-frontend/assets/icons/demo/intel.svg
+  s_9c6df9bafc0693::t_365c7cf90c1fbf 1-4
+.agents/skills/design-taste-frontend/assets/icons/demo/intellij-idea.svg
+  s_9c6df9bafc0693::t_1ef07fa6a52e23 1-39
+.agents/skills/design-taste-frontend/assets/icons/demo/intercom.svg
+  s_9c6df9bafc0693::t_e9838f25432f8a 1-3
+.agents/skills/design-taste-frontend/assets/icons/demo/invision.svg
+  s_9c6df9bafc0693::t_14d01955d6d0e5 1-5
+.agents/skills/design-taste-frontend/assets/icons/demo/ios.svg
+  s_9c6df9bafc0693::t_3121ea562d09f2 1-3
+.agents/skills/design-taste-frontend/assets/icons/demo/itch-io.svg
+  s_9c6df9bafc0693::t_822347d503e961 1
+.agents/skills/design-taste-frontend/assets/icons/demo/java.svg
+  s_9c6df9bafc0693::t_3a4c68564e19d8 1-10
+.agents/skills/design-taste-frontend/assets/icons/demo/javascript.svg
+  s_9c6df9bafc0693::t_85c84b729fd5a0 1-5
+.agents/skills/design-taste-frontend/assets/icons/demo/jenkins.svg
+  s_9c6df9bafc0693::t_36efbe9c625aff 1-69
+.agents/skills/design-taste-frontend/assets/icons/demo/jest.svg
+  s_9c6df9bafc0693::t_c4cad6807c01d4 1-4
+.agents/skills/design-taste-frontend/assets/icons/demo/jetbrains.svg
+  s_9c6df9bafc0693::t_69a798c5584091 1-4
+.agents/skills/design-taste-frontend/assets/icons/demo/jfrog.svg
+  s_9c6df9bafc0693::t_80a39adc5f8502 1-3
+.agents/skills/design-taste-frontend/assets/icons/demo/jira.svg
+  s_9c6df9bafc0693::t_8cd31f63833e2e 1-15
+.agents/skills/design-taste-frontend/assets/icons/demo/joomla.svg
+  s_9c6df9bafc0693::t_5f442c3c70c031 1-6
+.agents/skills/design-taste-frontend/assets/icons/demo/js.svg
+  s_9c6df9bafc0693::t_907785eb97189d 1
+.agents/skills/design-taste-frontend/assets/icons/demo/json.svg
+  s_9c6df9bafc0693::t_be270e27f3e7a4 1
+.agents/skills/design-taste-frontend/assets/icons/demo/jupyter.svg
+  s_9c6df9bafc0693::t_9ea39849879de4 1-8
+.agents/skills/design-taste-frontend/assets/icons/demo/kafka.svg
+  s_9c6df9bafc0693::t_27dc20ea4932f0 1-3
+.agents/skills/design-taste-frontend/assets/icons/demo/keynote.svg
+  s_9c6df9bafc0693::t_b2783acae2171f 1
+.agents/skills/design-taste-frontend/assets/icons/demo/khan_academy.svg
+  s_9c6df9bafc0693::t_a36e5171709a34 1-5
+.agents/skills/design-taste-frontend/assets/icons/demo/kiro.svg
+  s_9c6df9bafc0693::t_95bdd8c5ba0a20 1-5
+.agents/skills/design-taste-frontend/assets/icons/demo/kong.svg
+  s_9c6df9bafc0693::t_010a9ec5726725 1-6
+.agents/skills/design-taste-frontend/assets/icons/demo/kotlin.svg
+  s_9c6df9bafc0693::t_750ee8014d188f 1-10
+.agents/skills/design-taste-frontend/assets/icons/demo/kraken.svg
+  s_9c6df9bafc0693::t_4b9fc0a8810e47 1-58
+.agents/skills/design-taste-frontend/assets/icons/demo/kubernetes.svg
+  s_9c6df9bafc0693::t_a0c02f0c61c34e 1-5
+.agents/skills/design-taste-frontend/assets/icons/demo/lancedb.svg
+  s_9c6df9bafc0693::t_4e47b4489ca992 1-3
+.agents/skills/design-taste-frontend/assets/icons/demo/langchain.svg
+  s_9c6df9bafc0693::t_8b9018b2629433 1-3
+.agents/skills/design-taste-frontend/assets/icons/demo/langfuse.svg
+  s_9c6df9bafc0693::t_1049e3201b9197 1-8
+.agents/skills/design-taste-frontend/assets/icons/demo/laravel.svg
+  s_9c6df9bafc0693::t_e54701d0b6b2ff 1-3
+.agents/skills/design-taste-frontend/assets/icons/demo/linear.svg
+  s_9c6df9bafc0693::t_ba5f7b8dd8ddc3 1-3
+.agents/skills/design-taste-frontend/assets/icons/demo/linkedin.svg
+  s_9c6df9bafc0693::t_a91049fb3f95e5 1-3
+.agents/skills/design-taste-frontend/assets/icons/demo/linkerd.svg
+  s_9c6df9bafc0693::t_129568d01273df 1-44
+.agents/skills/design-taste-frontend/assets/icons/demo/linode.svg
+  s_9c6df9bafc0693::t_11519cf01e7781 1-5
+.agents/skills/design-taste-frontend/assets/icons/demo/linux-tux.svg
+  s_9c6df9bafc0693::t_358db76cf3bf7f 1-118
+.agents/skills/design-taste-frontend/assets/icons/demo/livekit.svg
+  s_9c6df9bafc0693::t_07de9445b3bbb9 1-4
+.agents/skills/design-taste-frontend/assets/icons/demo/log.svg
+  s_9c6df9bafc0693::t_8c660b8fd6965f 1
+.agents/skills/design-taste-frontend/assets/icons/demo/looker.svg
+  s_9c6df9bafc0693::t_ccf9cb8efaaa29 1-6
+.agents/skills/design-taste-frontend/assets/icons/demo/loom.svg
+  s_9c6df9bafc0693::t_1bc7606e3cb5f7 1-3
+.agents/skills/design-taste-frontend/assets/icons/demo/lovable.svg
+  s_9c6df9bafc0693::t_863391ab6aff13 1-106
+.agents/skills/design-taste-frontend/assets/icons/demo/lua.svg
+  s_9c6df9bafc0693::t_806a90eabde55f 1-9
+.agents/skills/design-taste-frontend/assets/icons/demo/mailchimp.svg
+  s_9c6df9bafc0693::t_39adf89cd72260 1-3
+.agents/skills/design-taste-frontend/assets/icons/demo/mailgun.svg
+  s_9c6df9bafc0693::t_34f172609d7c08 1-3
+.agents/skills/design-taste-frontend/assets/icons/demo/mariadb.svg
+  s_9c6df9bafc0693::t_680dc047a81646 1-5
+.agents/skills/design-taste-frontend/assets/icons/demo/mastercard.svg
+  s_9c6df9bafc0693::t_3585c7370d745d 1-6
+.agents/skills/design-taste-frontend/assets/icons/demo/mastodon.svg
+  s_9c6df9bafc0693::t_63548cbb32b136 1-4
+.agents/skills/design-taste-frontend/assets/icons/demo/material-ui.svg
+  s_9c6df9bafc0693::t_a3594081012733 1-3
+.agents/skills/design-taste-frontend/assets/icons/demo/mcp.svg
+  s_9c6df9bafc0693::t_7a840c96fd5c93 1-3
+.agents/skills/design-taste-frontend/assets/icons/demo/md.svg
+  s_9c6df9bafc0693::t_f7cb6e8e53181d 1
+.agents/skills/design-taste-frontend/assets/icons/demo/medium.svg
+  s_9c6df9bafc0693::t_ddf867dd904fcf 1-3
+.agents/skills/design-taste-frontend/assets/icons/demo/medusa.svg
+  s_9c6df9bafc0693::t_fe0c2b651ec4f2 1-9
+.agents/skills/design-taste-frontend/assets/icons/demo/meilisearch.svg
+  s_9c6df9bafc0693::t_5d9a512cdda960 1-19
+.agents/skills/design-taste-frontend/assets/icons/demo/mem0.svg
+  s_9c6df9bafc0693::t_68b549cca496ad 1-3
+.agents/skills/design-taste-frontend/assets/icons/demo/messenger.svg
+  s_9c6df9bafc0693::t_5c42d0274f47e7 1-12
+.agents/skills/design-taste-frontend/assets/icons/demo/meta.svg
+  s_9c6df9bafc0693::t_8f1e4901809252 1-17
+.agents/skills/design-taste-frontend/assets/icons/demo/metabase.svg
+  s_9c6df9bafc0693::t_6e8acefb883156 1-24
+.agents/skills/design-taste-frontend/assets/icons/demo/metamask.svg
+  s_9c6df9bafc0693::t_71d42b1c24d50b 1-31
+.agents/skills/design-taste-frontend/assets/icons/demo/micron.svg
+  s_9c6df9bafc0693::t_6c5ed1fa7719c1 1-3
+.agents/skills/design-taste-frontend/assets/icons/demo/microsoft-edge.svg
+  s_9c6df9bafc0693::t_f81bf1550f9819 1-41
+.agents/skills/design-taste-frontend/assets/icons/demo/midjourney.svg
+  s_9c6df9bafc0693::t_5d33aa9492fc1b 1-3
+.agents/skills/design-taste-frontend/assets/icons/demo/milvus.svg
+  s_9c6df9bafc0693::t_898398ddceb07c 1-3
+.agents/skills/design-taste-frontend/assets/icons/demo/miro.svg
+  s_9c6df9bafc0693::t_9695b88ce502a8 1-4
+.agents/skills/design-taste-frontend/assets/icons/demo/mistral.svg
+  s_9c6df9bafc0693::t_5b039c286a7a9d 1-28
+.agents/skills/design-taste-frontend/assets/icons/demo/mixpanel.svg
+  s_9c6df9bafc0693::t_e175421aaba285 1-17
+.agents/skills/design-taste-frontend/assets/icons/demo/mocha.svg
+  s_9c6df9bafc0693::t_fddc17783d5b8e 1-4
+.agents/skills/design-taste-frontend/assets/icons/demo/modrinth.svg
+  s_9c6df9bafc0693::t_df316513672559 1
+.agents/skills/design-taste-frontend/assets/icons/demo/monday.svg
+  s_9c6df9bafc0693::t_6d6352c74ed87e 1-5
+.agents/skills/design-taste-frontend/assets/icons/demo/mongodb.svg
+  s_9c6df9bafc0693::t_480862bf32c475 1-3
+.agents/skills/design-taste-frontend/assets/icons/demo/mysql.svg
+  s_9c6df9bafc0693::t_7702673c3ae792 1-2
+.agents/skills/design-taste-frontend/assets/icons/demo/n8n.svg
+  s_9c6df9bafc0693::t_9ce67f6ba0f79f 1-3
+.agents/skills/design-taste-frontend/assets/icons/demo/nats.svg
+  s_9c6df9bafc0693::t_c879cb302df495 1-7
+.agents/skills/design-taste-frontend/assets/icons/demo/neo4j.svg
+  s_9c6df9bafc0693::t_cb18a813899542 1-5
+.agents/skills/design-taste-frontend/assets/icons/demo/neon.svg
+  s_9c6df9bafc0693::t_b0e0fdd141c38d 1-16
+.agents/skills/design-taste-frontend/assets/icons/demo/neovim.svg
+  s_9c6df9bafc0693::t_7b3a2753eff41f 1-37
+.agents/skills/design-taste-frontend/assets/icons/demo/nestjs.svg
+  s_9c6df9bafc0693::t_b52d5364fa9077 1-3
+.agents/skills/design-taste-frontend/assets/icons/demo/netflix.svg
+  s_9c6df9bafc0693::t_d07f4534c5f9c9 1-17
+.agents/skills/design-taste-frontend/assets/icons/demo/netlify.svg
+  s_9c6df9bafc0693::t_fcf5e6957d8ce3 1-9
+.agents/skills/design-taste-frontend/assets/icons/demo/new-relic.svg
+  s_9c6df9bafc0693::t_a2e62a3040aadd 1-5
+.agents/skills/design-taste-frontend/assets/icons/demo/nextjs.svg
+  s_9c6df9bafc0693::t_0b7b00fb2fb881 1-21
+.agents/skills/design-taste-frontend/assets/icons/demo/nginx.svg
+  s_9c6df9bafc0693::t_74d3b80ad7721f 1-4
+.agents/skills/design-taste-frontend/assets/icons/demo/ngrok.svg
+  s_9c6df9bafc0693::t_bf592217ce2d45 1-3
+.agents/skills/design-taste-frontend/assets/icons/demo/nodejs.svg
+  s_9c6df9bafc0693::t_35017f0902c3b3 1-3
+.agents/skills/design-taste-frontend/assets/icons/demo/nomad.svg
+  s_9c6df9bafc0693::t_575e2e24fe483a 1-3
+.agents/skills/design-taste-frontend/assets/icons/demo/notion.svg
+  s_9c6df9bafc0693::t_9633c05146ed13 1-4
+.agents/skills/design-taste-frontend/assets/icons/demo/npm.svg
+  s_9c6df9bafc0693::t_b4952e7ac7d4f8 1-4
+.agents/skills/design-taste-frontend/assets/icons/demo/nuxt.svg
+  s_9c6df9bafc0693::t_aedf7a728479d8 1-3
+.agents/skills/design-taste-frontend/assets/icons/demo/nvidia.svg
+  s_9c6df9bafc0693::t_3f569116bf992c 1-4
+.agents/skills/design-taste-frontend/assets/icons/demo/nx.svg
+  s_9c6df9bafc0693::t_8f3146e33419f8 1-5
+.agents/skills/design-taste-frontend/assets/icons/demo/obsidian.svg
+  s_9c6df9bafc0693::t_d023203c75105c 1-47
+.agents/skills/design-taste-frontend/assets/icons/demo/odp.svg
+  s_9c6df9bafc0693::t_6fe7c9dc42ee58 1
+.agents/skills/design-taste-frontend/assets/icons/demo/ods.svg
+  s_9c6df9bafc0693::t_feed595b1da9ef 1
+.agents/skills/design-taste-frontend/assets/icons/demo/odt.svg
+  s_9c6df9bafc0693::t_180fb4824f5a3e 1
+.agents/skills/design-taste-frontend/assets/icons/demo/okta.svg
+  s_9c6df9bafc0693::t_6134bb55bf25da 1-3
+.agents/skills/design-taste-frontend/assets/icons/demo/ollama.svg
+  s_9c6df9bafc0693::t_5e325e492f3c7a 1-3
+.agents/skills/design-taste-frontend/assets/icons/demo/onedrive.svg
+  s_9c6df9bafc0693::t_c14bea6e18d744 1-6
+.agents/skills/design-taste-frontend/assets/icons/demo/openai.svg
+  s_9c6df9bafc0693::t_9c92d106fb4a15 1-3
+.agents/skills/design-taste-frontend/assets/icons/demo/openapi.svg
+  s_9c6df9bafc0693::t_8d925f05ee8b27 1-14
+.agents/skills/design-taste-frontend/assets/icons/demo/opengl.svg
+  s_9c6df9bafc0693::t_61cd9bfcb94c14 1-3
+.agents/skills/design-taste-frontend/assets/icons/demo/openrouter.svg
+  s_9c6df9bafc0693::t_586b0daed4cd06 1-3
+.agents/skills/design-taste-frontend/assets/icons/demo/opensearch.svg
+  s_9c6df9bafc0693::t_5437fb28545f1d 1-5
+.agents/skills/design-taste-frontend/assets/icons/demo/openshift.svg
+  s_9c6df9bafc0693::t_2646191c051089 1-16
+.agents/skills/design-taste-frontend/assets/icons/demo/openstack.svg
+  s_9c6df9bafc0693::t_fc5842187e9eb8 1-3
+.agents/skills/design-taste-frontend/assets/icons/demo/opentelemetry.svg
+  s_9c6df9bafc0693::t_3c98453ee1baef 1-4
+.agents/skills/design-taste-frontend/assets/icons/demo/opera.svg
+  s_9c6df9bafc0693::t_b7482e7fb1e7ac 1-18
+.agents/skills/design-taste-frontend/assets/icons/demo/opsgenie.svg
+  s_9c6df9bafc0693::t_dfdf1146bd7af9 1-15
+.agents/skills/design-taste-frontend/assets/icons/demo/oracle.svg
+  s_9c6df9bafc0693::t_736386c783f7da 1-3
+.agents/skills/design-taste-frontend/assets/icons/demo/p5js.svg
+  s_9c6df9bafc0693::t_08180238044892 1-3
+.agents/skills/design-taste-frontend/assets/icons/demo/packer.svg
+  s_9c6df9bafc0693::t_bcb6236d71ab51 1-4
+.agents/skills/design-taste-frontend/assets/icons/demo/pagerduty.svg
+  s_9c6df9bafc0693::t_2f6d892808b4d1 1-3
+.agents/skills/design-taste-frontend/assets/icons/demo/payload.svg
+  s_9c6df9bafc0693::t_88a85d5cc51751 1-3
+.agents/skills/design-taste-frontend/assets/icons/demo/paypal.svg
+  s_9c6df9bafc0693::t_44c1cff1e6db32 1-6
+.agents/skills/design-taste-frontend/assets/icons/demo/pdf.svg
+  s_9c6df9bafc0693::t_d8d2293355181a 1
+.agents/skills/design-taste-frontend/assets/icons/demo/penpot.svg
+  s_9c6df9bafc0693::t_302ba00609d61a 1-3
+.agents/skills/design-taste-frontend/assets/icons/demo/perplexity.svg
+  s_9c6df9bafc0693::t_4856d1542ea45f 1-3
+.agents/skills/design-taste-frontend/assets/icons/demo/phoenix.svg
+  s_9c6df9bafc0693::t_442a2c486b3e8c 1-3
+.agents/skills/design-taste-frontend/assets/icons/demo/photoshop.svg
+  s_9c6df9bafc0693::t_df545effff1809 1-4
+.agents/skills/design-taste-frontend/assets/icons/demo/php.svg
+  s_9c6df9bafc0693::t_efab3b543e3238 1-34
+.agents/skills/design-taste-frontend/assets/icons/demo/pinecone.svg
+  s_9c6df9bafc0693::t_e47d0b7cc42ea9 1-3
+.agents/skills/design-taste-frontend/assets/icons/demo/pinterest.svg
+  s_9c6df9bafc0693::t_b89c8622d8b7ef 1-3
+.agents/skills/design-taste-frontend/assets/icons/demo/pipecat.svg
+  s_9c6df9bafc0693::t_57ac930e82e3a3 1-3
+.agents/skills/design-taste-frontend/assets/icons/demo/pixijs.svg
+  s_9c6df9bafc0693::t_98161568e8146c 1-3
+.agents/skills/design-taste-frontend/assets/icons/demo/planetscale.svg
+  s_9c6df9bafc0693::t_2549e7f07484ff 1-3
+.agents/skills/design-taste-frontend/assets/icons/demo/playstation.svg
+  s_9c6df9bafc0693::t_c648b0d8a64942 1
+.agents/skills/design-taste-frontend/assets/icons/demo/playwright.svg
+  s_9c6df9bafc0693::t_5bcae6681460d1 1-9
+.agents/skills/design-taste-frontend/assets/icons/demo/pluralsight.svg
+  s_9c6df9bafc0693::t_22326ab606a133 1-11
+.agents/skills/design-taste-frontend/assets/icons/demo/pnpm.svg
+  s_9c6df9bafc0693::t_0c3ffc94b1324f 1-4
+.agents/skills/design-taste-frontend/assets/icons/demo/postgres.svg
+  s_9c6df9bafc0693::t_7d8f85e996e6d4 1-7
+.agents/skills/design-taste-frontend/assets/icons/demo/posthog.svg
+  s_9c6df9bafc0693::t_8ed54ab4ec0d2b 1-6
+.agents/skills/design-taste-frontend/assets/icons/demo/postman.svg
+  s_9c6df9bafc0693::t_bed0b1d55f60a8 1-25
+.agents/skills/design-taste-frontend/assets/icons/demo/power-bi.svg
+  s_9c6df9bafc0693::t_5dc683d15257dc 1-25
+.agents/skills/design-taste-frontend/assets/icons/demo/pptx.svg
+  s_9c6df9bafc0693::t_6fd9c927fa7222 1
+.agents/skills/design-taste-frontend/assets/icons/demo/premiere.svg
+  s_9c6df9bafc0693::t_c8bdb3683529b5 1-4
+.agents/skills/design-taste-frontend/assets/icons/demo/prettier.svg
+  s_9c6df9bafc0693::t_ff54cc5460c49f 1-43
+.agents/skills/design-taste-frontend/assets/icons/demo/prisma.svg
+  s_9c6df9bafc0693::t_341ed4b1ae949f 1-3
+.agents/skills/design-taste-frontend/assets/icons/demo/producthunt.svg
+  s_9c6df9bafc0693::t_7eedf0d306395f 1-12
+.agents/skills/design-taste-frontend/assets/icons/demo/prometheus.svg
+  s_9c6df9bafc0693::t_48bb5221cc8974 1-3
+.agents/skills/design-taste-frontend/assets/icons/demo/psd.svg
+  s_9c6df9bafc0693::t_c0f1577b7d447b 1
+.agents/skills/design-taste-frontend/assets/icons/demo/pulumi.svg
+  s_9c6df9bafc0693::t_0f8300bc3141f7 1-5
+.agents/skills/design-taste-frontend/assets/icons/demo/puppeteer.svg
+  s_9c6df9bafc0693::t_d96e80a49643ce 1-8
+.agents/skills/design-taste-frontend/assets/icons/demo/py.svg
+  s_9c6df9bafc0693::t_ed5db84c2f6dda 1
+.agents/skills/design-taste-frontend/assets/icons/demo/pycharm.svg
+  s_9c6df9bafc0693::t_b04be300deb531 1-60
+.agents/skills/design-taste-frontend/assets/icons/demo/python.svg
+  s_9c6df9bafc0693::t_a95c0aedea4f43 1-14
+.agents/skills/design-taste-frontend/assets/icons/demo/pytorch.svg
+  s_9c6df9bafc0693::t_d3a8a21e389d18 1-3
+.agents/skills/design-taste-frontend/assets/icons/demo/qdrant.svg
+  s_9c6df9bafc0693::t_24f5fc04d5dd75 1-17
+.agents/skills/design-taste-frontend/assets/icons/demo/qualcomm.svg
+  s_9c6df9bafc0693::t_23b209395091a1 1-3
+.agents/skills/design-taste-frontend/assets/icons/demo/quickbooks.svg
+  s_9c6df9bafc0693::t_0fdda566086be6 1
+.agents/skills/design-taste-frontend/assets/icons/demo/qwik.svg
+  s_9c6df9bafc0693::t_796522ade6830a 1-5
+.agents/skills/design-taste-frontend/assets/icons/demo/rabbitmq.svg
+  s_9c6df9bafc0693::t_c447bd119004ec 1-3
+.agents/skills/design-taste-frontend/assets/icons/demo/rails.svg
+  s_9c6df9bafc0693::t_30c506ea2a2450 1-4
+.agents/skills/design-taste-frontend/assets/icons/demo/railway.svg
+  s_9c6df9bafc0693::t_0119b4ba5d30d5 1-3
+.agents/skills/design-taste-frontend/assets/icons/demo/rancher.svg
+  s_9c6df9bafc0693::t_5543339497d268 1-3
+.agents/skills/design-taste-frontend/assets/icons/demo/raspberry-pi.svg
+  s_9c6df9bafc0693::t_c326354598c8f1 1-16
+.agents/skills/design-taste-frontend/assets/icons/demo/react.svg
+  s_9c6df9bafc0693::t_c8294389e89e70 1-3
+.agents/skills/design-taste-frontend/assets/icons/demo/reddit.svg
+  s_9c6df9bafc0693::t_a8ab1ad1ef943c 1-4
+.agents/skills/design-taste-frontend/assets/icons/demo/redhat.svg
+  s_9c6df9bafc0693::t_a34105576107fb 1-4
+.agents/skills/design-taste-frontend/assets/icons/demo/redis.svg
+  s_9c6df9bafc0693::t_b4bee547bd6064 1-13
+.agents/skills/design-taste-frontend/assets/icons/demo/remix.svg
+  s_9c6df9bafc0693::t_bae540aa5b6ff0 1-3
+.agents/skills/design-taste-frontend/assets/icons/demo/resend.svg
+  s_9c6df9bafc0693::t_8857cddeda0223 1-3
+.agents/skills/design-taste-frontend/assets/icons/demo/retell.svg
+  s_9c6df9bafc0693::t_8a4631a9f770b2 1-3
+.agents/skills/design-taste-frontend/assets/icons/demo/retool.svg
+  s_9c6df9bafc0693::t_40caef820c82b2 1-3
+.agents/skills/design-taste-frontend/assets/icons/demo/revolut.svg
+  s_9c6df9bafc0693::t_2b61c8512e2782 1
+.agents/skills/design-taste-frontend/assets/icons/demo/riot-games.svg
+  s_9c6df9bafc0693::t_25dd63303898d4 1
+.agents/skills/design-taste-frontend/assets/icons/demo/risc-v.svg
+  s_9c6df9bafc0693::t_f62e8048266ec2 1-4
+.agents/skills/design-taste-frontend/assets/icons/demo/roblox.svg
+  s_9c6df9bafc0693::t_59f1a3eb389625 1
+.agents/skills/design-taste-frontend/assets/icons/demo/rockstar.svg
+  s_9c6df9bafc0693::t_25dbe325427964 1
+.agents/skills/design-taste-frontend/assets/icons/demo/rocky-linux.svg
+  s_9c6df9bafc0693::t_db2b23764a92d9 1-3
+.agents/skills/design-taste-frontend/assets/icons/demo/rollbar.svg
+  s_9c6df9bafc0693::t_d5bcf5430c2e97 1-3
+.agents/skills/design-taste-frontend/assets/icons/demo/ruby.svg
+  s_9c6df9bafc0693::t_582af1bd209c26 1-136
+.agents/skills/design-taste-frontend/assets/icons/demo/rudderstack.svg
+  s_9c6df9bafc0693::t_72891911ea3ded 1-3
+.agents/skills/design-taste-frontend/assets/icons/demo/rust.svg
+  s_9c6df9bafc0693::t_04fff5109cee4c 1-3
+.agents/skills/design-taste-frontend/assets/icons/demo/safari.svg
+  s_9c6df9bafc0693::t_89db354954d196 1-175
+.agents/skills/design-taste-frontend/assets/icons/demo/salesforce.svg
+  s_9c6df9bafc0693::t_5c6fe14aa7160b 1-13
+.agents/skills/design-taste-frontend/assets/icons/demo/samsung.svg
+  s_9c6df9bafc0693::t_39a3917d34f00f 1-3
+.agents/skills/design-taste-frontend/assets/icons/demo/sanity.svg
+  s_9c6df9bafc0693::t_25c812fea21c53 1-12
+.agents/skills/design-taste-frontend/assets/icons/demo/scala.svg
+  s_9c6df9bafc0693::t_f0253cd418fa9b 1-17
+.agents/skills/design-taste-frontend/assets/icons/demo/segment.svg
+  s_9c6df9bafc0693::t_27d3d9204d70a6 1-3
+.agents/skills/design-taste-frontend/assets/icons/demo/selenium.svg
+  s_9c6df9bafc0693::t_37494ea968bcaf 1-3
+.agents/skills/design-taste-frontend/assets/icons/demo/sendgrid.svg
+  s_9c6df9bafc0693::t_f1290bdc5a9586 1-8
+.agents/skills/design-taste-frontend/assets/icons/demo/sentry.svg
+  s_9c6df9bafc0693::t_a4d9ac90ef0145 1-3
+.agents/skills/design-taste-frontend/assets/icons/demo/shopify.svg
+  s_9c6df9bafc0693::t_40dad39d1832d2 1-5
+.agents/skills/design-taste-frontend/assets/icons/demo/signal.svg
+  s_9c6df9bafc0693::t_e4e22a5305c577 1-3
+.agents/skills/design-taste-frontend/assets/icons/demo/singlestore.svg
+  s_9c6df9bafc0693::t_b16b84d2223322 1-16
+.agents/skills/design-taste-frontend/assets/icons/demo/sk-hynix.svg
+  s_9c6df9bafc0693::t_0f7143c074be9d 1-8
+.agents/skills/design-taste-frontend/assets/icons/demo/sketch-file.svg
+  s_9c6df9bafc0693::t_cba72e2d1dc3c3 1
+.agents/skills/design-taste-frontend/assets/icons/demo/sketch.svg
+  s_9c6df9bafc0693::t_c1dd2a7b8a2fd1 1-11
+.agents/skills/design-taste-frontend/assets/icons/demo/slack.svg
+  s_9c6df9bafc0693::t_c3cc2e15c4c474 1-6
+.agents/skills/design-taste-frontend/assets/icons/demo/snowflake.svg
+  s_9c6df9bafc0693::t_81f72df9de4e20 1-3
+.agents/skills/design-taste-frontend/assets/icons/demo/snyk.svg
+  s_9c6df9bafc0693::t_3662f35935b854 1-28
+.agents/skills/design-taste-frontend/assets/icons/demo/solidjs.svg
+  s_9c6df9bafc0693::t_e2aae336d9ed66 1-30
+.agents/skills/design-taste-frontend/assets/icons/demo/sonarqube.svg
+  s_9c6df9bafc0693::t_a18c08880e32d3 1-4
+.agents/skills/design-taste-frontend/assets/icons/demo/soundcloud.svg
+  s_9c6df9bafc0693::t_e2c6eb32cf79b0 1-105
+.agents/skills/design-taste-frontend/assets/icons/demo/sparkpost.svg
+  s_9c6df9bafc0693::t_117f99ee1b739b 1-4
+.agents/skills/design-taste-frontend/assets/icons/demo/splunk.svg
+  s_9c6df9bafc0693::t_6c188279dce117 1-3
+.agents/skills/design-taste-frontend/assets/icons/demo/spotify.svg
+  s_9c6df9bafc0693::t_4aa66caea577db 1-3
+.agents/skills/design-taste-frontend/assets/icons/demo/spring.svg
+  s_9c6df9bafc0693::t_ee1399da10f303 1-4
+.agents/skills/design-taste-frontend/assets/icons/demo/sql.svg
+  s_9c6df9bafc0693::t_86a711a5488672 1
+.agents/skills/design-taste-frontend/assets/icons/demo/sqlite.svg
+  s_9c6df9bafc0693::t_1c35a7adc6e454 1-13
+.agents/skills/design-taste-frontend/assets/icons/demo/square.svg
+  s_9c6df9bafc0693::t_609c9b6e941648 1-4
+.agents/skills/design-taste-frontend/assets/icons/demo/squarespace.svg
+  s_9c6df9bafc0693::t_7be4716a1cc870 1-3
+.agents/skills/design-taste-frontend/assets/icons/demo/stability-ai.svg
+  s_9c6df9bafc0693::t_80b54161f8f354 1-10
+.agents/skills/design-taste-frontend/assets/icons/demo/stackoverflow.svg
+  s_9c6df9bafc0693::t_0d0e996461ed82 1-4
+.agents/skills/design-taste-frontend/assets/icons/demo/steam.svg
+  s_9c6df9bafc0693::t_bc8b025b20d6f6 1-3
+.agents/skills/design-taste-frontend/assets/icons/demo/storyblok.svg
+  s_9c6df9bafc0693::t_efef4cf179fd15 1-3
+.agents/skills/design-taste-frontend/assets/icons/demo/storybook.svg
+  s_9c6df9bafc0693::t_6781ab6ae4bf97 1-10
+.agents/skills/design-taste-frontend/assets/icons/demo/strapi.svg
+  s_9c6df9bafc0693::t_f509570bc6cb31 1-8
+.agents/skills/design-taste-frontend/assets/icons/demo/streamlit.svg
+  s_9c6df9bafc0693::t_ffff463389e5a6 1-5
+.agents/skills/design-taste-frontend/assets/icons/demo/stripe.svg
+  s_9c6df9bafc0693::t_14944365c4551e 1-3
+.agents/skills/design-taste-frontend/assets/icons/demo/stytch.svg
+  s_9c6df9bafc0693::t_a59a1f7d2adc87 1-3
+.agents/skills/design-taste-frontend/assets/icons/demo/supabase.svg
+  s_9c6df9bafc0693::t_a7629cdc616a33 1-15
+.agents/skills/design-taste-frontend/assets/icons/demo/surrealdb.svg
+  s_9c6df9bafc0693::t_875345742ea5a0 1-9
+.agents/skills/design-taste-frontend/assets/icons/demo/svelte-kit.svg
+  s_9c6df9bafc0693::t_7854b36bb23e93 1-8
+.agents/skills/design-taste-frontend/assets/icons/demo/svelte.svg
+  s_9c6df9bafc0693::t_e0f7006abbcd4e 1-4
+.agents/skills/design-taste-frontend/assets/icons/demo/svg.svg
+  s_9c6df9bafc0693::t_66673f8693b0bf 1
+.agents/skills/design-taste-frontend/assets/icons/demo/swagger.svg
+  s_9c6df9bafc0693::t_98649514de5bd4 1-5
+.agents/skills/design-taste-frontend/assets/icons/demo/swift.svg
+  s_9c6df9bafc0693::t_492f3bc94f2293 1-11
+.agents/skills/design-taste-frontend/assets/icons/demo/tableau.svg
+  s_9c6df9bafc0693::t_661f318ca3660f 1-11
+.agents/skills/design-taste-frontend/assets/icons/demo/tailscale.svg
+  s_9c6df9bafc0693::t_570deb3a8a9754 1-13
+.agents/skills/design-taste-frontend/assets/icons/demo/tailwindcss.svg
+  s_9c6df9bafc0693::t_23c3668258930a 1-9
+.agents/skills/design-taste-frontend/assets/icons/demo/tauri.svg
+  s_9c6df9bafc0693::t_aaec0d47a4af6f 1-6
+.agents/skills/design-taste-frontend/assets/icons/demo/teamcity.svg
+  s_9c6df9bafc0693::t_fd5f53518b37d3 1-26
+.agents/skills/design-taste-frontend/assets/icons/demo/teams.svg
+  s_9c6df9bafc0693::t_81477af34fbbb1 1-23
+.agents/skills/design-taste-frontend/assets/icons/demo/telegram.svg
+  s_9c6df9bafc0693::t_d1fecf1cab0ad6 1-10
+.agents/skills/design-taste-frontend/assets/icons/demo/tensorflow.svg
+  s_9c6df9bafc0693::t_8dc9eea1cd1bc1 1-5
+.agents/skills/design-taste-frontend/assets/icons/demo/terraform.svg
+  s_9c6df9bafc0693::t_394839f5793b90 1-4
+.agents/skills/design-taste-frontend/assets/icons/demo/testing-library.svg
+  s_9c6df9bafc0693::t_0d485dd2c11307 1-290
+.agents/skills/design-taste-frontend/assets/icons/demo/threads.svg
+  s_9c6df9bafc0693::t_413203e962888e 1-3
+.agents/skills/design-taste-frontend/assets/icons/demo/threejs.svg
+  s_9c6df9bafc0693::t_d6b519bfa6021c 1-3
+.agents/skills/design-taste-frontend/assets/icons/demo/tidal.svg
+  s_9c6df9bafc0693::t_75ff0fe45281cf 1-3
+.agents/skills/design-taste-frontend/assets/icons/demo/tiktok.svg
+  s_9c6df9bafc0693::t_5b7917d597a833 1-5
+.agents/skills/design-taste-frontend/assets/icons/demo/todoist.svg
+  s_9c6df9bafc0693::t_a26c54c5559c95 1-6
+.agents/skills/design-taste-frontend/assets/icons/demo/togetherai.svg
+  s_9c6df9bafc0693::t_9edd078ad543a6 1-5
+.agents/skills/design-taste-frontend/assets/icons/demo/traefik-proxy.svg
+  s_9c6df9bafc0693::t_1b63b278f55c7b 1-3
+.agents/skills/design-taste-frontend/assets/icons/demo/trello.svg
+  s_9c6df9bafc0693::t_6d62f8314b64ef 1-13
+.agents/skills/design-taste-frontend/assets/icons/demo/trpc.svg
+  s_9c6df9bafc0693::t_7127d13fa216e6 1-4
+.agents/skills/design-taste-frontend/assets/icons/demo/ts.svg
+  s_9c6df9bafc0693::t_0a2a73f7d02e46 1
+.agents/skills/design-taste-frontend/assets/icons/demo/tsmc.svg
+  s_9c6df9bafc0693::t_c0a5f623629319 1-6
+.agents/skills/design-taste-frontend/assets/icons/demo/tumblr.svg
+  s_9c6df9bafc0693::t_781867de97b8bc 1-3
+.agents/skills/design-taste-frontend/assets/icons/demo/turborepo.svg
+  s_9c6df9bafc0693::t_086602866361df 1-37
+.agents/skills/design-taste-frontend/assets/icons/demo/twilio.svg
+  s_9c6df9bafc0693::t_0d81bdb06c48ce 1-3
+.agents/skills/design-taste-frontend/assets/icons/demo/twitch.svg
+  s_9c6df9bafc0693::t_d2dbf544b1704a 1-3
+.agents/skills/design-taste-frontend/assets/icons/demo/txt.svg
+  s_9c6df9bafc0693::t_1fb17177e0b2a5 1
+.agents/skills/design-taste-frontend/assets/icons/demo/typeform.svg
+  s_9c6df9bafc0693::t_fd76b818e7bffc 1-3
+.agents/skills/design-taste-frontend/assets/icons/demo/typescript.svg
+  s_9c6df9bafc0693::t_395ab824a5d991 1-4
+.agents/skills/design-taste-frontend/assets/icons/demo/typesense.svg
+  s_9c6df9bafc0693::t_adc2a31b79c270 1-3
+.agents/skills/design-taste-frontend/assets/icons/demo/ubisoft.svg
+  s_9c6df9bafc0693::t_24dfe2af291289 1
+.agents/skills/design-taste-frontend/assets/icons/demo/ubuntu.svg
+  s_9c6df9bafc0693::t_4a2f8fc04689d5 1-4
+.agents/skills/design-taste-frontend/assets/icons/demo/udemy.svg
+  s_9c6df9bafc0693::t_2a841309a05b44 1-4
+.agents/skills/design-taste-frontend/assets/icons/demo/ui-accessibility.svg
+  s_9c6df9bafc0693::t_85074f66ac46dd 1
+.agents/skills/design-taste-frontend/assets/icons/demo/ui-activity.svg
+  s_9c6df9bafc0693::t_f3c51bca888644 1
+.agents/skills/design-taste-frontend/assets/icons/demo/ui-alarm-clock.svg
+  s_9c6df9bafc0693::t_acf0c8094ccffd 1
+.agents/skills/design-taste-frontend/assets/icons/demo/ui-align-left.svg
+  s_9c6df9bafc0693::t_e711ebcd717b74 1
+.agents/skills/design-taste-frontend/assets/icons/demo/ui-antenna.svg
+  s_9c6df9bafc0693::t_3af825f60b5990 1
+.agents/skills/design-taste-frontend/assets/icons/demo/ui-aperture.svg
+  s_9c6df9bafc0693::t_83b570c8a428ef 1
+.agents/skills/design-taste-frontend/assets/icons/demo/ui-app-window.svg
+  s_9c6df9bafc0693::t_074a3bd9034396 1
+.agents/skills/design-taste-frontend/assets/icons/demo/ui-archive.svg
+  s_9c6df9bafc0693::t_2988240411bd56 1
+.agents/skills/design-taste-frontend/assets/icons/demo/ui-arrow-down-right.svg
+  s_9c6df9bafc0693::t_b69ad4701330c1 1
+.agents/skills/design-taste-frontend/assets/icons/demo/ui-arrow-down.svg
+  s_9c6df9bafc0693::t_500348eb15e5c8 1
+.agents/skills/design-taste-frontend/assets/icons/demo/ui-arrow-left-right.svg
+  s_9c6df9bafc0693::t_bc91a38e016618 1
+.agents/skills/design-taste-frontend/assets/icons/demo/ui-arrow-left.svg
+  s_9c6df9bafc0693::t_c44abe8de3add1 1
+.agents/skills/design-taste-frontend/assets/icons/demo/ui-arrow-right.svg
+  s_9c6df9bafc0693::t_6868a1ded6b25c 1
+.agents/skills/design-taste-frontend/assets/icons/demo/ui-arrow-up-down.svg
+  s_9c6df9bafc0693::t_1994f7293780eb 1
+.agents/skills/design-taste-frontend/assets/icons/demo/ui-arrow-up-right.svg
+  s_9c6df9bafc0693::t_e98127267ed0fb 1
+.agents/skills/design-taste-frontend/assets/icons/demo/ui-arrow-up.svg
+  s_9c6df9bafc0693::t_fc2c3bdcdad8ce 1
+.agents/skills/design-taste-frontend/assets/icons/demo/ui-at-sign.svg
+  s_9c6df9bafc0693::t_be51cc0cf5fc8c 1
+.agents/skills/design-taste-frontend/assets/icons/demo/ui-atom.svg
+  s_9c6df9bafc0693::t_27e8ffb292d3f4 1
+.agents/skills/design-taste-frontend/assets/icons/demo/ui-audio-lines.svg
+  s_9c6df9bafc0693::t_f798502527ce94 1
+.agents/skills/design-taste-frontend/assets/icons/demo/ui-award.svg
+  s_9c6df9bafc0693::t_3289d9c20733a1 1
+.agents/skills/design-taste-frontend/assets/icons/demo/ui-baby.svg
+  s_9c6df9bafc0693::t_97dc3ab17253ca 1
+.agents/skills/design-taste-frontend/assets/icons/demo/ui-badge-alert.svg
+  s_9c6df9bafc0693::t_44e19c667d9b04 1
+.agents/skills/design-taste-frontend/assets/icons/demo/ui-badge-check.svg
+  s_9c6df9bafc0693::t_7fdbb4fab51d8f 1
+.agents/skills/design-taste-frontend/assets/icons/demo/ui-badge-percent.svg
+  s_9c6df9bafc0693::t_7cf3a3d22e4f9b 1
+.agents/skills/design-taste-frontend/assets/icons/demo/ui-ban.svg
+  s_9c6df9bafc0693::t_a1ff133478c5c8 1
+.agents/skills/design-taste-frontend/assets/icons/demo/ui-banknote-arrow-up.svg
+  s_9c6df9bafc0693::t_f15c5de89589b8 1
+.agents/skills/design-taste-frontend/assets/icons/demo/ui-banknote.svg
+  s_9c6df9bafc0693::t_b43f0bf3f9703a 1
+.agents/skills/design-taste-frontend/assets/icons/demo/ui-bar-chart-3.svg
+  s_9c6df9bafc0693::t_9d73959a6220d7 1
+.agents/skills/design-taste-frontend/assets/icons/demo/ui-barcode.svg
+  s_9c6df9bafc0693::t_728091911532d4 1
+.agents/skills/design-taste-frontend/assets/icons/demo/ui-bath.svg
+  s_9c6df9bafc0693::t_1f9ba07259d623 1
+.agents/skills/design-taste-frontend/assets/icons/demo/ui-battery-full.svg
+  s_9c6df9bafc0693::t_54fb6987900554 1
+.agents/skills/design-taste-frontend/assets/icons/demo/ui-bed-double.svg
+  s_9c6df9bafc0693::t_6e57af2791685e 1
+.agents/skills/design-taste-frontend/assets/icons/demo/ui-beer.svg
+  s_9c6df9bafc0693::t_c970a0d3a61c5d 1
+.agents/skills/design-taste-frontend/assets/icons/demo/ui-bell-ring.svg
+  s_9c6df9bafc0693::t_491301ea136022 1
+.agents/skills/design-taste-frontend/assets/icons/demo/ui-bell.svg
+  s_9c6df9bafc0693::t_ca37725a22655a 1
+.agents/skills/design-taste-frontend/assets/icons/demo/ui-bike.svg
+  s_9c6df9bafc0693::t_34e8c747eacce0 1
+.agents/skills/design-taste-frontend/assets/icons/demo/ui-binary.svg
+  s_9c6df9bafc0693::t_ecac82275c4a0c 1
+.agents/skills/design-taste-frontend/assets/icons/demo/ui-blocks.svg
+  s_9c6df9bafc0693::t_9ef0107232be3b 1
+.agents/skills/design-taste-frontend/assets/icons/demo/ui-bluetooth.svg
+  s_9c6df9bafc0693::t_c0f8016cc0fb47 1
+.agents/skills/design-taste-frontend/assets/icons/demo/ui-bold.svg
+  s_9c6df9bafc0693::t_769fe3077b2f0b 1
+.agents/skills/design-taste-frontend/assets/icons/demo/ui-book-open.svg
+  s_9c6df9bafc0693::t_3b088b75bb5830 1
+.agents/skills/design-taste-frontend/assets/icons/demo/ui-bookmark.svg
+  s_9c6df9bafc0693::t_4c8adf44eef693 1
+.agents/skills/design-taste-frontend/assets/icons/demo/ui-bot.svg
+  s_9c6df9bafc0693::t_8fa6ef0ecef2f5 1
+.agents/skills/design-taste-frontend/assets/icons/demo/ui-box.svg
+  s_9c6df9bafc0693::t_d66e547fef9c63 1
+.agents/skills/design-taste-frontend/assets/icons/demo/ui-boxes.svg
+  s_9c6df9bafc0693::t_f1b43931f5d765 1
+.agents/skills/design-taste-frontend/assets/icons/demo/ui-braces.svg
+  s_9c6df9bafc0693::t_b1feda3de589f1 1
+.agents/skills/design-taste-frontend/assets/icons/demo/ui-brackets.svg
+  s_9c6df9bafc0693::t_21872792463c43 1
+.agents/skills/design-taste-frontend/assets/icons/demo/ui-brain.svg
+  s_9c6df9bafc0693::t_01318336174b98 1
+.agents/skills/design-taste-frontend/assets/icons/demo/ui-brush.svg
+  s_9c6df9bafc0693::t_eae0d9a2e893de 1
+.agents/skills/design-taste-frontend/assets/icons/demo/ui-bug-off.svg
+  s_9c6df9bafc0693::t_587a03e1b155fe 1
+.agents/skills/design-taste-frontend/assets/icons/demo/ui-bug.svg
+  s_9c6df9bafc0693::t_64b67eef1696e0 1
+.agents/skills/design-taste-frontend/assets/icons/demo/ui-building-2.svg
+  s_9c6df9bafc0693::t_bc3c1be3994c0d 1
+.agents/skills/design-taste-frontend/assets/icons/demo/ui-building.svg
+  s_9c6df9bafc0693::t_035ad59c7dce2b 1
+.agents/skills/design-taste-frontend/assets/icons/demo/ui-bus.svg
+  s_9c6df9bafc0693::t_edf9708af2b00b 1
+.agents/skills/design-taste-frontend/assets/icons/demo/ui-cable.svg
+  s_9c6df9bafc0693::t_aa5a416dead1a9 1
+.agents/skills/design-taste-frontend/assets/icons/demo/ui-cake.svg
+  s_9c6df9bafc0693::t_b813e8b041fc8f 1
+.agents/skills/design-taste-frontend/assets/icons/demo/ui-calendar-check.svg
+  s_9c6df9bafc0693::t_e1884a00e97f04 1
+.agents/skills/design-taste-frontend/assets/icons/demo/ui-calendar-clock.svg
+  s_9c6df9bafc0693::t_e42fc33bd44233 1
+.agents/skills/design-taste-frontend/assets/icons/demo/ui-calendar-days.svg
+  s_9c6df9bafc0693::t_0f3dbd4a0034cd 1
+.agents/skills/design-taste-frontend/assets/icons/demo/ui-calendar.svg
+  s_9c6df9bafc0693::t_bee6c29b4a06cd 1
+.agents/skills/design-taste-frontend/assets/icons/demo/ui-camera-off.svg
+  s_9c6df9bafc0693::t_7c47779f55efd8 1
+.agents/skills/design-taste-frontend/assets/icons/demo/ui-camera.svg
+  s_9c6df9bafc0693::t_0259a56c7c0bfe 1
+.agents/skills/design-taste-frontend/assets/icons/demo/ui-captions.svg
+  s_9c6df9bafc0693::t_e1e1f4be413dcd 1
+.agents/skills/design-taste-frontend/assets/icons/demo/ui-car.svg
+  s_9c6df9bafc0693::t_df1488a95b64dc 1
+.agents/skills/design-taste-frontend/assets/icons/demo/ui-castle.svg
+  s_9c6df9bafc0693::t_04da1f04c4c6d6 1
+.agents/skills/design-taste-frontend/assets/icons/demo/ui-chart-area.svg
+  s_9c6df9bafc0693::t_ea52c70c6f9e9e 1
+.agents/skills/design-taste-frontend/assets/icons/demo/ui-chart-bar.svg
+  s_9c6df9bafc0693::t_37aff263f026f0 1
+.agents/skills/design-taste-frontend/assets/icons/demo/ui-chart-column.svg
+  s_9c6df9bafc0693::t_7b586fbd5f874d 1
+.agents/skills/design-taste-frontend/assets/icons/demo/ui-chart-gantt.svg
+  s_9c6df9bafc0693::t_0803492626a618 1
+.agents/skills/design-taste-frontend/assets/icons/demo/ui-chart-line.svg
+  s_9c6df9bafc0693::t_84417199ecc1aa 1
+.agents/skills/design-taste-frontend/assets/icons/demo/ui-chart-no-axes-column.svg
+  s_9c6df9bafc0693::t_14a79e491a5356 1
+.agents/skills/design-taste-frontend/assets/icons/demo/ui-chart-pie.svg
+  s_9c6df9bafc0693::t_29e8d39f217938 1
+.agents/skills/design-taste-frontend/assets/icons/demo/ui-chart-spline.svg
+  s_9c6df9bafc0693::t_e638f4356d2b09 1
+.agents/skills/design-taste-frontend/assets/icons/demo/ui-check-check.svg
+  s_9c6df9bafc0693::t_0e9b9940bdf57a 1
+.agents/skills/design-taste-frontend/assets/icons/demo/ui-check.svg
+  s_9c6df9bafc0693::t_8bf86ad6665189 1
+.agents/skills/design-taste-frontend/assets/icons/demo/ui-chevron-down.svg
+  s_9c6df9bafc0693::t_2aca08d7dc4b06 1
+.agents/skills/design-taste-frontend/assets/icons/demo/ui-chevron-left.svg
+  s_9c6df9bafc0693::t_6d69db47222641 1
+.agents/skills/design-taste-frontend/assets/icons/demo/ui-chevron-right.svg
+  s_9c6df9bafc0693::t_6fc8635917e703 1
+.agents/skills/design-taste-frontend/assets/icons/demo/ui-chevron-up.svg
+  s_9c6df9bafc0693::t_e504fa64639b1e 1
+.agents/skills/design-taste-frontend/assets/icons/demo/ui-chevrons-up-down.svg
+  s_9c6df9bafc0693::t_29a25f387f44a4 1
+.agents/skills/design-taste-frontend/assets/icons/demo/ui-church.svg
+  s_9c6df9bafc0693::t_cd6eaae3cc06dd 1
+.agents/skills/design-taste-frontend/assets/icons/demo/ui-circle-alert.svg
+  s_9c6df9bafc0693::t_3a0f565d6818f4 1
+.agents/skills/design-taste-frontend/assets/icons/demo/ui-circle-check-big.svg
+  s_9c6df9bafc0693::t_0de9883b7c1cdd 1
+.agents/skills/design-taste-frontend/assets/icons/demo/ui-circle-check.svg
+  s_9c6df9bafc0693::t_eb303f6d3b4b60 1
+.agents/skills/design-taste-frontend/assets/icons/demo/ui-circle-dollar-sign.svg
+  s_9c6df9bafc0693::t_e093668c2aa97d 1
+.agents/skills/design-taste-frontend/assets/icons/demo/ui-circle-dot.svg
+  s_9c6df9bafc0693::t_01cd135796fbf5 1
+.agents/skills/design-taste-frontend/assets/icons/demo/ui-circle-play.svg
+  s_9c6df9bafc0693::t_50a3f0b76864a5 1
+.agents/skills/design-taste-frontend/assets/icons/demo/ui-circle-question-mark.svg
+  s_9c6df9bafc0693::t_670822c66c98f8 1
+.agents/skills/design-taste-frontend/assets/icons/demo/ui-circle-user-round.svg
+  s_9c6df9bafc0693::t_de8f00e8044e68 1
+.agents/skills/design-taste-frontend/assets/icons/demo/ui-circle-x.svg
+  s_9c6df9bafc0693::t_9620ab31f9b665 1
+.agents/skills/design-taste-frontend/assets/icons/demo/ui-circuit-board.svg
+  s_9c6df9bafc0693::t_27993fa5f0fd36 1
+.agents/skills/design-taste-frontend/assets/icons/demo/ui-clapperboard.svg
+  s_9c6df9bafc0693::t_74dca1a44e3df9 1
+.agents/skills/design-taste-frontend/assets/icons/demo/ui-clipboard-check.svg
+  s_9c6df9bafc0693::t_cbaeeef9ce3910 1
+.agents/skills/design-taste-frontend/assets/icons/demo/ui-clipboard-copy.svg
+  s_9c6df9bafc0693::t_084018e24f48a0 1
+.agents/skills/design-taste-frontend/assets/icons/demo/ui-clipboard-list.svg
+  s_9c6df9bafc0693::t_c5fe6e3a20e161 1
+.agents/skills/design-taste-frontend/assets/icons/demo/ui-clipboard-paste.svg
+  s_9c6df9bafc0693::t_6d292ef04f706c 1
+.agents/skills/design-taste-frontend/assets/icons/demo/ui-clock-3.svg
+  s_9c6df9bafc0693::t_1d57e30e259aa8 1
+.agents/skills/design-taste-frontend/assets/icons/demo/ui-clock.svg
+  s_9c6df9bafc0693::t_8412916d50f88c 1
+.agents/skills/design-taste-frontend/assets/icons/demo/ui-cloud-sun.svg
+  s_9c6df9bafc0693::t_8bb09cdf857928 1
+.agents/skills/design-taste-frontend/assets/icons/demo/ui-cloud.svg
+  s_9c6df9bafc0693::t_d28fa9d78ed077 1
+.agents/skills/design-taste-frontend/assets/icons/demo/ui-code-xml.svg
+  s_9c6df9bafc0693::t_475ef1b234bc2e 1
+.agents/skills/design-taste-frontend/assets/icons/demo/ui-code.svg
+  s_9c6df9bafc0693::t_46c5ae1f5bd579 1
+.agents/skills/design-taste-frontend/assets/icons/demo/ui-coffee.svg
+  s_9c6df9bafc0693::t_af41272fa563b1 1
+.agents/skills/design-taste-frontend/assets/icons/demo/ui-coins.svg
+  s_9c6df9bafc0693::t_f2935a1387a36c 1
+.agents/skills/design-taste-frontend/assets/icons/demo/ui-columns-2.svg
+  s_9c6df9bafc0693::t_dc33833f97ea90 1
+.agents/skills/design-taste-frontend/assets/icons/demo/ui-columns-3.svg
+  s_9c6df9bafc0693::t_3a2a213756491c 1
+.agents/skills/design-taste-frontend/assets/icons/demo/ui-compass.svg
+  s_9c6df9bafc0693::t_b15e9dc26f187a 1
+.agents/skills/design-taste-frontend/assets/icons/demo/ui-component.svg
+  s_9c6df9bafc0693::t_24b512939a46bf 1
+.agents/skills/design-taste-frontend/assets/icons/demo/ui-contact-round.svg
+  s_9c6df9bafc0693::t_5d65dd0f017ce4 1
+.agents/skills/design-taste-frontend/assets/icons/demo/ui-contact.svg
+  s_9c6df9bafc0693::t_b329668acf9fa0 1
+.agents/skills/design-taste-frontend/assets/icons/demo/ui-container.svg
+  s_9c6df9bafc0693::t_6d0322388b74c4 1
+.agents/skills/design-taste-frontend/assets/icons/demo/ui-copy.svg
+  s_9c6df9bafc0693::t_e5155c447390e5 1
+.agents/skills/design-taste-frontend/assets/icons/demo/ui-corner-down-right.svg
+  s_9c6df9bafc0693::t_705a67027fe76e 1
+.agents/skills/design-taste-frontend/assets/icons/demo/ui-cpu.svg
+  s_9c6df9bafc0693::t_10d78b47b4ec7e 1
+.agents/skills/design-taste-frontend/assets/icons/demo/ui-credit-card.svg
+  s_9c6df9bafc0693::t_eca8dc3a94b6aa 1
+.agents/skills/design-taste-frontend/assets/icons/demo/ui-croissant.svg
+  s_9c6df9bafc0693::t_a7eb436659f5c1 1
+.agents/skills/design-taste-frontend/assets/icons/demo/ui-crosshair.svg
+  s_9c6df9bafc0693::t_6674e082bf58ec 1
+.agents/skills/design-taste-frontend/assets/icons/demo/ui-crown.svg
+  s_9c6df9bafc0693::t_8340f815c1cf4d 1
+.agents/skills/design-taste-frontend/assets/icons/demo/ui-cuboid.svg
+  s_9c6df9bafc0693::t_ac755f69e1fd18 1
+.agents/skills/design-taste-frontend/assets/icons/demo/ui-cup-soda.svg
+  s_9c6df9bafc0693::t_cf499ed98cac93 1
+.agents/skills/design-taste-frontend/assets/icons/demo/ui-database.svg
+  s_9c6df9bafc0693::t_766db1f8b5cffb 1
+.agents/skills/design-taste-frontend/assets/icons/demo/ui-dices.svg
+  s_9c6df9bafc0693::t_846d88b8a6e0bb 1
+.agents/skills/design-taste-frontend/assets/icons/demo/ui-download.svg
+  s_9c6df9bafc0693::t_2efeaa3834ca1d 1
+.agents/skills/design-taste-frontend/assets/icons/demo/ui-dumbbell.svg
+  s_9c6df9bafc0693::t_9a1d78fe2eeb62 1
+.agents/skills/design-taste-frontend/assets/icons/demo/ui-ellipsis.svg
+  s_9c6df9bafc0693::t_76a69ec05fa401 1
+.agents/skills/design-taste-frontend/assets/icons/demo/ui-ethernet-port.svg
+  s_9c6df9bafc0693::t_5fd30b8f82257b 1
+.agents/skills/design-taste-frontend/assets/icons/demo/ui-external-link.svg
+  s_9c6df9bafc0693::t_5211c303e031e0 1
+.agents/skills/design-taste-frontend/assets/icons/demo/ui-eye-off.svg
+  s_9c6df9bafc0693::t_f2f5bba9743ec5 1
+.agents/skills/design-taste-frontend/assets/icons/demo/ui-eye.svg
+  s_9c6df9bafc0693::t_255463b50fed2e 1
+.agents/skills/design-taste-frontend/assets/icons/demo/ui-factory.svg
+  s_9c6df9bafc0693::t_acb37394862779 1
+.agents/skills/design-taste-frontend/assets/icons/demo/ui-file-audio.svg
+  s_9c6df9bafc0693::t_acb1d200e225de 1
+.agents/skills/design-taste-frontend/assets/icons/demo/ui-file-chart-column.svg
+  s_9c6df9bafc0693::t_e7a0766d49dd29 1
+.agents/skills/design-taste-frontend/assets/icons/demo/ui-file-check.svg
+  s_9c6df9bafc0693::t_ee276dac8bacae 1
+.agents/skills/design-taste-frontend/assets/icons/demo/ui-file-code.svg
+  s_9c6df9bafc0693::t_1f86779fa206f4 1
+.agents/skills/design-taste-frontend/assets/icons/demo/ui-file-down.svg
+  s_9c6df9bafc0693::t_727b7be7f2bce9 1
+.agents/skills/design-taste-frontend/assets/icons/demo/ui-file-image.svg
+  s_9c6df9bafc0693::t_d82640d0845e00 1
+.agents/skills/design-taste-frontend/assets/icons/demo/ui-file-json.svg
+  s_9c6df9bafc0693::t_c05aec100c2398 1
+.agents/skills/design-taste-frontend/assets/icons/demo/ui-file-lock.svg
+  s_9c6df9bafc0693::t_31319430af8d02 1
+.agents/skills/design-taste-frontend/assets/icons/demo/ui-file-play.svg
+  s_9c6df9bafc0693::t_3e3c2f8e3562b5 1
+.agents/skills/design-taste-frontend/assets/icons/demo/ui-file-plus.svg
+  s_9c6df9bafc0693::t_dac5e78d2ce3fe 1
+.agents/skills/design-taste-frontend/assets/icons/demo/ui-file-search.svg
+  s_9c6df9bafc0693::t_8b375f0d10a30f 1
+.agents/skills/design-taste-frontend/assets/icons/demo/ui-file-spreadsheet.svg
+  s_9c6df9bafc0693::t_392bbc6772a138 1
+.agents/skills/design-taste-frontend/assets/icons/demo/ui-file-text.svg
+  s_9c6df9bafc0693::t_4c22090453ac6c 1
+.agents/skills/design-taste-frontend/assets/icons/demo/ui-file-up.svg
+  s_9c6df9bafc0693::t_0ffc90249815b0 1
+.agents/skills/design-taste-frontend/assets/icons/demo/ui-file.svg
+  s_9c6df9bafc0693::t_ac5c86eb332e37 1
+.agents/skills/design-taste-frontend/assets/icons/demo/ui-files.svg
+  s_9c6df9bafc0693::t_a36c0413f0969c 1
+.agents/skills/design-taste-frontend/assets/icons/demo/ui-film.svg
+  s_9c6df9bafc0693::t_a4fbc8b18f37bf 1
+.agents/skills/design-taste-frontend/assets/icons/demo/ui-filter.svg
+  s_9c6df9bafc0693::t_53333e5eea8c01 1
+.agents/skills/design-taste-frontend/assets/icons/demo/ui-fingerprint-pattern.svg
+  s_9c6df9bafc0693::t_a83a14a54551b8 1
+.agents/skills/design-taste-frontend/assets/icons/demo/ui-flag.svg
+  s_9c6df9bafc0693::t_f472e27c4c1f80 1
+.agents/skills/design-taste-frontend/assets/icons/demo/ui-flame.svg
+  s_9c6df9bafc0693::t_53c10b64b61d70 1
+.agents/skills/design-taste-frontend/assets/icons/demo/ui-flask-conical.svg
+  s_9c6df9bafc0693::t_b628b9c5cb2b4a 1
+.agents/skills/design-taste-frontend/assets/icons/demo/ui-flower-2.svg
+  s_9c6df9bafc0693::t_549d87c0de9d9f 1
+.agents/skills/design-taste-frontend/assets/icons/demo/ui-folder-git-2.svg
+  s_9c6df9bafc0693::t_158bf4862819f7 1
+.agents/skills/design-taste-frontend/assets/icons/demo/ui-folder-open.svg
+  s_9c6df9bafc0693::t_9ac435b171cb7a 1
+.agents/skills/design-taste-frontend/assets/icons/demo/ui-folder-plus.svg
+  s_9c6df9bafc0693::t_77993a4dc5cbe3 1
+.agents/skills/design-taste-frontend/assets/icons/demo/ui-folder-sync.svg
+  s_9c6df9bafc0693::t_bfbaae5a278bcc 1
+.agents/skills/design-taste-frontend/assets/icons/demo/ui-folder.svg
+  s_9c6df9bafc0693::t_949939772f784e 1
+.agents/skills/design-taste-frontend/assets/icons/demo/ui-frame.svg
+  s_9c6df9bafc0693::t_755fb82cbe22e0 1
+.agents/skills/design-taste-frontend/assets/icons/demo/ui-fullscreen.svg
+  s_9c6df9bafc0693::t_e0d6d8a9d2cd2b 1
+.agents/skills/design-taste-frontend/assets/icons/demo/ui-gamepad-2.svg
+  s_9c6df9bafc0693::t_e4990ab69a766b 1
+.agents/skills/design-taste-frontend/assets/icons/demo/ui-gauge.svg
+  s_9c6df9bafc0693::t_29575aea3d14ad 1
+.agents/skills/design-taste-frontend/assets/icons/demo/ui-gem.svg
+  s_9c6df9bafc0693::t_490a22d5349926 1
+.agents/skills/design-taste-frontend/assets/icons/demo/ui-ghost.svg
+  s_9c6df9bafc0693::t_28a3154f5392a1 1
+.agents/skills/design-taste-frontend/assets/icons/demo/ui-gift.svg
+  s_9c6df9bafc0693::t_7b917faa4dff81 1
+.agents/skills/design-taste-frontend/assets/icons/demo/ui-git-branch.svg
+  s_9c6df9bafc0693::t_eabb3bbe853f9c 1
+.agents/skills/design-taste-frontend/assets/icons/demo/ui-git-commit-horizontal.svg
+  s_9c6df9bafc0693::t_baae4bca007c3b 1
+.agents/skills/design-taste-frontend/assets/icons/demo/ui-git-compare.svg
+  s_9c6df9bafc0693::t_f12108292f5aaf 1
+.agents/skills/design-taste-frontend/assets/icons/demo/ui-git-fork.svg
+  s_9c6df9bafc0693::t_86ca4ace356ea0 1
+.agents/skills/design-taste-frontend/assets/icons/demo/ui-git-merge.svg
+  s_9c6df9bafc0693::t_eabeb0e62db134 1
+.agents/skills/design-taste-frontend/assets/icons/demo/ui-git-pull-request.svg
+  s_9c6df9bafc0693::t_9276fd6674e0fb 1
+.agents/skills/design-taste-frontend/assets/icons/demo/ui-globe.svg
+  s_9c6df9bafc0693::t_b53be3739637a0 1
+.agents/skills/design-taste-frontend/assets/icons/demo/ui-graduation-cap.svg
+  s_9c6df9bafc0693::t_aab52c19db6ea2 1
+.agents/skills/design-taste-frontend/assets/icons/demo/ui-grid-2x2.svg
+  s_9c6df9bafc0693::t_f52c40b83189c8 1
+.agents/skills/design-taste-frontend/assets/icons/demo/ui-grip-vertical.svg
+  s_9c6df9bafc0693::t_27083e06db0aa6 1
+.agents/skills/design-taste-frontend/assets/icons/demo/ui-hammer.svg
+  s_9c6df9bafc0693::t_966a809e00a1bc 1
+.agents/skills/design-taste-frontend/assets/icons/demo/ui-hand-coins.svg
+  s_9c6df9bafc0693::t_e172b7b65afb02 1
+.agents/skills/design-taste-frontend/assets/icons/demo/ui-hand-heart.svg
+  s_9c6df9bafc0693::t_972d8a3d78e52d 1
+.agents/skills/design-taste-frontend/assets/icons/demo/ui-hand-metal.svg
+  s_9c6df9bafc0693::t_e3f0ccf1c6e904 1
+.agents/skills/design-taste-frontend/assets/icons/demo/ui-hand.svg
+  s_9c6df9bafc0693::t_76de05e58b9a54 1
+.agents/skills/design-taste-frontend/assets/icons/demo/ui-handshake.svg
+  s_9c6df9bafc0693::t_5d6e0956174bbb 1
+.agents/skills/design-taste-frontend/assets/icons/demo/ui-hard-drive.svg
+  s_9c6df9bafc0693::t_8c5fa1a42871d9 1
+.agents/skills/design-taste-frontend/assets/icons/demo/ui-hard-hat.svg
+  s_9c6df9bafc0693::t_0c412ca311d692 1
+.agents/skills/design-taste-frontend/assets/icons/demo/ui-hash.svg
+  s_9c6df9bafc0693::t_14b51fdbfc88ca 1
+.agents/skills/design-taste-frontend/assets/icons/demo/ui-heading-1.svg
+  s_9c6df9bafc0693::t_12b0759ad6a883 1
+.agents/skills/design-taste-frontend/assets/icons/demo/ui-headphones.svg
+  s_9c6df9bafc0693::t_3adf539bc22921 1
+.agents/skills/design-taste-frontend/assets/icons/demo/ui-heart-crack.svg
+  s_9c6df9bafc0693::t_310fa3c9520ea2 1
+.agents/skills/design-taste-frontend/assets/icons/demo/ui-heart-handshake.svg
+  s_9c6df9bafc0693::t_6b601769372d8c 1
+.agents/skills/design-taste-frontend/assets/icons/demo/ui-heart-pulse.svg
+  s_9c6df9bafc0693::t_904939d70d67b6 1
+.agents/skills/design-taste-frontend/assets/icons/demo/ui-heart.svg
+  s_9c6df9bafc0693::t_3c64fb9e4ca470 1
+.agents/skills/design-taste-frontend/assets/icons/demo/ui-history.svg
+  s_9c6df9bafc0693::t_ad015d7bb1b281 1
+.agents/skills/design-taste-frontend/assets/icons/demo/ui-hotel.svg
+  s_9c6df9bafc0693::t_ee4ea9a69e63e8 1
+.agents/skills/design-taste-frontend/assets/icons/demo/ui-hourglass.svg
+  s_9c6df9bafc0693::t_fcebadc23ebf91 1
+.agents/skills/design-taste-frontend/assets/icons/demo/ui-house.svg
+  s_9c6df9bafc0693::t_d7cf8f46a62db8 1
+.agents/skills/design-taste-frontend/assets/icons/demo/ui-ice-cream-cone.svg
+  s_9c6df9bafc0693::t_9847e7a4c916a6 1
+.agents/skills/design-taste-frontend/assets/icons/demo/ui-image.svg
+  s_9c6df9bafc0693::t_4eca2afa62b38c 1
+.agents/skills/design-taste-frontend/assets/icons/demo/ui-images.svg
+  s_9c6df9bafc0693::t_439e460cb0f177 1
+.agents/skills/design-taste-frontend/assets/icons/demo/ui-inbox.svg
+  s_9c6df9bafc0693::t_7766b5abb32d13 1
+.agents/skills/design-taste-frontend/assets/icons/demo/ui-infinity.svg
+  s_9c6df9bafc0693::t_f65e1e038d1654 1
+.agents/skills/design-taste-frontend/assets/icons/demo/ui-info.svg
+  s_9c6df9bafc0693::t_cfcd54202e9836 1
+.agents/skills/design-taste-frontend/assets/icons/demo/ui-italic.svg
+  s_9c6df9bafc0693::t_5f7e30ff6a86fd 1
+.agents/skills/design-taste-frontend/assets/icons/demo/ui-joystick.svg
+  s_9c6df9bafc0693::t_cc7dedacff442b 1
+.agents/skills/design-taste-frontend/assets/icons/demo/ui-key-round.svg
+  s_9c6df9bafc0693::t_0bb75d0b7bfabf 1
+.agents/skills/design-taste-frontend/assets/icons/demo/ui-key-square.svg
+  s_9c6df9bafc0693::t_ccc014644d16cd 1
+.agents/skills/design-taste-frontend/assets/icons/demo/ui-key.svg
+  s_9c6df9bafc0693::t_d71ebdfdffcd03 1
+.agents/skills/design-taste-frontend/assets/icons/demo/ui-keyboard.svg
+  s_9c6df9bafc0693::t_42b1ba1ad47818 1
+.agents/skills/design-taste-frontend/assets/icons/demo/ui-lamp.svg
+  s_9c6df9bafc0693::t_b46bdd5efdffe8 1
+.agents/skills/design-taste-frontend/assets/icons/demo/ui-landmark.svg
+  s_9c6df9bafc0693::t_1a7dfab201d1bb 1
+.agents/skills/design-taste-frontend/assets/icons/demo/ui-languages.svg
+  s_9c6df9bafc0693::t_b600698f66502d 1
+.agents/skills/design-taste-frontend/assets/icons/demo/ui-laptop.svg
+  s_9c6df9bafc0693::t_746fa4987af38f 1
+.agents/skills/design-taste-frontend/assets/icons/demo/ui-laugh.svg
+  s_9c6df9bafc0693::t_88931bcd23ccbc 1
+.agents/skills/design-taste-frontend/assets/icons/demo/ui-layers.svg
+  s_9c6df9bafc0693::t_d68595e77222f3 1
+.agents/skills/design-taste-frontend/assets/icons/demo/ui-layout-dashboard.svg
+  s_9c6df9bafc0693::t_25c30b05cb4317 1
+.agents/skills/design-taste-frontend/assets/icons/demo/ui-layout-grid.svg
+  s_9c6df9bafc0693::t_af2fe20c7cd5b0 1
+.agents/skills/design-taste-frontend/assets/icons/demo/ui-layout-panel-left.svg
+  s_9c6df9bafc0693::t_ea154d881fc48a 1
+.agents/skills/design-taste-frontend/assets/icons/demo/ui-layout-template.svg
+  s_9c6df9bafc0693::t_2093077fd028d8 1
+.agents/skills/design-taste-frontend/assets/icons/demo/ui-leaf.svg
+  s_9c6df9bafc0693::t_ca1c1535318892 1
+.agents/skills/design-taste-frontend/assets/icons/demo/ui-library.svg
+  s_9c6df9bafc0693::t_11307e37468e1c 1
+.agents/skills/design-taste-frontend/assets/icons/demo/ui-life-buoy.svg
+  s_9c6df9bafc0693::t_89e4ea79a841ad 1
+.agents/skills/design-taste-frontend/assets/icons/demo/ui-lightbulb.svg
+  s_9c6df9bafc0693::t_917426009d993f 1
+.agents/skills/design-taste-frontend/assets/icons/demo/ui-line-chart.svg
+  s_9c6df9bafc0693::t_1c6c549c5a24df 1
+.agents/skills/design-taste-frontend/assets/icons/demo/ui-link-2.svg
+  s_9c6df9bafc0693::t_d09f21633c3902 1
+.agents/skills/design-taste-frontend/assets/icons/demo/ui-link.svg
+  s_9c6df9bafc0693::t_cbb039ddf8cfb2 1
+.agents/skills/design-taste-frontend/assets/icons/demo/ui-list-checks.svg
+  s_9c6df9bafc0693::t_bd4f5f00dc55cc 1
+.agents/skills/design-taste-frontend/assets/icons/demo/ui-list-ordered.svg
+  s_9c6df9bafc0693::t_94cca979e6e754 1
+.agents/skills/design-taste-frontend/assets/icons/demo/ui-list-todo.svg
+  s_9c6df9bafc0693::t_32b1d6db6920d2 1
+.agents/skills/design-taste-frontend/assets/icons/demo/ui-list.svg
+  s_9c6df9bafc0693::t_5750ce12c668ce 1
+.agents/skills/design-taste-frontend/assets/icons/demo/ui-loader-circle.svg
+  s_9c6df9bafc0693::t_9d8beac8084f6f 1
+.agents/skills/design-taste-frontend/assets/icons/demo/ui-loader.svg
+  s_9c6df9bafc0693::t_f82187d636310c 1
+.agents/skills/design-taste-frontend/assets/icons/demo/ui-locate.svg
+  s_9c6df9bafc0693::t_949a0fc05ce6bb 1
+.agents/skills/design-taste-frontend/assets/icons/demo/ui-lock-keyhole.svg
+  s_9c6df9bafc0693::t_17e8025fd17b10 1
+.agents/skills/design-taste-frontend/assets/icons/demo/ui-lock-open.svg
+  s_9c6df9bafc0693::t_141abc6091afcb 1
+.agents/skills/design-taste-frontend/assets/icons/demo/ui-lock.svg
+  s_9c6df9bafc0693::t_30a326d0104357 1
+.agents/skills/design-taste-frontend/assets/icons/demo/ui-log-in.svg
+  s_9c6df9bafc0693::t_d084563a1e3354 1
+.agents/skills/design-taste-frontend/assets/icons/demo/ui-log-out.svg
+  s_9c6df9bafc0693::t_b42bb486580ee7 1
+.agents/skills/design-taste-frontend/assets/icons/demo/ui-mail-check.svg
+  s_9c6df9bafc0693::t_8e911102bd6536 1
+.agents/skills/design-taste-frontend/assets/icons/demo/ui-mail-open.svg
+  s_9c6df9bafc0693::t_e3188dfa87e7ba 1
+.agents/skills/design-taste-frontend/assets/icons/demo/ui-mail.svg
+  s_9c6df9bafc0693::t_d3a8494e20bbad 1
+.agents/skills/design-taste-frontend/assets/icons/demo/ui-map-pin.svg
+  s_9c6df9bafc0693::t_9cef624e7f1240 1
+.agents/skills/design-taste-frontend/assets/icons/demo/ui-map.svg
+  s_9c6df9bafc0693::t_4fe14bb5ae0bfd 1
+.agents/skills/design-taste-frontend/assets/icons/demo/ui-maximize-2.svg
+  s_9c6df9bafc0693::t_a9cc5c2d67a4c2 1
+.agents/skills/design-taste-frontend/assets/icons/demo/ui-maximize.svg
+  s_9c6df9bafc0693::t_6f1869ffd5f574 1
+.agents/skills/design-taste-frontend/assets/icons/demo/ui-medal.svg
+  s_9c6df9bafc0693::t_8d58dc4712a2c8 1
+.agents/skills/design-taste-frontend/assets/icons/demo/ui-megaphone.svg
+  s_9c6df9bafc0693::t_dd8976315b39f3 1
+.agents/skills/design-taste-frontend/assets/icons/demo/ui-memory-stick.svg
+  s_9c6df9bafc0693::t_cfb6d7c3170d6a 1
+.agents/skills/design-taste-frontend/assets/icons/demo/ui-menu.svg
+  s_9c6df9bafc0693::t_099a0541855796 1
+.agents/skills/design-taste-frontend/assets/icons/demo/ui-merge.svg
+  s_9c6df9bafc0693::t_e5c9fda0ec3249 1
+.agents/skills/design-taste-frontend/assets/icons/demo/ui-message-circle.svg
+  s_9c6df9bafc0693::t_6f0ee06660d648 1
+.agents/skills/design-taste-frontend/assets/icons/demo/ui-message-square-more.svg
+  s_9c6df9bafc0693::t_a360db526c2229 1
+.agents/skills/design-taste-frontend/assets/icons/demo/ui-message-square-text.svg
+  s_9c6df9bafc0693::t_27ca3d58cabf1c 1
+.agents/skills/design-taste-frontend/assets/icons/demo/ui-message-square.svg
+  s_9c6df9bafc0693::t_977d4ee5c15481 1
+.agents/skills/design-taste-frontend/assets/icons/demo/ui-messages-square.svg
+  s_9c6df9bafc0693::t_09ddfa20757101 1
+.agents/skills/design-taste-frontend/assets/icons/demo/ui-mic-vocal.svg
+  s_9c6df9bafc0693::t_b1280cbe7e9661 1
+.agents/skills/design-taste-frontend/assets/icons/demo/ui-mic.svg
+  s_9c6df9bafc0693::t_4196239efec00d 1
+.agents/skills/design-taste-frontend/assets/icons/demo/ui-microchip.svg
+  s_9c6df9bafc0693::t_d34c5a34fbffdb 1
+.agents/skills/design-taste-frontend/assets/icons/demo/ui-minimize.svg
+  s_9c6df9bafc0693::t_1fac2a75de77f5 1
+.agents/skills/design-taste-frontend/assets/icons/demo/ui-minus.svg
+  s_9c6df9bafc0693::t_a4e9f746c5140a 1
+.agents/skills/design-taste-frontend/assets/icons/demo/ui-monitor.svg
+  s_9c6df9bafc0693::t_9f7aeee5366c61 1
+.agents/skills/design-taste-frontend/assets/icons/demo/ui-moon.svg
+  s_9c6df9bafc0693::t_b2421f034d273a 1
+.agents/skills/design-taste-frontend/assets/icons/demo/ui-mountain.svg
+  s_9c6df9bafc0693::t_87d2c0a9f57360 1
+.agents/skills/design-taste-frontend/assets/icons/demo/ui-mouse-pointer-2.svg
+  s_9c6df9bafc0693::t_1ba152968c7ef3 1
+.agents/skills/design-taste-frontend/assets/icons/demo/ui-mouse-pointer-click.svg
+  s_9c6df9bafc0693::t_01ab44bdacabb1 1
+.agents/skills/design-taste-frontend/assets/icons/demo/ui-mouse.svg
+  s_9c6df9bafc0693::t_ef8fa52bad564b 1
+.agents/skills/design-taste-frontend/assets/icons/demo/ui-move-right.svg
+  s_9c6df9bafc0693::t_a9389019950187 1
+.agents/skills/design-taste-frontend/assets/icons/demo/ui-music-2.svg
+  s_9c6df9bafc0693::t_1fa9316f33f9db 1
+.agents/skills/design-taste-frontend/assets/icons/demo/ui-music.svg
+  s_9c6df9bafc0693::t_01706d162e610f 1
+.agents/skills/design-taste-frontend/assets/icons/demo/ui-navigation.svg
+  s_9c6df9bafc0693::t_e3c94ef773cd5e 1
+.agents/skills/design-taste-frontend/assets/icons/demo/ui-network.svg
+  s_9c6df9bafc0693::t_6cf04fea2b2ceb 1
+.agents/skills/design-taste-frontend/assets/icons/demo/ui-newspaper.svg
+  s_9c6df9bafc0693::t_a467822dcdebf7 1
+.agents/skills/design-taste-frontend/assets/icons/demo/ui-notebook-pen.svg
+  s_9c6df9bafc0693::t_cbd068039ce90f 1
+.agents/skills/design-taste-frontend/assets/icons/demo/ui-notebook.svg
+  s_9c6df9bafc0693::t_272b948513cf70 1
+.agents/skills/design-taste-frontend/assets/icons/demo/ui-octagon-alert.svg
+  s_9c6df9bafc0693::t_c229bb74ef4381 1
+.agents/skills/design-taste-frontend/assets/icons/demo/ui-orbit.svg
+  s_9c6df9bafc0693::t_ec6a2e4264e4db 1
+.agents/skills/design-taste-frontend/assets/icons/demo/ui-package-check.svg
+  s_9c6df9bafc0693::t_57f09de2ac8528 1
+.agents/skills/design-taste-frontend/assets/icons/demo/ui-package-open.svg
+  s_9c6df9bafc0693::t_c161810886f785 1
+.agents/skills/design-taste-frontend/assets/icons/demo/ui-package.svg
+  s_9c6df9bafc0693::t_b438eb5dfcef29 1
+.agents/skills/design-taste-frontend/assets/icons/demo/ui-palette.svg
+  s_9c6df9bafc0693::t_808c3fc3292198 1
+.agents/skills/design-taste-frontend/assets/icons/demo/ui-panel-left.svg
+  s_9c6df9bafc0693::t_57a6513d0dbbeb 1
+.agents/skills/design-taste-frontend/assets/icons/demo/ui-panel-top.svg
+  s_9c6df9bafc0693::t_a8d0a3d51bb6a7 1
+.agents/skills/design-taste-frontend/assets/icons/demo/ui-paperclip.svg
+  s_9c6df9bafc0693::t_ad2f038f9accef 1
+.agents/skills/design-taste-frontend/assets/icons/demo/ui-pause.svg
+  s_9c6df9bafc0693::t_cbecef8fcacd44 1
+.agents/skills/design-taste-frontend/assets/icons/demo/ui-pen-line.svg
+  s_9c6df9bafc0693::t_8d9292b0e43185 1
+.agents/skills/design-taste-frontend/assets/icons/demo/ui-pencil.svg
+  s_9c6df9bafc0693::t_20f23c203380fa 1
+.agents/skills/design-taste-frontend/assets/icons/demo/ui-percent.svg
+  s_9c6df9bafc0693::t_b0ce9e7a681f7a 1
+.agents/skills/design-taste-frontend/assets/icons/demo/ui-phone.svg
+  s_9c6df9bafc0693::t_74b550a064cda9 1
+.agents/skills/design-taste-frontend/assets/icons/demo/ui-pie-chart.svg
+  s_9c6df9bafc0693::t_b13e4c543ffb9d 1
+.agents/skills/design-taste-frontend/assets/icons/demo/ui-piggy-bank.svg
+  s_9c6df9bafc0693::t_a9974f58d21429 1
+.agents/skills/design-taste-frontend/assets/icons/demo/ui-pilcrow.svg
+  s_9c6df9bafc0693::t_6da1c6c6bc5595 1
+.agents/skills/design-taste-frontend/assets/icons/demo/ui-pizza.svg
+  s_9c6df9bafc0693::t_ebc4d8a72cc0e4 1
+.agents/skills/design-taste-frontend/assets/icons/demo/ui-plane.svg
+  s_9c6df9bafc0693::t_c2aea84467df10 1
+.agents/skills/design-taste-frontend/assets/icons/demo/ui-play.svg
+  s_9c6df9bafc0693::t_2eabcb32efd3b4 1
+.agents/skills/design-taste-frontend/assets/icons/demo/ui-plug-zap.svg
+  s_9c6df9bafc0693::t_abe1a9897dab91 1
+.agents/skills/design-taste-frontend/assets/icons/demo/ui-plug.svg
+  s_9c6df9bafc0693::t_db836ccf44a1b1 1
+.agents/skills/design-taste-frontend/assets/icons/demo/ui-plus.svg
+  s_9c6df9bafc0693::t_8a7760f5e79c44 1
+.agents/skills/design-taste-frontend/assets/icons/demo/ui-podcast.svg
+  s_9c6df9bafc0693::t_87eb548642a883 1
+.agents/skills/design-taste-frontend/assets/icons/demo/ui-pointer.svg
+  s_9c6df9bafc0693::t_f53faf352c5221 1
+.agents/skills/design-taste-frontend/assets/icons/demo/ui-printer.svg
+  s_9c6df9bafc0693::t_17ffe94a351cc4 1
+.agents/skills/design-taste-frontend/assets/icons/demo/ui-puzzle.svg
+  s_9c6df9bafc0693::t_c6db0972236226 1
+.agents/skills/design-taste-frontend/assets/icons/demo/ui-qr-code.svg
+  s_9c6df9bafc0693::t_630d08105bdcf5 1
+.agents/skills/design-taste-frontend/assets/icons/demo/ui-quote.svg
+  s_9c6df9bafc0693::t_cd0d377591cb1a 1
+.agents/skills/design-taste-frontend/assets/icons/demo/ui-radar.svg
+  s_9c6df9bafc0693::t_3ad89fdbcb19c4 1
+.agents/skills/design-taste-frontend/assets/icons/demo/ui-radio.svg
+  s_9c6df9bafc0693::t_5847ee1f6763c3 1
+.agents/skills/design-taste-frontend/assets/icons/demo/ui-receipt-text.svg
+  s_9c6df9bafc0693::t_6bbedcc9583d3b 1
+.agents/skills/design-taste-frontend/assets/icons/demo/ui-receipt.svg
+  s_9c6df9bafc0693::t_6c89ed782b33f7 1
+.agents/skills/design-taste-frontend/assets/icons/demo/ui-refresh-cw.svg
+  s_9c6df9bafc0693::t_75183287266881 1
+.agents/skills/design-taste-frontend/assets/icons/demo/ui-regex.svg
+  s_9c6df9bafc0693::t_c680e5f71a57b9 1
+.agents/skills/design-taste-frontend/assets/icons/demo/ui-repeat.svg
+  s_9c6df9bafc0693::t_003943930c9c90 1
+.agents/skills/design-taste-frontend/assets/icons/demo/ui-rocket.svg
+  s_9c6df9bafc0693::t_9c82b05625e8c2 1
+.agents/skills/design-taste-frontend/assets/icons/demo/ui-rotate-ccw.svg
+  s_9c6df9bafc0693::t_7e656ffb0c8611 1
+.agents/skills/design-taste-frontend/assets/icons/demo/ui-route-off.svg
+  s_9c6df9bafc0693::t_0a9beb791ee2b7 1
+.agents/skills/design-taste-frontend/assets/icons/demo/ui-route.svg
+  s_9c6df9bafc0693::t_5b029e742ac8e2 1
+.agents/skills/design-taste-frontend/assets/icons/demo/ui-router.svg
+  s_9c6df9bafc0693::t_1a0026271cf494 1
+.agents/skills/design-taste-frontend/assets/icons/demo/ui-rows-3.svg
+  s_9c6df9bafc0693::t_d2e5f1844656f7 1
+.agents/skills/design-taste-frontend/assets/icons/demo/ui-rss.svg
+  s_9c6df9bafc0693::t_e26a80e80d1d4b 1
+.agents/skills/design-taste-frontend/assets/icons/demo/ui-ruler.svg
+  s_9c6df9bafc0693::t_97ad3f5e881f4c 1
+.agents/skills/design-taste-frontend/assets/icons/demo/ui-salad.svg
+  s_9c6df9bafc0693::t_fd57106060eae7 1
+.agents/skills/design-taste-frontend/assets/icons/demo/ui-sandwich.svg
+  s_9c6df9bafc0693::t_432205ae3e1aef 1
+.agents/skills/design-taste-frontend/assets/icons/demo/ui-satellite.svg
+  s_9c6df9bafc0693::t_ae33972a8a6738 1
+.agents/skills/design-taste-frontend/assets/icons/demo/ui-scale.svg
+  s_9c6df9bafc0693::t_273561ce4337ca 1
+.agents/skills/design-taste-frontend/assets/icons/demo/ui-scan-barcode.svg
+  s_9c6df9bafc0693::t_2f8f2494328609 1
+.agents/skills/design-taste-frontend/assets/icons/demo/ui-scan-eye.svg
+  s_9c6df9bafc0693::t_0a200737fdb833 1
+.agents/skills/design-taste-frontend/assets/icons/demo/ui-scan-face.svg
+  s_9c6df9bafc0693::t_9b21375ce915d9 1
+.agents/skills/design-taste-frontend/assets/icons/demo/ui-scan-line.svg
+  s_9c6df9bafc0693::t_540d99ebb939db 1
+.agents/skills/design-taste-frontend/assets/icons/demo/ui-scan-search.svg
+  s_9c6df9bafc0693::t_e7ffc0143d23b9 1
+.agents/skills/design-taste-frontend/assets/icons/demo/ui-scan-text.svg
+  s_9c6df9bafc0693::t_9f3c3c0accf370 1
+.agents/skills/design-taste-frontend/assets/icons/demo/ui-scan.svg
+  s_9c6df9bafc0693::t_80d7e7dbe78ee9 1
+.agents/skills/design-taste-frontend/assets/icons/demo/ui-school.svg
+  s_9c6df9bafc0693::t_a3c307af8d09f3 1
+.agents/skills/design-taste-frontend/assets/icons/demo/ui-search.svg
+  s_9c6df9bafc0693::t_98b3a1173871b2 1
+.agents/skills/design-taste-frontend/assets/icons/demo/ui-send-horizontal.svg
+  s_9c6df9bafc0693::t_9104e7217b55ec 1
+.agents/skills/design-taste-frontend/assets/icons/demo/ui-send.svg
+  s_9c6df9bafc0693::t_0891ce99f3e3f6 1
+.agents/skills/design-taste-frontend/assets/icons/demo/ui-server.svg
+  s_9c6df9bafc0693::t_95f71d02e573fd 1
+.agents/skills/design-taste-frontend/assets/icons/demo/ui-settings.svg
+  s_9c6df9bafc0693::t_5e54bfe8ea577f 1
+.agents/skills/design-taste-frontend/assets/icons/demo/ui-shapes.svg
+  s_9c6df9bafc0693::t_7838d598103289 1
+.agents/skills/design-taste-frontend/assets/icons/demo/ui-share-2.svg
+  s_9c6df9bafc0693::t_8907333ea95783 1
+.agents/skills/design-taste-frontend/assets/icons/demo/ui-shield-alert.svg
+  s_9c6df9bafc0693::t_04c8563cdeb440 1
+.agents/skills/design-taste-frontend/assets/icons/demo/ui-shield-check.svg
+  s_9c6df9bafc0693::t_39be5584d950fe 1
+.agents/skills/design-taste-frontend/assets/icons/demo/ui-shield-ellipsis.svg
+  s_9c6df9bafc0693::t_a98e7fa8076d86 1
+.agents/skills/design-taste-frontend/assets/icons/demo/ui-shield-x.svg
+  s_9c6df9bafc0693::t_e5fcd2ec25e894 1
+.agents/skills/design-taste-frontend/assets/icons/demo/ui-shield.svg
+  s_9c6df9bafc0693::t_19ed5291f87964 1
+.agents/skills/design-taste-frontend/assets/icons/demo/ui-ship.svg
+  s_9c6df9bafc0693::t_abab00980bf1d1 1
+.agents/skills/design-taste-frontend/assets/icons/demo/ui-shopping-bag.svg
+  s_9c6df9bafc0693::t_8ce3b0665434aa 1
+.agents/skills/design-taste-frontend/assets/icons/demo/ui-shopping-cart.svg
+  s_9c6df9bafc0693::t_f68f9c3df956cd 1
+.agents/skills/design-taste-frontend/assets/icons/demo/ui-shovel.svg
+  s_9c6df9bafc0693::t_f3f832d86f8d65 1
+.agents/skills/design-taste-frontend/assets/icons/demo/ui-shuffle.svg
+  s_9c6df9bafc0693::t_54e612d5c4e41a 1
+.agents/skills/design-taste-frontend/assets/icons/demo/ui-signal.svg
+  s_9c6df9bafc0693::t_52bed0ee62de58 1
+.agents/skills/design-taste-frontend/assets/icons/demo/ui-signpost.svg
+  s_9c6df9bafc0693::t_6976d2ae0a2e14 1
+.agents/skills/design-taste-frontend/assets/icons/demo/ui-siren.svg
+  s_9c6df9bafc0693::t_e6447977a6e91f 1
+.agents/skills/design-taste-frontend/assets/icons/demo/ui-skip-forward.svg
+  s_9c6df9bafc0693::t_db9ec6aa9a34a7 1
+.agents/skills/design-taste-frontend/assets/icons/demo/ui-skull.svg
+  s_9c6df9bafc0693::t_941c8a4bbd45d8 1
+.agents/skills/design-taste-frontend/assets/icons/demo/ui-sliders-horizontal.svg
+  s_9c6df9bafc0693::t_d6ea901e37cfe5 1
+.agents/skills/design-taste-frontend/assets/icons/demo/ui-smartphone.svg
+  s_9c6df9bafc0693::t_b8da4033380b85 1
+.agents/skills/design-taste-frontend/assets/icons/demo/ui-smile.svg
+  s_9c6df9bafc0693::t_518907ce5af563 1
+.agents/skills/design-taste-frontend/assets/icons/demo/ui-snowflake.svg
+  s_9c6df9bafc0693::t_5e6726dfe3de0b 1
+.agents/skills/design-taste-frontend/assets/icons/demo/ui-sofa.svg
+  s_9c6df9bafc0693::t_fefc2d45f0163a 1
+.agents/skills/design-taste-frontend/assets/icons/demo/ui-soup.svg
+  s_9c6df9bafc0693::t_bb4fa1f2cf2baa 1
+.agents/skills/design-taste-frontend/assets/icons/demo/ui-sparkles.svg
+  s_9c6df9bafc0693::t_b8f180ba565ee4 1
+.agents/skills/design-taste-frontend/assets/icons/demo/ui-speaker.svg
+  s_9c6df9bafc0693::t_09349b8627d55b 1
+.agents/skills/design-taste-frontend/assets/icons/demo/ui-spell-check.svg
+  s_9c6df9bafc0693::t_ea5d8143c32097 1
+.agents/skills/design-taste-frontend/assets/icons/demo/ui-spline.svg
+  s_9c6df9bafc0693::t_3d493cd0b00894 1
+.agents/skills/design-taste-frontend/assets/icons/demo/ui-split.svg
+  s_9c6df9bafc0693::t_cbe0392b8499b1 1
+.agents/skills/design-taste-frontend/assets/icons/demo/ui-square-check.svg
+  s_9c6df9bafc0693::t_40e9e5f9861686 1
+.agents/skills/design-taste-frontend/assets/icons/demo/ui-square-function.svg
+  s_9c6df9bafc0693::t_7033afa1cb1f2f 1
+.agents/skills/design-taste-frontend/assets/icons/demo/ui-square-stack.svg
+  s_9c6df9bafc0693::t_d4ae575d758c80 1
+.agents/skills/design-taste-frontend/assets/icons/demo/ui-square-terminal.svg
+  s_9c6df9bafc0693::t_8d35b83daa9baa 1
+.agents/skills/design-taste-frontend/assets/icons/demo/ui-star.svg
+  s_9c6df9bafc0693::t_0a1eb3c1981539 1
+.agents/skills/design-taste-frontend/assets/icons/demo/ui-stethoscope.svg
+  s_9c6df9bafc0693::t_ff6d4706462c53 1
+.agents/skills/design-taste-frontend/assets/icons/demo/ui-store.svg
+  s_9c6df9bafc0693::t_3be5240bcbc492 1
+.agents/skills/design-taste-frontend/assets/icons/demo/ui-sun.svg
+  s_9c6df9bafc0693::t_6ffc0125393c8f 1
+.agents/skills/design-taste-frontend/assets/icons/demo/ui-sunrise.svg
+  s_9c6df9bafc0693::t_ed391e5d3ab19e 1
+.agents/skills/design-taste-frontend/assets/icons/demo/ui-sword.svg
+  s_9c6df9bafc0693::t_fb2acc126cfcf3 1
+.agents/skills/design-taste-frontend/assets/icons/demo/ui-swords.svg
+  s_9c6df9bafc0693::t_1926c5bb07f27c 1
+.agents/skills/design-taste-frontend/assets/icons/demo/ui-table.svg
+  s_9c6df9bafc0693::t_db8c38a75ae862 1
+.agents/skills/design-taste-frontend/assets/icons/demo/ui-tablet.svg
+  s_9c6df9bafc0693::t_86cda6905b8490 1
+.agents/skills/design-taste-frontend/assets/icons/demo/ui-tag.svg
+  s_9c6df9bafc0693::t_edda162d1bcbac 1
+.agents/skills/design-taste-frontend/assets/icons/demo/ui-tags.svg
+  s_9c6df9bafc0693::t_4f0ab1cef5473d 1
+.agents/skills/design-taste-frontend/assets/icons/demo/ui-target.svg
+  s_9c6df9bafc0693::t_19ef5b4ef84bb3 1
+.agents/skills/design-taste-frontend/assets/icons/demo/ui-telescope.svg
+  s_9c6df9bafc0693::t_e918fc02e92d14 1
+.agents/skills/design-taste-frontend/assets/icons/demo/ui-tent.svg
+  s_9c6df9bafc0693::t_0c54ba3b496a35 1
+.agents/skills/design-taste-frontend/assets/icons/demo/ui-terminal.svg
+  s_9c6df9bafc0693::t_4523f9f1e8fee4 1
+.agents/skills/design-taste-frontend/assets/icons/demo/ui-test-tube.svg
+  s_9c6df9bafc0693::t_da191ffe4d7098 1
+.agents/skills/design-taste-frontend/assets/icons/demo/ui-text-cursor-input.svg
+  s_9c6df9bafc0693::t_462cf8e4d5f27d 1
+.agents/skills/design-taste-frontend/assets/icons/demo/ui-text-quote.svg
+  s_9c6df9bafc0693::t_9b10cb695869d8 1
+.agents/skills/design-taste-frontend/assets/icons/demo/ui-thermometer.svg
+  s_9c6df9bafc0693::t_09cfab61d14964 1
+.agents/skills/design-taste-frontend/assets/icons/demo/ui-thumbs-up.svg
+  s_9c6df9bafc0693::t_be3b90a8c827b6 1
+.agents/skills/design-taste-frontend/assets/icons/demo/ui-ticket.svg
+  s_9c6df9bafc0693::t_cf58dc0068c872 1
+.agents/skills/design-taste-frontend/assets/icons/demo/ui-timer.svg
+  s_9c6df9bafc0693::t_296ae6a65297c2 1
+.agents/skills/design-taste-frontend/assets/icons/demo/ui-toggle-left.svg
+  s_9c6df9bafc0693::t_20824187e254dc 1
+.agents/skills/design-taste-frontend/assets/icons/demo/ui-toggle-right.svg
+  s_9c6df9bafc0693::t_98c206d67fc0a9 1
+.agents/skills/design-taste-frontend/assets/icons/demo/ui-tractor.svg
+  s_9c6df9bafc0693::t_b763bdfc3c4f68 1
+.agents/skills/design-taste-frontend/assets/icons/demo/ui-train-front.svg
+  s_9c6df9bafc0693::t_c3019eee870ed5 1
+.agents/skills/design-taste-frontend/assets/icons/demo/ui-trash-2.svg
+  s_9c6df9bafc0693::t_61b21d020e4292 1
+.agents/skills/design-taste-frontend/assets/icons/demo/ui-trees.svg
+  s_9c6df9bafc0693::t_03e01624a06e62 1
+.agents/skills/design-taste-frontend/assets/icons/demo/ui-trending-down.svg
+  s_9c6df9bafc0693::t_2c8f32a2e887c1 1
+.agents/skills/design-taste-frontend/assets/icons/demo/ui-trending-up.svg
+  s_9c6df9bafc0693::t_69233fafe7f3d6 1
+.agents/skills/design-taste-frontend/assets/icons/demo/ui-triangle-alert.svg
+  s_9c6df9bafc0693::t_3feb5fac423ffd 1
+.agents/skills/design-taste-frontend/assets/icons/demo/ui-trophy.svg
+  s_9c6df9bafc0693::t_bb320451416231 1
+.agents/skills/design-taste-frontend/assets/icons/demo/ui-truck.svg
+  s_9c6df9bafc0693::t_e299e8742532ae 1
+.agents/skills/design-taste-frontend/assets/icons/demo/ui-tv.svg
+  s_9c6df9bafc0693::t_49cba5197d4a2b 1
+.agents/skills/design-taste-frontend/assets/icons/demo/ui-type.svg
+  s_9c6df9bafc0693::t_455a2c535af969 1
+.agents/skills/design-taste-frontend/assets/icons/demo/ui-umbrella.svg
+  s_9c6df9bafc0693::t_56b7aa779e5b9f 1
+.agents/skills/design-taste-frontend/assets/icons/demo/ui-underline.svg
+  s_9c6df9bafc0693::t_8957a4faeb800a 1
+.agents/skills/design-taste-frontend/assets/icons/demo/ui-unplug.svg
+  s_9c6df9bafc0693::t_3598c3249cdf49 1
+.agents/skills/design-taste-frontend/assets/icons/demo/ui-upload.svg
+  s_9c6df9bafc0693::t_bd3d4ace099dc1 1
+.agents/skills/design-taste-frontend/assets/icons/demo/ui-usb.svg
+  s_9c6df9bafc0693::t_ad52d70b20a95f 1
+.agents/skills/design-taste-frontend/assets/icons/demo/ui-user-check.svg
+  s_9c6df9bafc0693::t_d9cf3feffa3117 1
+.agents/skills/design-taste-frontend/assets/icons/demo/ui-user-cog.svg
+  s_9c6df9bafc0693::t_cf685af7d12393 1
+.agents/skills/design-taste-frontend/assets/icons/demo/ui-user-plus.svg
+  s_9c6df9bafc0693::t_97d5b77bdba0da 1
+.agents/skills/design-taste-frontend/assets/icons/demo/ui-user-round-plus.svg
+  s_9c6df9bafc0693::t_a60d2897957d28 1
+.agents/skills/design-taste-frontend/assets/icons/demo/ui-user-search.svg
+  s_9c6df9bafc0693::t_57aac2c8ccfb41 1
+.agents/skills/design-taste-frontend/assets/icons/demo/ui-user.svg
+  s_9c6df9bafc0693::t_cb278ee7b759d1 1
+.agents/skills/design-taste-frontend/assets/icons/demo/ui-users-round.svg
+  s_9c6df9bafc0693::t_9ed0245c443f3b 1
+.agents/skills/design-taste-frontend/assets/icons/demo/ui-users.svg
+  s_9c6df9bafc0693::t_e8eb695c87b340 1
+.agents/skills/design-taste-frontend/assets/icons/demo/ui-utensils.svg
+  s_9c6df9bafc0693::t_ab40c385942d48 1
+.agents/skills/design-taste-frontend/assets/icons/demo/ui-variable.svg
+  s_9c6df9bafc0693::t_2bca32c4f5cb49 1
+.agents/skills/design-taste-frontend/assets/icons/demo/ui-video-off.svg
+  s_9c6df9bafc0693::t_df51f03ae25423 1
+.agents/skills/design-taste-frontend/assets/icons/demo/ui-video.svg
+  s_9c6df9bafc0693::t_6180ac1c36e24e 1
+.agents/skills/design-taste-frontend/assets/icons/demo/ui-volume-2.svg
+  s_9c6df9bafc0693::t_dc948840026922 1
+.agents/skills/design-taste-frontend/assets/icons/demo/ui-wallet-cards.svg
+  s_9c6df9bafc0693::t_27abea522193e2 1
+.agents/skills/design-taste-frontend/assets/icons/demo/ui-wallet.svg
+  s_9c6df9bafc0693::t_b8a8a2b34032a2 1
+.agents/skills/design-taste-frontend/assets/icons/demo/ui-wand-sparkles.svg
+  s_9c6df9bafc0693::t_7d435dc1cb9cd8 1
+.agents/skills/design-taste-frontend/assets/icons/demo/ui-warehouse.svg
+  s_9c6df9bafc0693::t_61479e692a1f68 1
+.agents/skills/design-taste-frontend/assets/icons/demo/ui-watch.svg
+  s_9c6df9bafc0693::t_2c2d78aa1e8642 1
+.agents/skills/design-taste-frontend/assets/icons/demo/ui-waves.svg
+  s_9c6df9bafc0693::t_47d711be4e60d9 1
+.agents/skills/design-taste-frontend/assets/icons/demo/ui-waypoints.svg
+  s_9c6df9bafc0693::t_820cc0992df489 1
+.agents/skills/design-taste-frontend/assets/icons/demo/ui-webhook.svg
+  s_9c6df9bafc0693::t_56d87095525cf9 1
+.agents/skills/design-taste-frontend/assets/icons/demo/ui-wifi.svg
+  s_9c6df9bafc0693::t_66642d6cc647d8 1
+.agents/skills/design-taste-frontend/assets/icons/demo/ui-wind.svg
+  s_9c6df9bafc0693::t_5ddb44e8fda6e3 1
+.agents/skills/design-taste-frontend/assets/icons/demo/ui-wine.svg
+  s_9c6df9bafc0693::t_2fd8b8b63d91f0 1
+.agents/skills/design-taste-frontend/assets/icons/demo/ui-workflow.svg
+  s_9c6df9bafc0693::t_cc7f8cdd4d456a 1
+.agents/skills/design-taste-frontend/assets/icons/demo/ui-wrench.svg
+  s_9c6df9bafc0693::t_ce75b7c80375ae 1
+.agents/skills/design-taste-frontend/assets/icons/demo/ui-x.svg
+  s_9c6df9bafc0693::t_1672043c8f1850 1
+.agents/skills/design-taste-frontend/assets/icons/demo/ui-zap.svg
+  s_9c6df9bafc0693::t_8db80c24a90228 1
+.agents/skills/design-taste-frontend/assets/icons/demo/unity.svg
+  s_9c6df9bafc0693::t_907eb88947de07 1-3
+.agents/skills/design-taste-frontend/assets/icons/demo/unrealengine.svg
+  s_9c6df9bafc0693::t_b030bfbe58a931 1-3
+.agents/skills/design-taste-frontend/assets/icons/demo/upstash.svg
+  s_9c6df9bafc0693::t_d67af81f6f3257 1-8
+.agents/skills/design-taste-frontend/assets/icons/demo/v0.svg
+  s_9c6df9bafc0693::t_5f7f5c6bf88bad 1-3
+.agents/skills/design-taste-frontend/assets/icons/demo/vagrant.svg
+  s_9c6df9bafc0693::t_e5cbbc15fcbf01 1-4
+.agents/skills/design-taste-frontend/assets/icons/demo/valve.svg
+  s_9c6df9bafc0693::t_a09d37c6feee21 1
+.agents/skills/design-taste-frontend/assets/icons/demo/vapi.svg
+  s_9c6df9bafc0693::t_f4ad09dea95400 1-3
+.agents/skills/design-taste-frontend/assets/icons/demo/vault.svg
+  s_9c6df9bafc0693::t_c1576ef8eb6ac4 1-3
+.agents/skills/design-taste-frontend/assets/icons/demo/vercel.svg
+  s_9c6df9bafc0693::t_34d106e9b1f298 1-3
+.agents/skills/design-taste-frontend/assets/icons/demo/video.svg
+  s_9c6df9bafc0693::t_f5f067fc2bda1c 1
+.agents/skills/design-taste-frontend/assets/icons/demo/vim.svg
+  s_9c6df9bafc0693::t_98edd7eb3f6ebf 1-23
+.agents/skills/design-taste-frontend/assets/icons/demo/vimeo.svg
+  s_9c6df9bafc0693::t_ce8e41749707a5 1-3
+.agents/skills/design-taste-frontend/assets/icons/demo/visa.svg
+  s_9c6df9bafc0693::t_d9698264080f46 1-9
+.agents/skills/design-taste-frontend/assets/icons/demo/visual-studio-code.svg
+  s_9c6df9bafc0693::t_4d854ef6a22bfb 1-17
+.agents/skills/design-taste-frontend/assets/icons/demo/vitejs.svg
+  s_9c6df9bafc0693::t_bba8b4c634a169 1-130
+.agents/skills/design-taste-frontend/assets/icons/demo/vitest.svg
+  s_9c6df9bafc0693::t_7e01613cf82b5b 1-5
+.agents/skills/design-taste-frontend/assets/icons/demo/vmware.svg
+  s_9c6df9bafc0693::t_ec46f901d78b99 1-4
+.agents/skills/design-taste-frontend/assets/icons/demo/vue.svg
+  s_9c6df9bafc0693::t_20ce8a2204315f 1-5
+.agents/skills/design-taste-frontend/assets/icons/demo/vulkan.svg
+  s_9c6df9bafc0693::t_1d5e3b124726e5 1-3
+.agents/skills/design-taste-frontend/assets/icons/demo/vultr.svg
+  s_9c6df9bafc0693::t_8b010c2b480a75 1-6
+.agents/skills/design-taste-frontend/assets/icons/demo/wandb.svg
+  s_9c6df9bafc0693::t_c9f8abce37cbf2 1-3
+.agents/skills/design-taste-frontend/assets/icons/demo/weaviate.svg
+  s_9c6df9bafc0693::t_3f9d20aa79e1d9 1-49
+.agents/skills/design-taste-frontend/assets/icons/demo/webassembly.svg
+  s_9c6df9bafc0693::t_a22efe5d4ad578 1-3
+.agents/skills/design-taste-frontend/assets/icons/demo/webflow.svg
+  s_9c6df9bafc0693::t_e436ddef0bb795 1-3
+.agents/skills/design-taste-frontend/assets/icons/demo/webgpu.svg
+  s_9c6df9bafc0693::t_f0c1552a5f19c7 1-8
+.agents/skills/design-taste-frontend/assets/icons/demo/webpack.svg
+  s_9c6df9bafc0693::t_ad3103ab81d714 1-5
+.agents/skills/design-taste-frontend/assets/icons/demo/webrtc.svg
+  s_9c6df9bafc0693::t_c99e94d7715802 1-13
+.agents/skills/design-taste-frontend/assets/icons/demo/websocket.svg
+  s_9c6df9bafc0693::t_b2a91146e4a62d 1-3
+.agents/skills/design-taste-frontend/assets/icons/demo/webstorm.svg
+  s_9c6df9bafc0693::t_3dd167124ea090 1-21
+.agents/skills/design-taste-frontend/assets/icons/demo/whatsapp.svg
+  s_9c6df9bafc0693::t_ce7cdbff6e7cf1 1-15
+.agents/skills/design-taste-frontend/assets/icons/demo/windows.svg
+  s_9c6df9bafc0693::t_92effc80512b93 1-3
+.agents/skills/design-taste-frontend/assets/icons/demo/wix.svg
+  s_9c6df9bafc0693::t_39ad0acf75f731 1-3
+.agents/skills/design-taste-frontend/assets/icons/demo/woocommerce.svg
+  s_9c6df9bafc0693::t_badecbce17036f 1-3
+.agents/skills/design-taste-frontend/assets/icons/demo/wordpress.svg
+  s_9c6df9bafc0693::t_620ade812e6cca 1-3
+.agents/skills/design-taste-frontend/assets/icons/demo/workos.svg
+  s_9c6df9bafc0693::t_31e703ae9e17df 1-3
+.agents/skills/design-taste-frontend/assets/icons/demo/x.svg
+  s_9c6df9bafc0693::t_0176bb01cc893c 1-3
+.agents/skills/design-taste-frontend/assets/icons/demo/xcode.svg
+  s_9c6df9bafc0693::t_a5f9b69cbbeb61 1-308
+.agents/skills/design-taste-frontend/assets/icons/demo/xero.svg
+  s_9c6df9bafc0693::t_1347fdd31a2c4d 1-4
+.agents/skills/design-taste-frontend/assets/icons/demo/xlsx.svg
+  s_9c6df9bafc0693::t_07d23d5fcb041f 1
+.agents/skills/design-taste-frontend/assets/icons/demo/xml.svg
+  s_9c6df9bafc0693::t_37c91fc9e33991 1
+.agents/skills/design-taste-frontend/assets/icons/demo/yaml.svg
+  s_9c6df9bafc0693::t_acf9bf482db4df 1
+.agents/skills/design-taste-frontend/assets/icons/demo/yarn.svg
+  s_9c6df9bafc0693::t_bb06e104bdd106 1-4
+.agents/skills/design-taste-frontend/assets/icons/demo/youtube.svg
+  s_9c6df9bafc0693::t_bba7bfa1d1bef4 1-4
+.agents/skills/design-taste-frontend/assets/icons/demo/zapier.svg
+  s_9c6df9bafc0693::t_f6a5019625ce06 1-4
+.agents/skills/design-taste-frontend/assets/icons/demo/zendesk.svg
+  s_9c6df9bafc0693::t_cd1ddc473e7666 1-3
+.agents/skills/design-taste-frontend/assets/icons/demo/zeplin.svg
+  s_9c6df9bafc0693::t_799e2771e5c5b7 1-10
+.agents/skills/design-taste-frontend/assets/icons/demo/zig.svg
+  s_9c6df9bafc0693::t_56b9a92a8d888a 1-4
+.agents/skills/design-taste-frontend/assets/icons/demo/zip.svg
+  s_9c6df9bafc0693::t_64325f89e20b30 1
+.agents/skills/design-taste-frontend/assets/icons/demo/zoom.svg
+  s_9c6df9bafc0693::t_2616f0e642de0f 1-17
+.agents/skills/design-taste-frontend/assets/icons/icon.css
+  s_9c6df9bafc0693::t_31992f19e87c46 1-186
+.agents/skills/design-taste-frontend/assets/icons/index.json
+  s_9c6df9bafc0693::t_68b051d7907168 1-10461
+.agents/skills/design-taste-frontend/assets/layout/check.mjs
+  s_9c6df9bafc0693::t_6b1097ef9c12da 1-199
+.agents/skills/design-taste-frontend/assets/layout/deal.mjs
+  s_9c6df9bafc0693::t_843f81dc67bc7f 1-129
+.agents/skills/design-taste-frontend/assets/layout/demo.css
+  s_9c6df9bafc0693::t_37f01be0bcaf52 1-57
+.agents/skills/design-taste-frontend/assets/layout/fonts.html
+  s_9c6df9bafc0693::t_26103b7299619b 1-117
+.agents/skills/design-taste-frontend/assets/layout/hero-centred.html
+  s_9c6df9bafc0693::t_3cddac044a338a 1-207
+.agents/skills/design-taste-frontend/assets/layout/hero-collage.html
+  s_9c6df9bafc0693::t_47c0e6b007e944 1-208
+.agents/skills/design-taste-frontend/assets/layout/hero-editorial.html
+  s_9c6df9bafc0693::t_4b1ae6241fcf79 1-116
+.agents/skills/design-taste-frontend/assets/layout/hero-film.html
+  s_9c6df9bafc0693::t_28d8f5c4145d96 1-120
+.agents/skills/design-taste-frontend/assets/layout/hero-photo.html
+  s_9c6df9bafc0693::t_340dbd5e098df7 1-121
+.agents/skills/design-taste-frontend/assets/layout/hero-place.html
+  s_9c6df9bafc0693::t_4faea5969501d7 1-110
+.agents/skills/design-taste-frontend/assets/layout/hero-product.html
+  s_9c6df9bafc0693::t_8b0dbdd4cf5a5f 1-119
+.agents/skills/design-taste-frontend/assets/layout/hero-split.html
+  s_9c6df9bafc0693::t_5a5ee0300aab4b 1-121
+.agents/skills/design-taste-frontend/assets/layout/hero-statement.html
+  s_9c6df9bafc0693::t_73c714dc3ffdc4 1-131
+.agents/skills/design-taste-frontend/assets/layout/hero-triptych.html
+  s_9c6df9bafc0693::t_b0557c0957cb33 1-172
+.agents/skills/design-taste-frontend/assets/layout/hero-word.html
+  s_9c6df9bafc0693::t_23a4d424b72a5b 1-142
+.agents/skills/design-taste-frontend/assets/layout/heroes.json
+  s_9c6df9bafc0693::t_75fd7ca1b518dc 1-907
+.agents/skills/design-taste-frontend/assets/layout/img/credits.json
+  s_9c6df9bafc0693::t_09ec99c1afb20c 1-225
+.agents/skills/design-taste-frontend/assets/layout/layout-check.js
+  s_9c6df9bafc0693::t_ae9bf194ad22d2 1-269
+.agents/skills/design-taste-frontend/assets/layout/layout.css
+  s_9c6df9bafc0693::t_4d17db83fa7fe0 1-554
+.agents/skills/design-taste-frontend/assets/layout/layout.js
+  s_9c6df9bafc0693::t_2695f1bf56b7c2 1-281
+.agents/skills/design-taste-frontend/assets/moments/_demo/credits.json
+  s_9c6df9bafc0693::t_273528f671b84b 1-14
+.agents/skills/design-taste-frontend/assets/moments/_demo/demo.css
+  s_9c6df9bafc0693::t_eb51fd30fa8567 1-70
+.agents/skills/design-taste-frontend/assets/moments/_demo/in-card.html
+  s_9c6df9bafc0693::t_530b781776bf47 1-33
+.agents/skills/design-taste-frontend/assets/moments/_demo/in-page-service.html
+  s_9c6df9bafc0693::t_35e8c9e8c9919f 1-151
+.agents/skills/design-taste-frontend/assets/moments/_demo/in-page.html
+  s_9c6df9bafc0693::t_c9cda3cf85fb77 1-149
+.agents/skills/design-taste-frontend/assets/moments/closing-lift/demo.html
+  s_9c6df9bafc0693::t_795d1323a78da7 1-59
+.agents/skills/design-taste-frontend/assets/moments/closing-lift/meta.json
+  s_9c6df9bafc0693::t_78c0732794a187 1-40
+.agents/skills/design-taste-frontend/assets/moments/closing-lift/moment.css
+  s_9c6df9bafc0693::t_265a9d37c537fe 1-29
+.agents/skills/design-taste-frontend/assets/moments/closing-lift/moment.js
+  s_9c6df9bafc0693::t_546573f2cd9734 1-44
+.agents/skills/design-taste-frontend/assets/moments/counter-rolls/demo.html
+  s_9c6df9bafc0693::t_60d3c99e2d492a 1-76
+.agents/skills/design-taste-frontend/assets/moments/counter-rolls/meta.json
+  s_9c6df9bafc0693::t_95633e15f20430 1-39
+.agents/skills/design-taste-frontend/assets/moments/counter-rolls/moment.css
+  s_9c6df9bafc0693::t_69125ac918e5bf 1-8
+.agents/skills/design-taste-frontend/assets/moments/counter-rolls/moment.js
+  s_9c6df9bafc0693::t_7daecef9f9f190 1-66
+.agents/skills/design-taste-frontend/assets/moments/cursor-spotlight/demo.html
+  s_9c6df9bafc0693::t_f97f7557d59067 1-58
+.agents/skills/design-taste-frontend/assets/moments/cursor-spotlight/meta.json
+  s_9c6df9bafc0693::t_46f6c6635014b5 1-65
+.agents/skills/design-taste-frontend/assets/moments/cursor-spotlight/moment.css
+  s_9c6df9bafc0693::t_9c579252b0715a 1-10
+.agents/skills/design-taste-frontend/assets/moments/cursor-spotlight/moment.js
+  s_9c6df9bafc0693::t_ca7d37d2c2dadc 1-39
+.agents/skills/design-taste-frontend/assets/moments/gallery.html
+  s_9c6df9bafc0693::t_d6f96a559f0724 1-15
+.agents/skills/design-taste-frontend/assets/moments/giant-type-pass/demo.html
+  s_9c6df9bafc0693::t_c1ae065a646bdf 1-49
+.agents/skills/design-taste-frontend/assets/moments/giant-type-pass/meta.json
+  s_9c6df9bafc0693::t_7442af31529d64 1-43
+.agents/skills/design-taste-frontend/assets/moments/giant-type-pass/moment.css
+  s_9c6df9bafc0693::t_7da1424b9aa40a 1-13
+.agents/skills/design-taste-frontend/assets/moments/giant-type-pass/moment.js
+  s_9c6df9bafc0693::t_2784f66ac56532 1-35
+.agents/skills/design-taste-frontend/assets/moments/headline-arrives/demo.html
+  s_9c6df9bafc0693::t_d6b259909490c5 1-60
+.agents/skills/design-taste-frontend/assets/moments/headline-arrives/meta.json
+  s_9c6df9bafc0693::t_8862fb27ae9d91 1-38
+.agents/skills/design-taste-frontend/assets/moments/headline-arrives/moment.css
+  s_9c6df9bafc0693::t_d7e652aa0b65f9 1-14
+.agents/skills/design-taste-frontend/assets/moments/headline-arrives/moment.js
+  s_9c6df9bafc0693::t_2450dcb03390bc 1-40
+.agents/skills/design-taste-frontend/assets/moments/index.json
+  s_9c6df9bafc0693::t_7d6076be826ed6 1-853
+.agents/skills/design-taste-frontend/assets/moments/iris-opens/demo.html
+  s_9c6df9bafc0693::t_8711ad84275804 1-64
+.agents/skills/design-taste-frontend/assets/moments/iris-opens/meta.json
+  s_9c6df9bafc0693::t_7bc0177b405b3c 1-44
+.agents/skills/design-taste-frontend/assets/moments/iris-opens/moment.css
+  s_9c6df9bafc0693::t_770774a486488d 1-19
+.agents/skills/design-taste-frontend/assets/moments/iris-opens/moment.js
+  s_9c6df9bafc0693::t_4f2c70ad93e80d 1-76
+.agents/skills/design-taste-frontend/assets/moments/letters-assemble/demo.html
+  s_9c6df9bafc0693::t_25fff6cd245602 1-61
+.agents/skills/design-taste-frontend/assets/moments/letters-assemble/meta.json
+  s_9c6df9bafc0693::t_4c00ea133dabe3 1-44
+.agents/skills/design-taste-frontend/assets/moments/letters-assemble/moment.css
+  s_9c6df9bafc0693::t_b1cfde81f1fb8c 1-11
+.agents/skills/design-taste-frontend/assets/moments/letters-assemble/moment.js
+  s_9c6df9bafc0693::t_e181c685d3164e 1-48
+.agents/skills/design-taste-frontend/assets/moments/lib.js
+  s_9c6df9bafc0693::t_6377913d2274f8 1-189
+.agents/skills/design-taste-frontend/assets/moments/line-carries-colour/demo.html
+  s_9c6df9bafc0693::t_9cf399a2dfd5cb 1-62
+.agents/skills/design-taste-frontend/assets/moments/line-carries-colour/meta.json
+  s_9c6df9bafc0693::t_8918b021b71a12 1-44
+.agents/skills/design-taste-frontend/assets/moments/line-carries-colour/moment.css
+  s_9c6df9bafc0693::t_54c1e0fe2e3161 1-16
+.agents/skills/design-taste-frontend/assets/moments/line-carries-colour/moment.js
+  s_9c6df9bafc0693::t_669f0b5660fab3 1-61
+.agents/skills/design-taste-frontend/assets/moments/lines-rise/demo.html
+  s_9c6df9bafc0693::t_d4896575f3b462 1-76
+.agents/skills/design-taste-frontend/assets/moments/lines-rise/meta.json
+  s_9c6df9bafc0693::t_b64067ea166a99 1-39
+.agents/skills/design-taste-frontend/assets/moments/lines-rise/moment.css
+  s_9c6df9bafc0693::t_76b7c66158334d 1-10
+.agents/skills/design-taste-frontend/assets/moments/lines-rise/moment.js
+  s_9c6df9bafc0693::t_934b5dff0319f0 1-45
+.agents/skills/design-taste-frontend/assets/moments/liquid-hover/demo.html
+  s_9c6df9bafc0693::t_be84c02cfcd0ba 1-47
+.agents/skills/design-taste-frontend/assets/moments/liquid-hover/meta.json
+  s_9c6df9bafc0693::t_420d048d1b4904 1-69
+.agents/skills/design-taste-frontend/assets/moments/liquid-hover/moment.css
+  s_9c6df9bafc0693::t_0b2b5a5762c682 1-5
+.agents/skills/design-taste-frontend/assets/moments/liquid-hover/moment.js
+  s_9c6df9bafc0693::t_5c5b7719c95d34 1-213
+.agents/skills/design-taste-frontend/assets/moments/liquid-type/demo.html
+  s_9c6df9bafc0693::t_3ff2cba5268d45 1-42
+.agents/skills/design-taste-frontend/assets/moments/liquid-type/meta.json
+  s_9c6df9bafc0693::t_816a6a0418744b 1-22
+.agents/skills/design-taste-frontend/assets/moments/liquid-type/moment.css
+  s_9c6df9bafc0693::t_115ba6a20184ab 1-5
+.agents/skills/design-taste-frontend/assets/moments/liquid-type/moment.js
+  s_9c6df9bafc0693::t_371660a1cf03c2 1-69
+.agents/skills/design-taste-frontend/assets/moments/marquee-row/demo.html
+  s_9c6df9bafc0693::t_a10ea4a2296e98 1-64
+.agents/skills/design-taste-frontend/assets/moments/marquee-row/meta.json
+  s_9c6df9bafc0693::t_e19d2accd62ff5 1-39
+.agents/skills/design-taste-frontend/assets/moments/marquee-row/moment.css
+  s_9c6df9bafc0693::t_2e8ced416970e6 1-22
+.agents/skills/design-taste-frontend/assets/moments/marquee-row/moment.js
+  s_9c6df9bafc0693::t_1e6480a38b8014 1-44
+.agents/skills/design-taste-frontend/assets/moments/moments.js
+  s_9c6df9bafc0693::t_00deca22d7661e 1-109
+.agents/skills/design-taste-frontend/assets/moments/photo-chapters/demo.html
+  s_9c6df9bafc0693::t_07462ba61084be 1-77
+.agents/skills/design-taste-frontend/assets/moments/photo-chapters/meta.json
+  s_9c6df9bafc0693::t_7d02c9971f70c5 1-45
+.agents/skills/design-taste-frontend/assets/moments/photo-chapters/moment.css
+  s_9c6df9bafc0693::t_1291e3694365e6 1-67
+.agents/skills/design-taste-frontend/assets/moments/photo-chapters/moment.js
+  s_9c6df9bafc0693::t_8327458c6dc9c4 1-126
+.agents/skills/design-taste-frontend/assets/moments/picture-develops/demo-film.html
+  s_9c6df9bafc0693::t_b6d0c057d385ac 1-56
+.agents/skills/design-taste-frontend/assets/moments/picture-develops/demo.html
+  s_9c6df9bafc0693::t_36adda0ce95251 1-62
+.agents/skills/design-taste-frontend/assets/moments/picture-develops/meta.json
+  s_9c6df9bafc0693::t_9f4ecadb628519 1-45
+.agents/skills/design-taste-frontend/assets/moments/picture-develops/moment.css
+  s_9c6df9bafc0693::t_c2a08490db41f7 1-21
+.agents/skills/design-taste-frontend/assets/moments/picture-develops/moment.js
+  s_9c6df9bafc0693::t_852a0e8722f687 1-157
+.agents/skills/design-taste-frontend/assets/moments/pinned-chapters/demo.html
+  s_9c6df9bafc0693::t_00b04e3462db81 1-85
+.agents/skills/design-taste-frontend/assets/moments/pinned-chapters/meta.json
+  s_9c6df9bafc0693::t_dfdba569991afa 1-46
+.agents/skills/design-taste-frontend/assets/moments/pinned-chapters/moment.css
+  s_9c6df9bafc0693::t_236acaa69a6be7 1-72
+.agents/skills/design-taste-frontend/assets/moments/pinned-chapters/moment.js
+  s_9c6df9bafc0693::t_c7011c737ca204 1-85
+.agents/skills/design-taste-frontend/assets/moments/window-parallax/demo.html
+  s_9c6df9bafc0693::t_b7b9d95921216d 1-53
+.agents/skills/design-taste-frontend/assets/moments/window-parallax/meta.json
+  s_9c6df9bafc0693::t_6997b2f866f9d7 1-39
+.agents/skills/design-taste-frontend/assets/moments/window-parallax/moment.css
+  s_9c6df9bafc0693::t_3f27f1c136626c 1-6
+.agents/skills/design-taste-frontend/assets/moments/window-parallax/moment.js
+  s_9c6df9bafc0693::t_a144e86c233f00 1-23
+.agents/skills/design-taste-frontend/assets/moments/word-highlight/demo.html
+  s_9c6df9bafc0693::t_71b84aebfc6a24 1-63
+.agents/skills/design-taste-frontend/assets/moments/word-highlight/meta.json
+  s_9c6df9bafc0693::t_b04c0698e17162 1-45
+.agents/skills/design-taste-frontend/assets/moments/word-highlight/moment.css
+  s_9c6df9bafc0693::t_5bd9da32bb98d3 1-8
+.agents/skills/design-taste-frontend/assets/moments/word-highlight/moment.js
+  s_9c6df9bafc0693::t_40b83690f59568 1-35
+.agents/skills/design-taste-frontend/assets/moments/word-rotate/demo.html
+  s_9c6df9bafc0693::t_cd187589d81b02 1-65
+.agents/skills/design-taste-frontend/assets/moments/word-rotate/meta.json
+  s_9c6df9bafc0693::t_58043da0c4dc86 1-36
+.agents/skills/design-taste-frontend/assets/moments/word-rotate/moment.css
+  s_9c6df9bafc0693::t_0d319813ab3ad9 1-9
+.agents/skills/design-taste-frontend/assets/moments/word-rotate/moment.js
+  s_9c6df9bafc0693::t_673224c917d77d 1-50
+.agents/skills/design-taste-frontend/assets/motion/_hover-test.html
+  s_9c6df9bafc0693::t_28b9818f48e28c 1-21
+.agents/skills/design-taste-frontend/assets/motion/demo.html
+  s_9c6df9bafc0693::t_bd9aa42df7c0b1 1-475
+.agents/skills/design-taste-frontend/assets/motion/meta.json
+  s_9c6df9bafc0693::t_155401be650847 1-28
+.agents/skills/design-taste-frontend/assets/motion/motion.css
+  s_9c6df9bafc0693::t_f1b44e9884cc36 1-321
+.agents/skills/design-taste-frontend/assets/motion/motion.js
+  s_9c6df9bafc0693::t_5690b5ad7c91d8 1-406
+.agents/skills/design-taste-frontend/assets/objects/_print-core/README.md
+  s_9c6df9bafc0693::t_d3f71176e45924 1-150
+.agents/skills/design-taste-frontend/assets/objects/_print-core/auto.js
+  s_9c6df9bafc0693::t_084188f53d59ab 1-76
+.agents/skills/design-taste-frontend/assets/objects/_print-core/blank-ground.html
+  s_9c6df9bafc0693::t_795b0e3f8fed7a 1-70
+.agents/skills/design-taste-frontend/assets/objects/_print-core/cards.html
+  s_9c6df9bafc0693::t_f83c2a5734bc34 1-161
+.agents/skills/design-taste-frontend/assets/objects/_print-core/demo.css
+  s_9c6df9bafc0693::t_6be8561cfea44c 1-39
+.agents/skills/design-taste-frontend/assets/objects/_print-core/demo.js
+  s_9c6df9bafc0693::t_2e1a3cd3b82522 1-65
+.agents/skills/design-taste-frontend/assets/objects/_print-core/index.json
+  s_9c6df9bafc0693::t_a40b3105cab111 1-76
+.agents/skills/design-taste-frontend/assets/objects/_print-core/lint-glsl.mjs
+  s_9c6df9bafc0693::t_20a377a4d5d63a 1-60
+.agents/skills/design-taste-frontend/assets/objects/_print-core/make-fallbacks.html
+  s_9c6df9bafc0693::t_532a824b2faa61 1-89
+.agents/skills/design-taste-frontend/assets/objects/_print-core/print3d.js
+  s_9c6df9bafc0693::t_53d0bad981ea31 1-1795
+.agents/skills/design-taste-frontend/assets/objects/_scenes/README.md
+  s_9c6df9bafc0693::t_ab9567dbafddef 1-133
+.agents/skills/design-taste-frontend/assets/objects/_scenes/auto.js
+  s_9c6df9bafc0693::t_0b4f2d537488c6 1-78
+.agents/skills/design-taste-frontend/assets/objects/_scenes/demo.css
+  s_9c6df9bafc0693::t_92d8a8ab7907f7 1-72
+.agents/skills/design-taste-frontend/assets/objects/_scenes/demo.js
+  s_9c6df9bafc0693::t_5becdbfb982f20 1-83
+.agents/skills/design-taste-frontend/assets/objects/_scenes/index.json
+  s_9c6df9bafc0693::t_5cfbcb85864525 1-67
+.agents/skills/design-taste-frontend/assets/objects/_scenes/kit.js
+  s_9c6df9bafc0693::t_37c22b4bff80a9 1-959
+.agents/skills/design-taste-frontend/assets/objects/_scenes/lint-glsl.mjs
+  s_9c6df9bafc0693::t_1fa4db269240ed 1-82
+.agents/skills/design-taste-frontend/assets/objects/dither-sequence/demo.html
+  s_9c6df9bafc0693::t_8ce76e95410bbe 1-41
+.agents/skills/design-taste-frontend/assets/objects/dither-sequence/meta.json
+  s_9c6df9bafc0693::t_ede936e9ea9c38 1-87
+.agents/skills/design-taste-frontend/assets/objects/dither-sequence/object.js
+  s_9c6df9bafc0693::t_82facb49338133 1-243
+.agents/skills/design-taste-frontend/assets/objects/dot-object/demo.html
+  s_9c6df9bafc0693::t_3d8e384bf31174 1-37
+.agents/skills/design-taste-frontend/assets/objects/dot-object/meta.json
+  s_9c6df9bafc0693::t_e1baa2d007a598 1-50
+.agents/skills/design-taste-frontend/assets/objects/dot-object/object.js
+  s_9c6df9bafc0693::t_5186002b889a2b 1-295
+.agents/skills/design-taste-frontend/assets/objects/exploded-layers/demo.html
+  s_9c6df9bafc0693::t_2c6d8e53d2e0d8 1-34
+.agents/skills/design-taste-frontend/assets/objects/exploded-layers/meta.json
+  s_9c6df9bafc0693::t_31f9beabec3f65 1-50
+.agents/skills/design-taste-frontend/assets/objects/exploded-layers/object.js
+  s_9c6df9bafc0693::t_cfef869561a6da 1-297
+.agents/skills/design-taste-frontend/assets/objects/index.html
+  s_9c6df9bafc0693::t_fbf71ccb1eb579 1-654
+.agents/skills/design-taste-frontend/assets/objects/photo-dither/demo.html
+  s_9c6df9bafc0693::t_e752fd67284600 1-22
+.agents/skills/design-taste-frontend/assets/objects/photo-dither/meta.json
+  s_9c6df9bafc0693::t_355c27557d3cea 1-43
+.agents/skills/design-taste-frontend/assets/objects/photo-dither/object.js
+  s_9c6df9bafc0693::t_e27eb62dc4d992 1-123
+.agents/skills/design-taste-frontend/assets/objects/photo-engraving/demo.html
+  s_9c6df9bafc0693::t_22d345f0f91674 1-22
+.agents/skills/design-taste-frontend/assets/objects/photo-engraving/meta.json
+  s_9c6df9bafc0693::t_c8d3b18a664be9 1-43
+.agents/skills/design-taste-frontend/assets/objects/photo-engraving/object.js
+  s_9c6df9bafc0693::t_0c7fd18addf416 1-115
+.agents/skills/design-taste-frontend/assets/objects/photo-halftone/demo.html
+  s_9c6df9bafc0693::t_fc9951b071a82b 1-22
+.agents/skills/design-taste-frontend/assets/objects/photo-halftone/meta.json
+  s_9c6df9bafc0693::t_15b7037d17a146 1-43
+.agents/skills/design-taste-frontend/assets/objects/photo-halftone/object.js
+  s_9c6df9bafc0693::t_3b937c20ff2c9a 1-115
+.agents/skills/design-taste-frontend/assets/objects/photo-kit/README.md
+  s_9c6df9bafc0693::t_9f77b7209ffc8e 1-95
+.agents/skills/design-taste-frontend/assets/objects/photo-kit/demo.css
+  s_9c6df9bafc0693::t_e9f99642766dcd 1-81
+.agents/skills/design-taste-frontend/assets/objects/photo-kit/demo.js
+  s_9c6df9bafc0693::t_299773ead0eb6f 1-81
+.agents/skills/design-taste-frontend/assets/objects/photo-kit/photo.js
+  s_9c6df9bafc0693::t_208d5fe22b62c3 1-1138
+.agents/skills/design-taste-frontend/assets/objects/photo-kit/photos.json
+  s_9c6df9bafc0693::t_053527ffc8630e 1-90
+.agents/skills/design-taste-frontend/assets/objects/print-cards/demo.html
+  s_9c6df9bafc0693::t_cd1941df9541c2 1-16
+.agents/skills/design-taste-frontend/assets/objects/print-cards/meta.json
+  s_9c6df9bafc0693::t_8f1a6bc2c099ec 1-64
+.agents/skills/design-taste-frontend/assets/objects/print-cards/object.js
+  s_9c6df9bafc0693::t_472c8cc2831082 1-131
+.agents/skills/design-taste-frontend/assets/objects/print-cup/demo.html
+  s_9c6df9bafc0693::t_887639d544f95c 1-16
+.agents/skills/design-taste-frontend/assets/objects/print-cup/meta.json
+  s_9c6df9bafc0693::t_e7c5f4db5f56fc 1-64
+.agents/skills/design-taste-frontend/assets/objects/print-cup/object.js
+  s_9c6df9bafc0693::t_d78f4ee6bc290d 1-138
+.agents/skills/design-taste-frontend/assets/objects/print-globe/demo.html
+  s_9c6df9bafc0693::t_f06b9f8c9c024d 1-16
+.agents/skills/design-taste-frontend/assets/objects/print-globe/land.js
+  s_9c6df9bafc0693::t_7d8ecfab3e9d7b 1-62
+.agents/skills/design-taste-frontend/assets/objects/print-globe/meta.json
+  s_9c6df9bafc0693::t_08089459848354 1-65
+.agents/skills/design-taste-frontend/assets/objects/print-globe/object.js
+  s_9c6df9bafc0693::t_94e895ad917233 1-176
+.agents/skills/design-taste-frontend/assets/objects/print-lamp/demo.html
+  s_9c6df9bafc0693::t_3b0e86394a82c3 1-16
+.agents/skills/design-taste-frontend/assets/objects/print-lamp/meta.json
+  s_9c6df9bafc0693::t_29de5420072ea0 1-65
+.agents/skills/design-taste-frontend/assets/objects/print-lamp/object.js
+  s_9c6df9bafc0693::t_bb808ca5761af8 1-203
+.agents/skills/design-taste-frontend/assets/objects/print-wheel/demo.html
+  s_9c6df9bafc0693::t_6a3a5d713cb6cf 1-16
+.agents/skills/design-taste-frontend/assets/objects/print-wheel/meta.json
+  s_9c6df9bafc0693::t_257e88f83a8499 1-64
+.agents/skills/design-taste-frontend/assets/objects/print-wheel/object.js
+  s_9c6df9bafc0693::t_f92b4974962b9f 1-141
+.agents/skills/design-taste-frontend/assets/objects/product-render/README.md
+  s_9c6df9bafc0693::t_cf246018932016 1-250
+.agents/skills/design-taste-frontend/assets/objects/product-render/auto.js
+  s_9c6df9bafc0693::t_6dc6e5c9d28c85 1-133
+.agents/skills/design-taste-frontend/assets/objects/product-render/build.js
+  s_9c6df9bafc0693::t_712999367e2036 1-1387
+.agents/skills/design-taste-frontend/assets/objects/product-render/demo.html
+  s_9c6df9bafc0693::t_c31721420715f1 1-64
+.agents/skills/design-taste-frontend/assets/objects/product-render/make-posters.html
+  s_9c6df9bafc0693::t_97bc268289c25a 1-254
+.agents/skills/design-taste-frontend/assets/objects/product-render/make-posters.mjs
+  s_9c6df9bafc0693::t_fa7311ee9d15e0 1-169
+.agents/skills/design-taste-frontend/assets/objects/product-render/specs/city-bike.json
+  s_9c6df9bafc0693::t_5a01488a6c566a 1-112
+.agents/skills/design-taste-frontend/assets/objects/product-render/specs/desk-lamp.json
+  s_9c6df9bafc0693::t_dee8e078b9fdfd 1-67
+.agents/skills/design-taste-frontend/assets/objects/product-render/specs/robot-arm.json
+  s_9c6df9bafc0693::t_b856c5ca3f4560 1-74
+.agents/skills/design-taste-frontend/assets/objects/product-render/views.html
+  s_9c6df9bafc0693::t_4048a4eec4e654 1-144
+.agents/skills/design-taste-frontend/assets/objects/product-turntable/demo.html
+  s_9c6df9bafc0693::t_aff89b302cb631 1-32
+.agents/skills/design-taste-frontend/assets/objects/product-turntable/make-fallbacks.html
+  s_9c6df9bafc0693::t_64c661b093daff 1-47
+.agents/skills/design-taste-frontend/assets/objects/product-turntable/meta.json
+  s_9c6df9bafc0693::t_431546d504283f 1-31
+.agents/skills/design-taste-frontend/assets/objects/product-turntable/object.js
+  s_9c6df9bafc0693::t_7556950f70a5dd 1-430
+.agents/skills/design-taste-frontend/assets/objects/split-reveal/demo.html
+  s_9c6df9bafc0693::t_16236f81939677 1-34
+.agents/skills/design-taste-frontend/assets/objects/split-reveal/meta.json
+  s_9c6df9bafc0693::t_9a8104e910d278 1-54
+.agents/skills/design-taste-frontend/assets/objects/split-reveal/object.js
+  s_9c6df9bafc0693::t_cea5a359db6526 1-234
+.agents/skills/design-taste-frontend/assets/photos/photos.json
+  s_9c6df9bafc0693::t_7a196453fad33f 1-13880
+.agents/skills/design-taste-frontend/assets/scenes/_demo/credits.json
+  s_9c6df9bafc0693::t_787f1117fbfd6a 1-85
+.agents/skills/design-taste-frontend/assets/scenes/_demo/demo.css
+  s_9c6df9bafc0693::t_ef5662f0608258 1-53
+.agents/skills/design-taste-frontend/assets/scenes/_demo/make-object.html
+  s_9c6df9bafc0693::t_b67965f8af30a7 1-104
+.agents/skills/design-taste-frontend/assets/scenes/_demo/make-still.html
+  s_9c6df9bafc0693::t_e918c3aeefb103 1-38
+.agents/skills/design-taste-frontend/assets/scenes/_demo/shoot.mjs
+  s_9c6df9bafc0693::t_7af5869b0cb746 1-340
+.agents/skills/design-taste-frontend/assets/scenes/descend-through-weather/demo.html
+  s_9c6df9bafc0693::t_cbab20bc0bd219 1-58
+.agents/skills/design-taste-frontend/assets/scenes/descend-through-weather/meta.json
+  s_9c6df9bafc0693::t_364432fcf15c28 1-52
+.agents/skills/design-taste-frontend/assets/scenes/descend-through-weather/scene.css
+  s_9c6df9bafc0693::t_2fb193a4dededd 1-52
+.agents/skills/design-taste-frontend/assets/scenes/descend-through-weather/scene.js
+  s_9c6df9bafc0693::t_746fb144887fd4 1-150
+.agents/skills/design-taste-frontend/assets/scenes/dot-becomes-the-full-stop/demo.html
+  s_9c6df9bafc0693::t_775b9bbaa4d37e 1-81
+.agents/skills/design-taste-frontend/assets/scenes/dot-becomes-the-full-stop/meta.json
+  s_9c6df9bafc0693::t_a1abd34687207f 1-24
+.agents/skills/design-taste-frontend/assets/scenes/dot-becomes-the-full-stop/scene.css
+  s_9c6df9bafc0693::t_08e9bb7fbd7e55 1-23
+.agents/skills/design-taste-frontend/assets/scenes/dot-becomes-the-full-stop/scene.js
+  s_9c6df9bafc0693::t_0b21e8617222c1 1-102
+.agents/skills/design-taste-frontend/assets/scenes/fixed-hero-object/demo.html
+  s_9c6df9bafc0693::t_9b26a3a9521f9e 1-80
+.agents/skills/design-taste-frontend/assets/scenes/fixed-hero-object/meta.json
+  s_9c6df9bafc0693::t_d7b6eb5950e6ff 1-52
+.agents/skills/design-taste-frontend/assets/scenes/fixed-hero-object/scene.css
+  s_9c6df9bafc0693::t_bcd13ece0ddb55 1-68
+.agents/skills/design-taste-frontend/assets/scenes/fixed-hero-object/scene.js
+  s_9c6df9bafc0693::t_baf5a7fd54a154 1-84
+.agents/skills/design-taste-frontend/assets/scenes/fly-into-the-shape/demo.html
+  s_9c6df9bafc0693::t_0873a1f266b988 1-89
+.agents/skills/design-taste-frontend/assets/scenes/fly-into-the-shape/meta.json
+  s_9c6df9bafc0693::t_b9ed39c6da8998 1-26
+.agents/skills/design-taste-frontend/assets/scenes/fly-into-the-shape/scene.css
+  s_9c6df9bafc0693::t_b84495b87e8e70 1-48
+.agents/skills/design-taste-frontend/assets/scenes/fly-into-the-shape/scene.js
+  s_9c6df9bafc0693::t_c3e945664a61fe 1-101
+.agents/skills/design-taste-frontend/assets/scenes/index.json
+  s_9c6df9bafc0693::t_4ecddf0762405a 1-568
+.agents/skills/design-taste-frontend/assets/scenes/letter-bar-floods-the-ground/demo.html
+  s_9c6df9bafc0693::t_ab8179004555be 1-80
+.agents/skills/design-taste-frontend/assets/scenes/letter-bar-floods-the-ground/meta.json
+  s_9c6df9bafc0693::t_03bc1bed8a3678 1-53
+.agents/skills/design-taste-frontend/assets/scenes/letter-bar-floods-the-ground/scene.css
+  s_9c6df9bafc0693::t_96de87aed4e429 1-38
+.agents/skills/design-taste-frontend/assets/scenes/letter-bar-floods-the-ground/scene.js
+  s_9c6df9bafc0693::t_24a3006bd3282e 1-99
+.agents/skills/design-taste-frontend/assets/scenes/letter-physics/demo.html
+  s_9c6df9bafc0693::t_8f4de4ed46ecf3 1-81
+.agents/skills/design-taste-frontend/assets/scenes/letter-physics/meta.json
+  s_9c6df9bafc0693::t_5dbe3d5a197bb8 1-51
+.agents/skills/design-taste-frontend/assets/scenes/letter-physics/scene.css
+  s_9c6df9bafc0693::t_99060261ea3bef 1-51
+.agents/skills/design-taste-frontend/assets/scenes/letter-physics/scene.js
+  s_9c6df9bafc0693::t_39a61feb89a9de 1-77
+.agents/skills/design-taste-frontend/assets/scenes/lib.js
+  s_9c6df9bafc0693::t_0f78cd174a053a 1-329
+.agents/skills/design-taste-frontend/assets/scenes/object-through-giant-type/demo.html
+  s_9c6df9bafc0693::t_cd5d14a21d3287 1-72
+.agents/skills/design-taste-frontend/assets/scenes/object-through-giant-type/meta.json
+  s_9c6df9bafc0693::t_3116ba5e30fc7a 1-51
+.agents/skills/design-taste-frontend/assets/scenes/object-through-giant-type/scene.css
+  s_9c6df9bafc0693::t_055b0ac4b86d65 1-43
+.agents/skills/design-taste-frontend/assets/scenes/object-through-giant-type/scene.js
+  s_9c6df9bafc0693::t_87d449036ad227 1-104
+.agents/skills/design-taste-frontend/assets/scenes/parts-lock-into-the-whole/demo.html
+  s_9c6df9bafc0693::t_adc0ce835e6add 1-109
+.agents/skills/design-taste-frontend/assets/scenes/parts-lock-into-the-whole/meta.json
+  s_9c6df9bafc0693::t_4a4b5d4ea8f46a 1-47
+.agents/skills/design-taste-frontend/assets/scenes/parts-lock-into-the-whole/scene.css
+  s_9c6df9bafc0693::t_8215fbfdafbb57 1-50
+.agents/skills/design-taste-frontend/assets/scenes/parts-lock-into-the-whole/scene.js
+  s_9c6df9bafc0693::t_cdbbc0f116940f 1-109
+.agents/skills/design-taste-frontend/assets/scenes/powers-of-ten-pullback/demo.html
+  s_9c6df9bafc0693::t_0cd992ee7c7b30 1-88
+.agents/skills/design-taste-frontend/assets/scenes/powers-of-ten-pullback/meta.json
+  s_9c6df9bafc0693::t_a6711269dcbcb3 1-25
+.agents/skills/design-taste-frontend/assets/scenes/powers-of-ten-pullback/scene.css
+  s_9c6df9bafc0693::t_5f85f8d1e632f3 1-67
+.agents/skills/design-taste-frontend/assets/scenes/powers-of-ten-pullback/scene.js
+  s_9c6df9bafc0693::t_174d986aec9d64 1-55
+.agents/skills/design-taste-frontend/assets/scenes/print.js
+  s_9c6df9bafc0693::t_55aaeb90256a28 1-46
+.agents/skills/design-taste-frontend/assets/scenes/product-assembles-into-its-action/demo.html
+  s_9c6df9bafc0693::t_2f963233719037 1-110
+.agents/skills/design-taste-frontend/assets/scenes/product-assembles-into-its-action/meta.json
+  s_9c6df9bafc0693::t_28e6aa1e5706af 1-47
+.agents/skills/design-taste-frontend/assets/scenes/product-assembles-into-its-action/scene.css
+  s_9c6df9bafc0693::t_664a90f60bd92a 1-64
+.agents/skills/design-taste-frontend/assets/scenes/product-assembles-into-its-action/scene.js
+  s_9c6df9bafc0693::t_1ce829aafb9b25 1-123
+.agents/skills/design-taste-frontend/assets/scenes/scenes.css
+  s_9c6df9bafc0693::t_3f5092a3664d7b 1-47
+.agents/skills/design-taste-frontend/assets/scenes/scenes.js
+  s_9c6df9bafc0693::t_77d5191c9b17e8 1-79
+.agents/skills/design-taste-frontend/assets/scenes/shaped-window-over-fixed-world/demo.html
+  s_9c6df9bafc0693::t_f4b9d8cbf5afbb 1-57
+.agents/skills/design-taste-frontend/assets/scenes/shaped-window-over-fixed-world/meta.json
+  s_9c6df9bafc0693::t_e2a0b0247a2001 1-51
+.agents/skills/design-taste-frontend/assets/scenes/shaped-window-over-fixed-world/scene.css
+  s_9c6df9bafc0693::t_db8c6a0f893cdb 1-43
+.agents/skills/design-taste-frontend/assets/scenes/shaped-window-over-fixed-world/scene.js
+  s_9c6df9bafc0693::t_f0ee47544d2794 1-94
+.agents/skills/design-taste-frontend/assets/starter.html
+  s_9c6df9bafc0693::t_8b39af86d596ca 1-493
+.agents/skills/design-taste-frontend/assets/system.css
+  s_9c6df9bafc0693::t_4e7ad676b56096 1-1328
+.agents/skills/design-taste-frontend/assets/system.js
+  s_9c6df9bafc0693::t_3d2066ea0c36bd 1-604
+.agents/skills/design-taste-frontend/assets/ui/_lab/build-index.mjs
+  s_9c6df9bafc0693::t_ca6f1231a4e0f1 1-40
+.agents/skills/design-taste-frontend/assets/ui/_lab/loops.html
+  s_9c6df9bafc0693::t_4be1a78038b054 1-117
+.agents/skills/design-taste-frontend/assets/ui/_lab/object-card.html
+  s_9c6df9bafc0693::t_df984f365db30f 1-71
+.agents/skills/design-taste-frontend/assets/ui/_lab/selftest.html
+  s_9c6df9bafc0693::t_2cecec8cc2e3a1 1-35
+.agents/skills/design-taste-frontend/assets/ui/apps/fragment.css
+  s_9c6df9bafc0693::t_8f92e63c483556 1-36
+.agents/skills/design-taste-frontend/assets/ui/apps/fragment.html
+  s_9c6df9bafc0693::t_8f67cee544fa93 1-20
+.agents/skills/design-taste-frontend/assets/ui/apps/fragment.js
+  s_9c6df9bafc0693::t_80560f19196f9b 1-47
+.agents/skills/design-taste-frontend/assets/ui/apps/meta.json
+  s_9c6df9bafc0693::t_6b5501cf855d75 1-19
+.agents/skills/design-taste-frontend/assets/ui/base.css
+  s_9c6df9bafc0693::t_b50fba8a309022 1-267
+.agents/skills/design-taste-frontend/assets/ui/calendar/fragment.css
+  s_9c6df9bafc0693::t_a37c174a1dd422 1-68
+.agents/skills/design-taste-frontend/assets/ui/calendar/fragment.html
+  s_9c6df9bafc0693::t_34e7f6be90fd87 1-31
+.agents/skills/design-taste-frontend/assets/ui/calendar/fragment.js
+  s_9c6df9bafc0693::t_9f4499e00b1fb0 1-89
+.agents/skills/design-taste-frontend/assets/ui/calendar/meta.json
+  s_9c6df9bafc0693::t_316449b604daaa 1-21
+.agents/skills/design-taste-frontend/assets/ui/cards.css
+  s_9c6df9bafc0693::t_0f464facfb9e36 1-304
+.agents/skills/design-taste-frontend/assets/ui/cards.html
+  s_9c6df9bafc0693::t_1bc9dfa292d520 1-617
+.agents/skills/design-taste-frontend/assets/ui/chat/fragment.css
+  s_9c6df9bafc0693::t_6992bb7ae51227 1-52
+.agents/skills/design-taste-frontend/assets/ui/chat/fragment.html
+  s_9c6df9bafc0693::t_d1a1a82d226a80 1-32
+.agents/skills/design-taste-frontend/assets/ui/chat/fragment.js
+  s_9c6df9bafc0693::t_f722602fb720b3 1-63
+.agents/skills/design-taste-frontend/assets/ui/chat/meta.json
+  s_9c6df9bafc0693::t_3804a889d5fb9f 1-20
+.agents/skills/design-taste-frontend/assets/ui/checklist/fragment.css
+  s_9c6df9bafc0693::t_df126901479769 1-27
+.agents/skills/design-taste-frontend/assets/ui/checklist/fragment.html
+  s_9c6df9bafc0693::t_36cb2eb692e848 1-15
+.agents/skills/design-taste-frontend/assets/ui/checklist/fragment.js
+  s_9c6df9bafc0693::t_c84482a0339737 1-32
+.agents/skills/design-taste-frontend/assets/ui/checklist/meta.json
+  s_9c6df9bafc0693::t_8a79fe008cc7ca 1-21
+.agents/skills/design-taste-frontend/assets/ui/code/fragment.css
+  s_9c6df9bafc0693::t_38977aee09d7a4 1-28
+.agents/skills/design-taste-frontend/assets/ui/code/fragment.html
+  s_9c6df9bafc0693::t_4bcb5b65f79eda 1-17
+.agents/skills/design-taste-frontend/assets/ui/code/fragment.js
+  s_9c6df9bafc0693::t_1fc0bc8330a540 1-33
+.agents/skills/design-taste-frontend/assets/ui/code/meta.json
+  s_9c6df9bafc0693::t_db31dba20d04ec 1-19
+.agents/skills/design-taste-frontend/assets/ui/cursor/fragment.css
+  s_9c6df9bafc0693::t_67e5eea3c91d4c 1-25
+.agents/skills/design-taste-frontend/assets/ui/cursor/fragment.html
+  s_9c6df9bafc0693::t_b9610ee349d478 1-22
+.agents/skills/design-taste-frontend/assets/ui/cursor/fragment.js
+  s_9c6df9bafc0693::t_c5a16930e16006 1-74
+.agents/skills/design-taste-frontend/assets/ui/cursor/meta.json
+  s_9c6df9bafc0693::t_1cfe3677a00868 1-21
+.agents/skills/design-taste-frontend/assets/ui/diff-review/fragment.css
+  s_9c6df9bafc0693::t_98c28d846a1d37 1-200
+.agents/skills/design-taste-frontend/assets/ui/diff-review/fragment.html
+  s_9c6df9bafc0693::t_3a25b9759a06fa 1-40
+.agents/skills/design-taste-frontend/assets/ui/diff-review/fragment.js
+  s_9c6df9bafc0693::t_92d00ed4e789a4 1-46
+.agents/skills/design-taste-frontend/assets/ui/diff-review/meta.json
+  s_9c6df9bafc0693::t_4ea04631751a2c 1-22
+.agents/skills/design-taste-frontend/assets/ui/doc/fragment.css
+  s_9c6df9bafc0693::t_f8255d9d89472c 1-36
+.agents/skills/design-taste-frontend/assets/ui/doc/fragment.html
+  s_9c6df9bafc0693::t_ad7793760e702c 1-15
+.agents/skills/design-taste-frontend/assets/ui/doc/fragment.js
+  s_9c6df9bafc0693::t_56dc5775914dca 1-57
+.agents/skills/design-taste-frontend/assets/ui/doc/meta.json
+  s_9c6df9bafc0693::t_b00ca6f29f43a6 1-21
+.agents/skills/design-taste-frontend/assets/ui/files/fragment.css
+  s_9c6df9bafc0693::t_3de53f9f0a27b1 1-53
+.agents/skills/design-taste-frontend/assets/ui/files/fragment.html
+  s_9c6df9bafc0693::t_01f8391cc27772 1-47
+.agents/skills/design-taste-frontend/assets/ui/files/fragment.js
+  s_9c6df9bafc0693::t_d90d797593f8cb 1-61
+.agents/skills/design-taste-frontend/assets/ui/files/meta.json
+  s_9c6df9bafc0693::t_e95b4c34a714d5 1-22
+.agents/skills/design-taste-frontend/assets/ui/icons/asana.svg
+  s_9c6df9bafc0693::t_17318c38d55f5f 1-3
+.agents/skills/design-taste-frontend/assets/ui/icons/calendly.svg
+  s_9c6df9bafc0693::t_107e7078b4cd5f 1
+.agents/skills/design-taste-frontend/assets/ui/icons/confluence.svg
+  s_9c6df9bafc0693::t_2e5439cf145584 1-14
+.agents/skills/design-taste-frontend/assets/ui/icons/docker.svg
+  s_9c6df9bafc0693::t_7186e11b04f6bf 1-3
+.agents/skills/design-taste-frontend/assets/ui/icons/dropbox.svg
+  s_9c6df9bafc0693::t_9202fc1599a498 1-7
+.agents/skills/design-taste-frontend/assets/ui/icons/figma.svg
+  s_9c6df9bafc0693::t_32dc7b301a0e12 1-7
+.agents/skills/design-taste-frontend/assets/ui/icons/git.svg
+  s_9c6df9bafc0693::t_29590a2623acf8 1-3
+.agents/skills/design-taste-frontend/assets/ui/icons/github.svg
+  s_9c6df9bafc0693::t_f164775d447256 1-3
+.agents/skills/design-taste-frontend/assets/ui/icons/gitlab.svg
+  s_9c6df9bafc0693::t_c00545c4b10dde 1-6
+.agents/skills/design-taste-frontend/assets/ui/icons/gmail.svg
+  s_9c6df9bafc0693::t_ecfc5c7b408dda 1-25
+.agents/skills/design-taste-frontend/assets/ui/icons/google-docs.svg
+  s_9c6df9bafc0693::t_17feffce1172a7 1
+.agents/skills/design-taste-frontend/assets/ui/icons/google-drive.svg
+  s_9c6df9bafc0693::t_71712b4cdd84b6 1-28
+.agents/skills/design-taste-frontend/assets/ui/icons/icons-credits.json
+  s_9c6df9bafc0693::t_ec54c5ddcbe55b 1-361
+.agents/skills/design-taste-frontend/assets/ui/icons/intercom.svg
+  s_9c6df9bafc0693::t_91b4c9c6645817 1-3
+.agents/skills/design-taste-frontend/assets/ui/icons/jira.svg
+  s_9c6df9bafc0693::t_a1c6a6c53d010f 1-15
+.agents/skills/design-taste-frontend/assets/ui/icons/kubernetes.svg
+  s_9c6df9bafc0693::t_4576f963cec3be 1-5
+.agents/skills/design-taste-frontend/assets/ui/icons/linear.svg
+  s_9c6df9bafc0693::t_27a17e1a3f4fba 1-3
+.agents/skills/design-taste-frontend/assets/ui/icons/mastercard.svg
+  s_9c6df9bafc0693::t_82c2c4537480b9 1-6
+.agents/skills/design-taste-frontend/assets/ui/icons/md.svg
+  s_9c6df9bafc0693::t_3d475c8dee8a8a 1
+.agents/skills/design-taste-frontend/assets/ui/icons/messenger.svg
+  s_9c6df9bafc0693::t_6415afb48eb116 1-12
+.agents/skills/design-taste-frontend/assets/ui/icons/nodejs.svg
+  s_9c6df9bafc0693::t_79f88c701ed322 1-3
+.agents/skills/design-taste-frontend/assets/ui/icons/notion.svg
+  s_9c6df9bafc0693::t_588ab4471f29a9 1-4
+.agents/skills/design-taste-frontend/assets/ui/icons/npm.svg
+  s_9c6df9bafc0693::t_8eacded5fbcb29 1-4
+.agents/skills/design-taste-frontend/assets/ui/icons/shopify.svg
+  s_9c6df9bafc0693::t_a4fc94ce93ef3a 1-5
+.agents/skills/design-taste-frontend/assets/ui/icons/si-mastercard.svg
+  s_9c6df9bafc0693::t_354b1bda5768a9 1
+.agents/skills/design-taste-frontend/assets/ui/icons/slack.svg
+  s_9c6df9bafc0693::t_fba68d7430fa22 1-6
+.agents/skills/design-taste-frontend/assets/ui/icons/typescript.svg
+  s_9c6df9bafc0693::t_4d0acd15efd80e 1-4
+.agents/skills/design-taste-frontend/assets/ui/icons/vercel.svg
+  s_9c6df9bafc0693::t_4b6f98dd300b04 1-3
+.agents/skills/design-taste-frontend/assets/ui/icons/visa.svg
+  s_9c6df9bafc0693::t_250a52085b1c81 1-9
+.agents/skills/design-taste-frontend/assets/ui/icons/whatsapp.svg
+  s_9c6df9bafc0693::t_a8f2339299583e 1-15
+.agents/skills/design-taste-frontend/assets/ui/icons/zendesk.svg
+  s_9c6df9bafc0693::t_692cb0f45b7c76 1-3
+.agents/skills/design-taste-frontend/assets/ui/index.html
+  s_9c6df9bafc0693::t_bc6cbf77a88877 1-116
+.agents/skills/design-taste-frontend/assets/ui/index.json
+  s_9c6df9bafc0693::t_4d7f49a77cca9a 1-407
+.agents/skills/design-taste-frontend/assets/ui/integrations/fragment.css
+  s_9c6df9bafc0693::t_c7e4651424233e 1-26
+.agents/skills/design-taste-frontend/assets/ui/integrations/fragment.html
+  s_9c6df9bafc0693::t_e07fe6ec61bf2a 1-29
+.agents/skills/design-taste-frontend/assets/ui/integrations/fragment.js
+  s_9c6df9bafc0693::t_babac326e12800 1-51
+.agents/skills/design-taste-frontend/assets/ui/integrations/meta.json
+  s_9c6df9bafc0693::t_b08a9348527d8e 1-20
+.agents/skills/design-taste-frontend/assets/ui/notify/fragment.css
+  s_9c6df9bafc0693::t_4524f284d29246 1-28
+.agents/skills/design-taste-frontend/assets/ui/notify/fragment.html
+  s_9c6df9bafc0693::t_ba12c006bc6800 1-7
+.agents/skills/design-taste-frontend/assets/ui/notify/fragment.js
+  s_9c6df9bafc0693::t_8bd99baf9d0ab3 1-55
+.agents/skills/design-taste-frontend/assets/ui/notify/meta.json
+  s_9c6df9bafc0693::t_d59c7196de444a 1-21
+.agents/skills/design-taste-frontend/assets/ui/pipeline-board/fragment.css
+  s_9c6df9bafc0693::t_6797822cdec476 1-162
+.agents/skills/design-taste-frontend/assets/ui/pipeline-board/fragment.html
+  s_9c6df9bafc0693::t_fcf1eed8b437c7 1-40
+.agents/skills/design-taste-frontend/assets/ui/pipeline-board/fragment.js
+  s_9c6df9bafc0693::t_57d1e4f0c7d003 1-127
+.agents/skills/design-taste-frontend/assets/ui/pipeline-board/meta.json
+  s_9c6df9bafc0693::t_48b7ee58cba400 1-22
+.agents/skills/design-taste-frontend/assets/ui/search/fragment.css
+  s_9c6df9bafc0693::t_a226abb397a28a 1-30
+.agents/skills/design-taste-frontend/assets/ui/search/fragment.html
+  s_9c6df9bafc0693::t_e9636256e1313a 1-14
+.agents/skills/design-taste-frontend/assets/ui/search/fragment.js
+  s_9c6df9bafc0693::t_3972861ba7c6dc 1-52
+.agents/skills/design-taste-frontend/assets/ui/search/meta.json
+  s_9c6df9bafc0693::t_62b9d1cbc25da5 1-19
+.agents/skills/design-taste-frontend/assets/ui/slider/fragment.css
+  s_9c6df9bafc0693::t_df989240112a00 1-31
+.agents/skills/design-taste-frontend/assets/ui/slider/fragment.html
+  s_9c6df9bafc0693::t_1893a0fe664c5c 1-19
+.agents/skills/design-taste-frontend/assets/ui/slider/fragment.js
+  s_9c6df9bafc0693::t_f021ad8bad2923 1-53
+.agents/skills/design-taste-frontend/assets/ui/slider/meta.json
+  s_9c6df9bafc0693::t_ebac33e90a329b 1-21
+.agents/skills/design-taste-frontend/assets/ui/stat/fragment.css
+  s_9c6df9bafc0693::t_4303beb7b578ac 1-45
+.agents/skills/design-taste-frontend/assets/ui/stat/fragment.html
+  s_9c6df9bafc0693::t_132f25ad112ebc 1-21
+.agents/skills/design-taste-frontend/assets/ui/stat/fragment.js
+  s_9c6df9bafc0693::t_62333bca0cd95c 1-69
+.agents/skills/design-taste-frontend/assets/ui/stat/meta.json
+  s_9c6df9bafc0693::t_a4fb1ea09eaa04 1-21
+.agents/skills/design-taste-frontend/assets/ui/terminal-run/fragment.css
+  s_9c6df9bafc0693::t_6dee6d05564c47 1-97
+.agents/skills/design-taste-frontend/assets/ui/terminal-run/fragment.html
+  s_9c6df9bafc0693::t_c3b90b66199249 1-24
+.agents/skills/design-taste-frontend/assets/ui/terminal-run/fragment.js
+  s_9c6df9bafc0693::t_51a138a5590c0b 1-131
+.agents/skills/design-taste-frontend/assets/ui/terminal-run/meta.json
+  s_9c6df9bafc0693::t_feb3da8a02ca17 1-23
+.agents/skills/design-taste-frontend/assets/ui/toggles/fragment.css
+  s_9c6df9bafc0693::t_89579a1fc440b0 1-30
+.agents/skills/design-taste-frontend/assets/ui/toggles/fragment.html
+  s_9c6df9bafc0693::t_1ffe734b3d596d 1-30
+.agents/skills/design-taste-frontend/assets/ui/toggles/fragment.js
+  s_9c6df9bafc0693::t_289a1d6579ad23 1-33
+.agents/skills/design-taste-frontend/assets/ui/toggles/meta.json
+  s_9c6df9bafc0693::t_6b57afaf3d5879 1-21
+.agents/skills/design-taste-frontend/assets/ui/ui.js
+  s_9c6df9bafc0693::t_bd779c55820285 1-733
+.agents/skills/design-taste-frontend/assets/ui/voice/fragment.css
+  s_9c6df9bafc0693::t_b67089a9fcfb90 1-67
+.agents/skills/design-taste-frontend/assets/ui/voice/fragment.html
+  s_9c6df9bafc0693::t_9c20a0ad770b3d 1-15
+.agents/skills/design-taste-frontend/assets/ui/voice/fragment.js
+  s_9c6df9bafc0693::t_a9b828c1916cb7 1-91
+.agents/skills/design-taste-frontend/assets/ui/voice/meta.json
+  s_9c6df9bafc0693::t_724d64ae8bb963 1-20
+.agents/skills/design-taste-frontend/assets/ui/window/fragment.css
+  s_9c6df9bafc0693::t_568670af76615e 1-92
+.agents/skills/design-taste-frontend/assets/ui/window/fragment.html
+  s_9c6df9bafc0693::t_f9234ea8465c41 1-30
+.agents/skills/design-taste-frontend/assets/ui/window/fragment.js
+  s_9c6df9bafc0693::t_8ad592ae79f3a7 1-49
+.agents/skills/design-taste-frontend/assets/ui/window/meta.json
+  s_9c6df9bafc0693::t_5073152eea016a 1-22
+.agents/skills/design-taste-frontend/library/palettes.json
+  s_9c6df9bafc0693::t_9fee31832525c7 1-1966
+.agents/skills/design-taste-frontend/library/type.json
+  s_9c6df9bafc0693::t_379e068051f4c6 1-1603
+.agents/skills/design-taste-frontend/references/backgrounds.md
+  s_9c6df9bafc0693::t_40ec53b57c8d0b 1-111
+.agents/skills/design-taste-frontend/references/cards.md
+  s_9c6df9bafc0693::t_0d7f8c6dad61fe 1-309
+.agents/skills/design-taste-frontend/references/copy-moves.md
+  s_9c6df9bafc0693::t_9c55464bbc6738 1-138
+.agents/skills/design-taste-frontend/references/copy-registers.md
+  s_9c6df9bafc0693::t_94f5845a8c3e70 1-154
+.agents/skills/design-taste-frontend/references/copy-tells.md
+  s_9c6df9bafc0693::t_ab0313b23f66a8 1-126
+.agents/skills/design-taste-frontend/references/copy-voice.md
+  s_9c6df9bafc0693::t_75dc2928c5bc70 1-179
+.agents/skills/design-taste-frontend/references/copy.md
+  s_9c6df9bafc0693::t_560e54a94f6e12 1-193
+.agents/skills/design-taste-frontend/references/diagrams.md
+  s_9c6df9bafc0693::t_3133ed9894ae92 1-95
+.agents/skills/design-taste-frontend/references/effects-creative.md
+  s_9c6df9bafc0693::t_22f1e606c86812 1-245
+.agents/skills/design-taste-frontend/references/effects-objects.md
+  s_9c6df9bafc0693::t_1cb7d95a0dfc35 1-298
+.agents/skills/design-taste-frontend/references/effects-usage.md
+  s_9c6df9bafc0693::t_d905e361aaf3bb 1-182
+.agents/skills/design-taste-frontend/references/gate.md
+  s_9c6df9bafc0693::t_7f5bf990f34086 1-204
+.agents/skills/design-taste-frontend/references/icons.md
+  s_9c6df9bafc0693::t_a645cd87c314e5 1-86
+.agents/skills/design-taste-frontend/references/layout-v4.md
+  s_9c6df9bafc0693::t_ee42e62ce6d321 1-297
+.agents/skills/design-taste-frontend/references/moments.md
+  s_9c6df9bafc0693::t_c799ae38b192ed 1-214
+.agents/skills/design-taste-frontend/references/motion.md
+  s_9c6df9bafc0693::t_65a2f2d9d77f34 1-234
+.agents/skills/design-taste-frontend/references/perf.md
+  s_9c6df9bafc0693::t_dc0e77b1f00e1e 1-46
+.agents/skills/design-taste-frontend/references/photos.md
+  s_9c6df9bafc0693::t_5650601bf3fea7 1-263
+.agents/skills/design-taste-frontend/references/scenes.md
+  s_9c6df9bafc0693::t_08ae5d529fd7bc 1-127
+.agents/skills/design-taste-frontend/references/sections-library.md
+  s_9c6df9bafc0693::t_19152ec8e65394 1-1120
+.agents/skills/design-taste-frontend/references/sections.md
+  s_9c6df9bafc0693::t_d54907fa3c625c 1-634
+.agents/skills/design-taste-frontend/references/system.md
+  s_9c6df9bafc0693::t_64064cb09c603d 1-230
+.agents/skills/design-taste-frontend/scripts/consistency.mjs
+  s_9c6df9bafc0693::t_2e89ac21fd3605 1-11485
+.agents/skills/design-taste-frontend/scripts/copy-lint.mjs
+  s_9c6df9bafc0693::t_77bd64df4f6c5b 1-463
+.agents/skills/design-taste-frontend/scripts/effects.mjs
+  s_9c6df9bafc0693::t_aef3130cc5203d 1-561
+.agents/skills/design-taste-frontend/scripts/fx-gallery.template.html
+  s_9c6df9bafc0693::t_461e04653dc374 1-1319
+.agents/skills/design-taste-frontend/scripts/fx-lab.template.html
+  s_9c6df9bafc0693::t_e1f48bbad711ab 1-389
+.agents/skills/design-taste-frontend/scripts/gate.mjs
+  s_9c6df9bafc0693::t_ff25b305e88600 1-891
+.agents/skills/design-taste-frontend/scripts/icons.mjs
+  s_9c6df9bafc0693::t_72af2568b7e086 1-609
+.agents/skills/design-taste-frontend/scripts/moments.mjs
+  s_9c6df9bafc0693::t_e5527b5329cf38 1-569
+.agents/skills/design-taste-frontend/scripts/perf.mjs
+  s_9c6df9bafc0693::t_4044cbc09969d3 1-435
+.agents/skills/design-taste-frontend/scripts/photos.mjs
+  s_9c6df9bafc0693::t_95ca31da30a37c 1-1025
+.agents/skills/design-taste-frontend/scripts/shoot.mjs
+  s_9c6df9bafc0693::t_a58ea7133e5791 1-483
+.agents/skills/design-taste-frontend/scripts/start.mjs
+  s_9c6df9bafc0693::t_98d1cc3c7eabfd 1-470
+skills-lock.json
+  s_9c6df9bafc0693::t_4322d7eef56d7b 1-19
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "9d78ec8a306e8ec9b888bbe9f2ef900f27be8f18",
+  "prompts": {},
+  "humans": {
+    "h_67b583662427de": {
+      "author": "Mahmoud <mahmoudnjoya99@gmail.com>"
+    }
+  },
+  "sessions": {
+    "s_9c6df9bafc0693": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "6ec30e42-22bd-4fb4-9b85-cfbbe721df76",
+        "model": "grok-4.7"
+      },
+      "human_author": "Mahmoud <mahmoudnjoya99@gmail.com>"
+    }
+  }
+}
