@@ -1,0 +1,452 @@
+groma/actors/administrateur.md
+  s_7cb232349c6b20::t_7eb1bee6305515 1-9
+  s_7cb232349c6b20::t_63c2cec9d828c5 10-15
+groma/index.md
+  s_7cb232349c6b20::t_f09e7003ebdf84 8
+  s_7cb232349c6b20::t_7eb1bee6305515 7,10
+groma/systems/hawse/system.md
+  s_7cb232349c6b20::t_9d5aa135358adf 1-10
+groma/config.json
+  s_7cb232349c6b20::t_4cb2b9c687d22e 3-94
+  s_7cb232349c6b20::t_1f753892c0bd48 2
+groma/externals/registre-distribution.md
+  s_7cb232349c6b20::t_f09e7003ebdf84 1-10
+groma/systems/hawse/components/account.md
+  s_7cb232349c6b20::t_8f00aff244116d 1-12
+groma/systems/hawse/components/api.md
+  s_7cb232349c6b20::t_86585ca8819d41 1-12
+groma/systems/hawse/components/app.md
+  s_7cb232349c6b20::t_6a1c0bf36e9d80 1-11
+groma/systems/hawse/components/channels.md
+  s_7cb232349c6b20::t_cc9c2e05372fd7 1-12
+groma/systems/hawse/components/config-mod.md
+  s_7cb232349c6b20::t_571f086542b4f2 1-11
+groma/systems/hawse/components/console-mod.md
+  s_7cb232349c6b20::t_a402441273d150 1-12
+groma/systems/hawse/components/cors.md
+  s_7cb232349c6b20::t_4318b03f7821b0 1-12
+groma/systems/hawse/components/database.md
+  s_7cb232349c6b20::t_4ecf9bcc5236d6 1-12
+groma/systems/hawse/components/events-mod.md
+  s_7cb232349c6b20::t_0d63e734ce9aa4 1-11
+groma/systems/hawse/components/font-weight.md
+  s_7cb232349c6b20::t_42c888004ff7f7 1-12
+groma/systems/hawse/components/handle-inertia-requests.md
+  s_7cb232349c6b20::t_24540d0a0c2dee 1-11
+groma/systems/hawse/components/handlers-mod.md
+  s_7cb232349c6b20::t_cba2f883f16e61 1-11
+groma/systems/hawse/components/http-mod.md
+  s_7cb232349c6b20::t_a0d647239b0a0e 1-11
+groma/systems/hawse/components/inspire.md
+  s_7cb232349c6b20::t_6bef25b1ffdc48 1-12
+groma/systems/hawse/components/lib.md
+  s_7cb232349c6b20::t_40fb921250471e 1-11
+groma/systems/hawse/components/listeners-mod.md
+  s_7cb232349c6b20::t_1e248f6bfe241b 1-12
+groma/systems/hawse/components/middleware-mod.md
+  s_7cb232349c6b20::t_9c648dfc63df20 1-12
+groma/systems/hawse/components/models-mod.md
+  s_7cb232349c6b20::t_bb1bdbb156c6ae 1-11
+groma/systems/hawse/components/pglite-server.md
+  s_7cb232349c6b20::t_83fa0f361f884f 1-11
+groma/systems/hawse/components/registrations.md
+  s_7cb232349c6b20::t_074ae598f1bd1e 1-11
+groma/systems/hawse/components/routes-mod.md
+  s_7cb232349c6b20::t_c28e5efbbfceb8 1-11
+groma/systems/hawse/components/seeders-mod.md
+  s_7cb232349c6b20::t_b6cf039b66d67b 1-12
+groma/systems/hawse/components/services.md
+  s_7cb232349c6b20::t_c04cd2d46e302d 1-11
+groma/systems/hawse/components/sessions.md
+  s_7cb232349c6b20::t_7e50acebef4696 1-11
+groma/systems/hawse/components/terrain.md
+  s_7cb232349c6b20::t_da54dc7b5d72d1 1-12
+groma/systems/hawse/components/testing.md
+  s_7cb232349c6b20::t_7855ea5634eaa3 1-11
+groma/systems/hawse/components/user.md
+  s_7cb232349c6b20::t_3103226fa3d73d 1-11
+groma/systems/hawse/components/vite-config.md
+  s_7cb232349c6b20::t_7cba578a7733eb 1-11
+groma/systems/hawse/components/web.md
+  s_7cb232349c6b20::t_15b3dd1fbf91b3 1-12
+groma/systems/hawse/components/welcome.md
+  s_7cb232349c6b20::t_7de8754d1d953f 1-12
+groma/systems/hawse/containers/check/components/backgrounds.md
+  s_7cb232349c6b20::t_87a813c7890544 1-11
+groma/systems/hawse/containers/check/container.md
+  s_7cb232349c6b20::t_d802e5f106742b 1-8
+groma/systems/hawse/containers/demo/components/moments-lib.md
+  s_7cb232349c6b20::t_2a4241d9b4f5f2 1-11
+groma/systems/hawse/containers/demo/components/moments-moments.md
+  s_7cb232349c6b20::t_d3b12ea8d74fca 1-11
+groma/systems/hawse/containers/demo/container.md
+  s_7cb232349c6b20::t_e88bab123d4679 1-8
+groma/systems/hawse/containers/hawse-demo-2/components/print-core-auto.md
+  s_7cb232349c6b20::t_370b64b8c0c344 1-11
+groma/systems/hawse/containers/hawse-demo-2/container.md
+  s_7cb232349c6b20::t_8a95965fe081da 1-8
+groma/systems/hawse/containers/hawse-demo-3/components/scenes-lib.md
+  s_7cb232349c6b20::t_4e0c5369c39ea6 1-11
+groma/systems/hawse/containers/hawse-demo-3/components/scenes.md
+  s_7cb232349c6b20::t_21cb0f26a2f4b3 1-11
+groma/systems/hawse/containers/hawse-demo-3/container.md
+  s_7cb232349c6b20::t_9ed83cf15070a7 1-8
+groma/systems/hawse/containers/hawse-demo-4/components/system.md
+  s_7cb232349c6b20::t_751b18d4ca3b5c 1-11
+groma/systems/hawse/containers/hawse-demo-4/container.md
+  s_7cb232349c6b20::t_4a1e864e4e2a52 1-8
+groma/systems/hawse/containers/hawse-demo/components/motion.md
+  s_7cb232349c6b20::t_f4136dd3f3b682 1-11
+groma/systems/hawse/containers/hawse-demo/container.md
+  s_7cb232349c6b20::t_e0c6f165d8f2ab 1-8
+groma/systems/hawse/containers/hawse-hawse/components/apps-fragment.md
+  s_7cb232349c6b20::t_921dfdec10e640 1-12
+groma/systems/hawse/containers/hawse-hawse/components/ascii-shade-effect.md
+  s_7cb232349c6b20::t_d1f8bba8c35fbf 1-11
+groma/systems/hawse/containers/hawse-hawse/components/assets-layout-check.md
+  s_7cb232349c6b20::t_f0d727b4c859ad 1-11
+groma/systems/hawse/containers/hawse-hawse/components/audit.md
+  s_7cb232349c6b20::t_b35f41fba93a61 1-11
+groma/systems/hawse/containers/hawse-hawse/components/aurora-curtains-effect.md
+  s_7cb232349c6b20::t_249b4cb07f0b54 1-11
+groma/systems/hawse/containers/hawse-hawse/components/auth-account.md
+  s_7cb232349c6b20::t_1ca344f145ca71 1-14
+groma/systems/hawse/containers/hawse-hawse/components/backgrounds-check.md
+  s_7cb232349c6b20::t_36e97dde5a2c3c 1-11
+groma/systems/hawse/containers/hawse-hawse/components/backgrounds-pick.md
+  s_7cb232349c6b20::t_b2e2613df523ce 1-11
+groma/systems/hawse/containers/hawse-hawse/components/bake.md
+  s_7cb232349c6b20::t_a76b750d481ee4 1-11
+groma/systems/hawse/containers/hawse-hawse/components/bayer-dither-effect.md
+  s_7cb232349c6b20::t_6797ab16d3eeae 1-11
+groma/systems/hawse/containers/hawse-hawse/components/build-index.md
+  s_7cb232349c6b20::t_4b7300c12bffa2 1-12
+groma/systems/hawse/containers/hawse-hawse/components/build.md
+  s_7cb232349c6b20::t_51e13af24ee089 1-11
+groma/systems/hawse/containers/hawse-hawse/components/button.md
+  s_7cb232349c6b20::t_6306f00536a386 1-13
+groma/systems/hawse/containers/hawse-hawse/components/calendar-fragment.md
+  s_7cb232349c6b20::t_51e9f68c3fdabc 1-12
+groma/systems/hawse/containers/hawse-hawse/components/caustics-effect.md
+  s_7cb232349c6b20::t_4d5bef8185aa25 1-11
+groma/systems/hawse/containers/hawse-hawse/components/chat-fragment.md
+  s_7cb232349c6b20::t_ebee343ddf79c1 1-11
+groma/systems/hawse/containers/hawse-hawse/components/checklist-fragment.md
+  s_7cb232349c6b20::t_a356b259406ba1 1-12
+groma/systems/hawse/containers/hawse-hawse/components/closing-lift-moment.md
+  s_7cb232349c6b20::t_2bf81776c3ab65 1-11
+groma/systems/hawse/containers/hawse-hawse/components/code-fragment.md
+  s_7cb232349c6b20::t_17b6f314fce12e 1-12
+groma/systems/hawse/containers/hawse-hawse/components/consistency.md
+  s_7cb232349c6b20::t_12d98ec6542b10 1-11
+groma/systems/hawse/containers/hawse-hawse/components/contour-lines-effect.md
+  s_7cb232349c6b20::t_15e4bf99178e4f 1-11
+groma/systems/hawse/containers/hawse-hawse/components/copy-lint.md
+  s_7cb232349c6b20::t_deddb6b7a6317a 1-11
+groma/systems/hawse/containers/hawse-hawse/components/counter-rolls-moment.md
+  s_7cb232349c6b20::t_659f5221a68f27 1-11
+groma/systems/hawse/containers/hawse-hawse/components/cursor-fragment.md
+  s_7cb232349c6b20::t_44c9e5f2ce3acf 1-12
+groma/systems/hawse/containers/hawse-hawse/components/cursor-spotlight-moment.md
+  s_7cb232349c6b20::t_3727c146d3d62e 1-11
+groma/systems/hawse/containers/hawse-hawse/components/deal.md
+  s_7cb232349c6b20::t_cf65aea958654a 1-11
+groma/systems/hawse/containers/hawse-hawse/components/demo-shoot.md
+  s_7cb232349c6b20::t_ac8ba5a43a2afc 1-11
+groma/systems/hawse/containers/hawse-hawse/components/descend-through-weather-scene.md
+  s_7cb232349c6b20::t_4bb71e9d6aedd0 1-11
+groma/systems/hawse/containers/hawse-hawse/components/diagram.md
+  s_7cb232349c6b20::t_0a9d40bd173ae2 1-11
+groma/systems/hawse/containers/hawse-hawse/components/diff-review-fragment.md
+  s_7cb232349c6b20::t_890539ff4ca73f 1-12
+groma/systems/hawse/containers/hawse-hawse/components/dither-sequence-object.md
+  s_7cb232349c6b20::t_56627e1e1f8cd4 1-11
+groma/systems/hawse/containers/hawse-hawse/components/doc-fragment.md
+  s_7cb232349c6b20::t_a84a3f003c6841 1-12
+groma/systems/hawse/containers/hawse-hawse/components/dot-becomes-the-full-stop-scene.md
+  s_7cb232349c6b20::t_9ed5a3634d7be3 1-12
+groma/systems/hawse/containers/hawse-hawse/components/dot-object-object.md
+  s_7cb232349c6b20::t_403eec5af1fa87 1-11
+groma/systems/hawse/containers/hawse-hawse/components/dot-terrain-effect.md
+  s_7cb232349c6b20::t_fc1588b28de02e 1-11
+groma/systems/hawse/containers/hawse-hawse/components/dotted-globe-effect.md
+  s_7cb232349c6b20::t_9a6161af06ca2f 1-11
+groma/systems/hawse/containers/hawse-hawse/components/duotone-grade-effect.md
+  s_7cb232349c6b20::t_7a64f936f6809b 1-11
+groma/systems/hawse/containers/hawse-hawse/components/edge-glow-effect.md
+  s_7cb232349c6b20::t_d66c6d922c177c 1-11
+groma/systems/hawse/containers/hawse-hawse/components/effects-pick.md
+  s_7cb232349c6b20::t_a5bc2a4eaa793d 1-11
+groma/systems/hawse/containers/hawse-hawse/components/effects.md
+  s_7cb232349c6b20::t_aef148c127203b 1-11
+groma/systems/hawse/containers/hawse-hawse/components/error.md
+  s_7cb232349c6b20::t_23457ed275e67a 1-14
+groma/systems/hawse/containers/hawse-hawse/components/exploded-layers-object.md
+  s_7cb232349c6b20::t_4cf32029b19fe7 1-11
+groma/systems/hawse/containers/hawse-hawse/components/files-fragment.md
+  s_7cb232349c6b20::t_f44d88403eb4cd 1-12
+groma/systems/hawse/containers/hawse-hawse/components/film-light-leak-effect.md
+  s_7cb232349c6b20::t_e549fc2589d8c9 1-11
+groma/systems/hawse/containers/hawse-hawse/components/fixed-hero-object-scene.md
+  s_7cb232349c6b20::t_2acf75a0101233 1-12
+groma/systems/hawse/containers/hawse-hawse/components/fluted-glass-effect.md
+  s_7cb232349c6b20::t_1bb528b13b820f 1-11
+groma/systems/hawse/containers/hawse-hawse/components/fly-into-the-shape-scene.md
+  s_7cb232349c6b20::t_f20ef371cca720 1-11
+groma/systems/hawse/containers/hawse-hawse/components/fx-avatar-component.md
+  s_7cb232349c6b20::t_3e8e382a248ddf 1-12
+groma/systems/hawse/containers/hawse-hawse/components/fx-band-component.md
+  s_7cb232349c6b20::t_7c55a2975d0883 1-12
+groma/systems/hawse/containers/hawse-hawse/components/fx-bars-component.md
+  s_7cb232349c6b20::t_219034cd25bae5 1-12
+groma/systems/hawse/containers/hawse-hawse/components/fx-button-component.md
+  s_7cb232349c6b20::t_2862656646d05c 1-12
+groma/systems/hawse/containers/hawse-hawse/components/fx-chart-component.md
+  s_7cb232349c6b20::t_9368c8d53d6f9d 1-12
+groma/systems/hawse/containers/hawse-hawse/components/fx-dither-object-component.md
+  s_7cb232349c6b20::t_969093098c8aeb 1-11
+groma/systems/hawse/containers/hawse-hawse/components/fx-feature-card-component.md
+  s_7cb232349c6b20::t_a1e18f5455edd0 1-11
+groma/systems/hawse/containers/hawse-hawse/components/fx-globe-component.md
+  s_7cb232349c6b20::t_be382c4a68fbd1 1-12
+groma/systems/hawse/containers/hawse-hawse/components/fx-headline-component.md
+  s_7cb232349c6b20::t_f013d56b4d9fdb 1-12
+groma/systems/hawse/containers/hawse-hawse/components/fx-icon-tiles-component.md
+  s_7cb232349c6b20::t_768d8b8c5cbf1e 1-12
+groma/systems/hawse/containers/hawse-hawse/components/fx-logos-component.md
+  s_7cb232349c6b20::t_d18c68e6d7f541 1-12
+groma/systems/hawse/containers/hawse-hawse/components/fx-map-component.md
+  s_7cb232349c6b20::t_820d6498c37254 1-11
+groma/systems/hawse/containers/hawse-hawse/components/fx-photo-component.md
+  s_7cb232349c6b20::t_ffd647c8d8e92d 1-12
+groma/systems/hawse/containers/hawse-hawse/components/fx-pricing-component.md
+  s_7cb232349c6b20::t_5473b0c13c5765 1-12
+groma/systems/hawse/containers/hawse-hawse/components/fx-progress-component.md
+  s_7cb232349c6b20::t_b4b38d1bc98aee 1-11
+groma/systems/hawse/containers/hawse-hawse/components/fx-prompt-component.md
+  s_7cb232349c6b20::t_e6a163efeba187 1-12
+groma/systems/hawse/containers/hawse-hawse/components/fx-search-component.md
+  s_7cb232349c6b20::t_756ad8923d2609 1-12
+groma/systems/hawse/containers/hawse-hawse/components/fx-spotlight-component.md
+  s_7cb232349c6b20::t_a56c0d3758483b 1-12
+groma/systems/hawse/containers/hawse-hawse/components/fx-stat-component.md
+  s_7cb232349c6b20::t_8369ea610e08bd 1-12
+groma/systems/hawse/containers/hawse-hawse/components/fx-tabs-component.md
+  s_7cb232349c6b20::t_4d463ac9b7c621 1-12
+groma/systems/hawse/containers/hawse-hawse/components/fx.md
+  s_7cb232349c6b20::t_268efd71e5bfc3 1-11
+groma/systems/hawse/containers/hawse-hawse/components/gate.md
+  s_7cb232349c6b20::t_b5d794e27828df 1-11
+groma/systems/hawse/containers/hawse-hawse/components/giant-type-pass-moment.md
+  s_7cb232349c6b20::t_ec42945b13d9a5 1-11
+groma/systems/hawse/containers/hawse-hawse/components/god-rays-effect.md
+  s_7cb232349c6b20::t_8c0bfa3ce9cd28 1-11
+groma/systems/hawse/containers/hawse-hawse/components/gradient-mesh-effect.md
+  s_7cb232349c6b20::t_2d768474c5dc41 1-11
+groma/systems/hawse/containers/hawse-hawse/components/grain-gradient-effect.md
+  s_7cb232349c6b20::t_e4ff87f1a97ccc 1-11
+groma/systems/hawse/containers/hawse-hawse/components/grid-pulse-effect.md
+  s_7cb232349c6b20::t_01ce5ba6b62140 1-11
+groma/systems/hawse/containers/hawse-hawse/components/halftone-screen-effect.md
+  s_7cb232349c6b20::t_51f43aa1b2c8d6 1-11
+groma/systems/hawse/containers/hawse-hawse/components/headline-arrives-moment.md
+  s_7cb232349c6b20::t_219b397e877aae 1-11
+groma/systems/hawse/containers/hawse-hawse/components/icon-context.md
+  s_7cb232349c6b20::t_72fd3ac5cf25b0 1-13
+groma/systems/hawse/containers/hawse-hawse/components/icons.md
+  s_7cb232349c6b20::t_f7bcab9e962d66 1-11
+groma/systems/hawse/containers/hawse-hawse/components/integrations-fragment.md
+  s_7cb232349c6b20::t_ef4b08c2f776a0 1-12
+groma/systems/hawse/containers/hawse-hawse/components/iris-opens-moment.md
+  s_7cb232349c6b20::t_b3e11fa47051bf 1-11
+groma/systems/hawse/containers/hawse-hawse/components/js-app.md
+  s_7cb232349c6b20::t_1f5e92a52ab052 1-13
+groma/systems/hawse/containers/hawse-hawse/components/key-cap.md
+  s_7cb232349c6b20::t_38104baa511103 1-13
+groma/systems/hawse/containers/hawse-hawse/components/kit.md
+  s_7cb232349c6b20::t_5c5fdcb76d243b 1-11
+groma/systems/hawse/containers/hawse-hawse/components/land.md
+  s_7cb232349c6b20::t_b7f75cc541aade 1-11
+groma/systems/hawse/containers/hawse-hawse/components/layout-layout-check.md
+  s_7cb232349c6b20::t_23b52dbeab1ba7 1-11
+groma/systems/hawse/containers/hawse-hawse/components/letter-bar-floods-the-ground-scene.md
+  s_7cb232349c6b20::t_13e20ae6322963 1-11
+groma/systems/hawse/containers/hawse-hawse/components/letter-physics-scene.md
+  s_7cb232349c6b20::t_0557f207d8179f 1-11
+groma/systems/hawse/containers/hawse-hawse/components/letters-assemble-moment.md
+  s_7cb232349c6b20::t_bc0b090d7638b4 1-11
+groma/systems/hawse/containers/hawse-hawse/components/line-carries-colour-moment.md
+  s_7cb232349c6b20::t_f33b6f962b556a 1-11
+groma/systems/hawse/containers/hawse-hawse/components/line-engraving-effect.md
+  s_7cb232349c6b20::t_439d925855e31e 1-11
+groma/systems/hawse/containers/hawse-hawse/components/lines-rise-moment.md
+  s_7cb232349c6b20::t_d24529415023d7 1-11
+groma/systems/hawse/containers/hawse-hawse/components/liquid-hover-moment.md
+  s_7cb232349c6b20::t_6bd18149326d26 1-11
+groma/systems/hawse/containers/hawse-hawse/components/liquid-type-moment.md
+  s_7cb232349c6b20::t_d0a72c8432ae0a 1-11
+groma/systems/hawse/containers/hawse-hawse/components/login.md
+  s_7cb232349c6b20::t_98734a4fbc1261 1-14
+groma/systems/hawse/containers/hawse-hawse/components/main.md
+  s_7cb232349c6b20::t_c17209754730f0 1-12
+groma/systems/hawse/containers/hawse-hawse/components/make-posters.md
+  s_7cb232349c6b20::t_b0640b95ecd5a5 1-11
+groma/systems/hawse/containers/hawse-hawse/components/marquee-row-moment.md
+  s_7cb232349c6b20::t_7d9a07087acc02 1-11
+groma/systems/hawse/containers/hawse-hawse/components/mount.md
+  s_7cb232349c6b20::t_46372bd4667d98 1-12
+groma/systems/hawse/containers/hawse-hawse/components/notify-fragment.md
+  s_7cb232349c6b20::t_776e0ea48e613a 1-12
+groma/systems/hawse/containers/hawse-hawse/components/object-through-giant-type-scene.md
+  s_7cb232349c6b20::t_a77aefcab10e60 1-12
+groma/systems/hawse/containers/hawse-hawse/components/omit.md
+  s_7cb232349c6b20::t_9f9d20a28471ea 1-12
+groma/systems/hawse/containers/hawse-hawse/components/orb-sphere-effect.md
+  s_7cb232349c6b20::t_4586ffe587ffe4 1-11
+groma/systems/hawse/containers/hawse-hawse/components/pages-welcome.md
+  s_7cb232349c6b20::t_1c6d2c80749c0e 1-14
+groma/systems/hawse/containers/hawse-hawse/components/painterly-landscape-effect.md
+  s_7cb232349c6b20::t_20b658f4d7ca31 1-11
+groma/systems/hawse/containers/hawse-hawse/components/parts-lock-into-the-whole-scene.md
+  s_7cb232349c6b20::t_658bc118d0c0c8 1-12
+groma/systems/hawse/containers/hawse-hawse/components/perf.md
+  s_7cb232349c6b20::t_432e58f6c0bbce 1-11
+groma/systems/hawse/containers/hawse-hawse/components/photo-chapters-moment.md
+  s_7cb232349c6b20::t_0b63e2b0e9f08e 1-11
+groma/systems/hawse/containers/hawse-hawse/components/photo-dither-object.md
+  s_7cb232349c6b20::t_c7aeb787ac1c4a 1-12
+groma/systems/hawse/containers/hawse-hawse/components/photo-engraving-object.md
+  s_7cb232349c6b20::t_e4e2c7c14355f5 1-11
+groma/systems/hawse/containers/hawse-hawse/components/photo-halftone-object.md
+  s_7cb232349c6b20::t_b6e19a512d1982 1-11
+groma/systems/hawse/containers/hawse-hawse/components/photo-kit-demo.md
+  s_7cb232349c6b20::t_29e9ba7fca3126 1-11
+groma/systems/hawse/containers/hawse-hawse/components/photo.md
+  s_7cb232349c6b20::t_7db94cc942e1aa 1-11
+groma/systems/hawse/containers/hawse-hawse/components/photos.md
+  s_7cb232349c6b20::t_9ebd1d679e14ba 1-11
+groma/systems/hawse/containers/hawse-hawse/components/picture-develops-moment.md
+  s_7cb232349c6b20::t_86301d9162e39b 1-11
+groma/systems/hawse/containers/hawse-hawse/components/pinned-chapters-moment.md
+  s_7cb232349c6b20::t_946c955383fb84 1-11
+groma/systems/hawse/containers/hawse-hawse/components/pipeline-board-fragment.md
+  s_7cb232349c6b20::t_3e6ad9cec5637d 1-11
+groma/systems/hawse/containers/hawse-hawse/components/powers-of-ten-pullback-scene.md
+  s_7cb232349c6b20::t_e175b624e15730 1-12
+groma/systems/hawse/containers/hawse-hawse/components/print-cards-object.md
+  s_7cb232349c6b20::t_4937ccf1e5d25a 1-11
+groma/systems/hawse/containers/hawse-hawse/components/print-core-demo.md
+  s_7cb232349c6b20::t_2c98d1b1a0fd31 1-12
+groma/systems/hawse/containers/hawse-hawse/components/print-core-lint-glsl.md
+  s_7cb232349c6b20::t_bf6825350ddaa5 1-12
+groma/systems/hawse/containers/hawse-hawse/components/print-cup-object.md
+  s_7cb232349c6b20::t_940a61d0725561 1-11
+groma/systems/hawse/containers/hawse-hawse/components/print-globe-object.md
+  s_7cb232349c6b20::t_97224079e0670c 1-11
+groma/systems/hawse/containers/hawse-hawse/components/print-lamp-object.md
+  s_7cb232349c6b20::t_7dd0ea84bb5a75 1-11
+groma/systems/hawse/containers/hawse-hawse/components/print-wheel-object.md
+  s_7cb232349c6b20::t_dbfb3d00c34901 1-11
+groma/systems/hawse/containers/hawse-hawse/components/print.md
+  s_7cb232349c6b20::t_898ee3ac2b042d 1-12
+groma/systems/hawse/containers/hawse-hawse/components/print3d.md
+  s_7cb232349c6b20::t_8efde4947a1d91 1-11
+groma/systems/hawse/containers/hawse-hawse/components/prism-dispersion-effect.md
+  s_7cb232349c6b20::t_14112f244f683d 1-11
+groma/systems/hawse/containers/hawse-hawse/components/product-assembles-into-its-action-scene.md
+  s_7cb232349c6b20::t_77e5c2014ba5b5 1-12
+groma/systems/hawse/containers/hawse-hawse/components/product-render-auto.md
+  s_7cb232349c6b20::t_1fb58222751d5a 1-11
+groma/systems/hawse/containers/hawse-hawse/components/product-turntable-object.md
+  s_7cb232349c6b20::t_674115e8c92e87 1-11
+groma/systems/hawse/containers/hawse-hawse/components/register.md
+  s_7cb232349c6b20::t_decd251335e1e5 1-14
+groma/systems/hawse/containers/hawse-hawse/components/ridgeline-effect.md
+  s_7cb232349c6b20::t_81791d1bec3df8 1-11
+groma/systems/hawse/containers/hawse-hawse/components/ruled-grounds-effect.md
+  s_7cb232349c6b20::t_c08898939b14a4 1-11
+groma/systems/hawse/containers/hawse-hawse/components/scenes-auto.md
+  s_7cb232349c6b20::t_f2f0f0f3a8a088 1-11
+groma/systems/hawse/containers/hawse-hawse/components/scenes-demo.md
+  s_7cb232349c6b20::t_e865c3a77e689b 1-11
+groma/systems/hawse/containers/hawse-hawse/components/scenes-lint-glsl.md
+  s_7cb232349c6b20::t_b2735eba1bfea2 1-11
+groma/systems/hawse/containers/hawse-hawse/components/scripts-moments.md
+  s_7cb232349c6b20::t_99ae1aed8da525 1-11
+groma/systems/hawse/containers/hawse-hawse/components/scripts-shoot.md
+  s_7cb232349c6b20::t_51401b57c21e4e 1-11
+groma/systems/hawse/containers/hawse-hawse/components/search-fragment.md
+  s_7cb232349c6b20::t_f8b562beaf7768 1-11
+groma/systems/hawse/containers/hawse-hawse/components/shape-context.md
+  s_7cb232349c6b20::t_df42f71505c149 1-13
+groma/systems/hawse/containers/hawse-hawse/components/shaped-window-over-fixed-world-scene.md
+  s_7cb232349c6b20::t_f3892a0dd8b9ea 1-12
+groma/systems/hawse/containers/hawse-hawse/components/shared.md
+  s_7cb232349c6b20::t_08cfc92b8e9f2e 1-11
+groma/systems/hawse/containers/hawse-hawse/components/silk-folds-effect.md
+  s_7cb232349c6b20::t_765ed155956438 1-11
+groma/systems/hawse/containers/hawse-hawse/components/size-context.md
+  s_7cb232349c6b20::t_b8ec81b362db6b 1-13
+groma/systems/hawse/containers/hawse-hawse/components/slider-fragment.md
+  s_7cb232349c6b20::t_ec0ece9ec10c08 1-11
+groma/systems/hawse/containers/hawse-hawse/components/soft-light-bars-effect.md
+  s_7cb232349c6b20::t_bee3dcd5bb5c24 1-11
+groma/systems/hawse/containers/hawse-hawse/components/split-reveal-object.md
+  s_7cb232349c6b20::t_bb548f247c792f 1-12
+groma/systems/hawse/containers/hawse-hawse/components/spotlight-cone-effect.md
+  s_7cb232349c6b20::t_56809d09e96a3e 1-11
+groma/systems/hawse/containers/hawse-hawse/components/stack.md
+  s_7cb232349c6b20::t_bd3b0c3d86c991 1-11
+groma/systems/hawse/containers/hawse-hawse/components/start.md
+  s_7cb232349c6b20::t_640e2fb9e0b6d8 1-11
+groma/systems/hawse/containers/hawse-hawse/components/stat-fragment.md
+  s_7cb232349c6b20::t_f2ae336dfa53fe 1-12
+groma/systems/hawse/containers/hawse-hawse/components/terminal-run-fragment.md
+  s_7cb232349c6b20::t_d61c913f5dfc04 1-12
+groma/systems/hawse/containers/hawse-hawse/components/toggles-fragment.md
+  s_7cb232349c6b20::t_a39292648927dd 1-12
+groma/systems/hawse/containers/hawse-hawse/components/type-scale.md
+  s_7cb232349c6b20::t_bb02d60783ef1b 1-11
+groma/systems/hawse/containers/hawse-hawse/components/upgrade.md
+  s_7cb232349c6b20::t_4cb6d16a1faa32 1-11
+groma/systems/hawse/containers/hawse-hawse/components/utils.md
+  s_7cb232349c6b20::t_96394b5f6427c6 1-11
+groma/systems/hawse/containers/hawse-hawse/components/voice-fragment.md
+  s_7cb232349c6b20::t_f73774261fce72 1-11
+groma/systems/hawse/containers/hawse-hawse/components/window-fragment.md
+  s_7cb232349c6b20::t_84a9229c506c7b 1-12
+groma/systems/hawse/containers/hawse-hawse/components/window-parallax-moment.md
+  s_7cb232349c6b20::t_4edc44c8586471 1-11
+groma/systems/hawse/containers/hawse-hawse/components/word-highlight-moment.md
+  s_7cb232349c6b20::t_db261b3daede59 1-11
+groma/systems/hawse/containers/hawse-hawse/components/word-rotate-moment.md
+  s_7cb232349c6b20::t_3ca1838c328f50 1-11
+groma/systems/hawse/containers/hawse-hawse/container.md
+  s_7cb232349c6b20::t_42f40f538613ae 1-8
+groma/systems/hawse/containers/hawse-test/components/test.md
+  s_7cb232349c6b20::t_cfc0cabbe32034 1-11
+groma/systems/hawse/containers/hawse-test/container.md
+  s_7cb232349c6b20::t_c6e732fa637665 1-8
+groma/systems/hawse/containers/hero-centred/components/layout.md
+  s_7cb232349c6b20::t_01afd780a56c0e 1-11
+groma/systems/hawse/containers/hero-centred/components/ui.md
+  s_7cb232349c6b20::t_3e2b17c2924e87 1-11
+groma/systems/hawse/containers/hero-centred/container.md
+  s_7cb232349c6b20::t_7f23f437a064e0 1-8
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "d8027c5294525f7ae404a61fda595f87c4b7a62c",
+  "prompts": {},
+  "sessions": {
+    "s_7cb232349c6b20": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a24cc1-ba2d-7d81-be02-d53355275b9e",
+        "model": "gpt-6.1-terra"
+      },
+      "human_author": "Mahmoud <mahmoudnjoya99@gmail.com>"
+    }
+  }
+}
