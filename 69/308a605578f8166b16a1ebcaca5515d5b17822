@@ -1,0 +1,88 @@
+"backlog/tasks/task-23 - Choisir-la-variante-dACL-avant-toute-migration.md"
+  s_7cb232349c6b20::t_4bb8552ebd634f 7,21-33
+"backlog/tasks/task-24 - Protéger-un-registre-avec-authentification-et-autorisation-des-clients.md"
+  s_7cb232349c6b20::t_320911e8c9867d 1-6,8-10,16-17,19-32
+  s_7cb232349c6b20::t_bda726efec5ed1 7,11-15,18
+"backlog/docs/plans/doc-1 - Plan-00-Architecture.md"
+  s_7cb232349c6b20::t_8b36b23d173d68 12,69
+  s_7cb232349c6b20::t_9c070c8c23f59b 6,56,67-68
+"backlog/tasks/task-26 - Isoler-la-base-PostgreSQL-des-tests.md"
+  s_7cb232349c6b20::t_32c9ed09ed5dfe 15-16
+  s_7cb232349c6b20::t_23fffdd0625327 4,8,33-35,45-50
+  s_7cb232349c6b20::t_7e65f030c7df8c 18
+  s_7cb232349c6b20::t_56de6afe23f894 17
+  s_7cb232349c6b20::t_9e4d632eda301a 19
+  s_7cb232349c6b20::t_0e09b76f1d5123 5-6,11-14,37-44
+  s_7cb232349c6b20::t_ff221355021a98 1-3,7,9-10,20-32,36
+"backlog/tasks/task-27 - Intégrer-Spatie-Permission-et-les-policies.md"
+  s_7cb232349c6b20::t_a786ff5ef99106 18-20
+  s_7cb232349c6b20::t_d0af029eb8e576 1-3,7,9-11,16-17,26-38,41
+  s_7cb232349c6b20::t_deff11e961ccab 25
+  s_7cb232349c6b20::t_8ecd3a42125d57 5-6,12-15,42-49
+  s_7cb232349c6b20::t_e3f83e18dabb4b 24
+  s_7cb232349c6b20::t_14d101a31942d6 22
+  s_7cb232349c6b20::t_0515fd9774a3a0 21
+  s_7cb232349c6b20::t_99d6e933fd0aef 4,8,39-40,50-55
+  s_7cb232349c6b20::t_0f3324d70f64a0 23
+"backlog/docs/doc-8 - Langage-métier-et-autorisation-du-registre.md"
+  s_7cb232349c6b20::t_e640bd3bfc03cd 6,8,10-44
+  s_7cb232349c6b20::t_2a0f2c0f10de94 1-5,7,9
+plans/hawse/00-master-architecture.plan.md
+  s_7cb232349c6b20::t_2ae66c8a8bf731 3,47,58
+"backlog/docs/doc-7 - Installation-initiale-et-autorisation.md"
+  s_7cb232349c6b20::t_09b41149eb4925 6-40
+  s_7cb232349c6b20::t_caceb05c7bec4e 1-5
+"backlog/decisions/decision-1 - Authentification-du-registre-comme-cœur-du-produit.md"
+  s_7cb232349c6b20::t_a24b013db2578a 1-24
+"backlog/tasks/task-4 - Connexion-par-mot-de-passe.md"
+  s_7cb232349c6b20::t_328467d45f4657 20
+  s_7cb232349c6b20::t_b14fc0384caaad 24
+  s_7cb232349c6b20::t_9f8c0a946afdfc 29
+  s_7cb232349c6b20::t_81c25b75bf5e9d 27
+  s_7cb232349c6b20::t_b4a6c3b55e4af6 26
+  s_7cb232349c6b20::t_a9117c3611f817 18-19
+  s_7cb232349c6b20::t_30037764d83368 4,8,36-37,52-53,55-60
+  s_7cb232349c6b20::t_40ab5aef64d2fc 22
+  s_7cb232349c6b20::t_f855ff9826a943 23
+  s_7cb232349c6b20::t_f8e0efd2e81b17 21
+  s_7cb232349c6b20::t_e8722e1f63388e 28
+  s_7cb232349c6b20::t_d2acf1d21a7140 47-51,54
+  s_7cb232349c6b20::t_40941fab09d854 5-6,14-17,39-46
+  s_7cb232349c6b20::t_17ef2ec3ad1b98 25
+"backlog/tasks/task-30 - Réparer-les-contrôles-CI-et-vérifier-le-build-distant.md"
+  s_7cb232349c6b20::t_84d9fe13170d5f 27
+  s_7cb232349c6b20::t_2a3bf86a25010a 16-26
+  s_7cb232349c6b20::t_7ad06b52c9962e 28-33
+  s_7cb232349c6b20::t_98331ce5de90f3 4-6,11-13,50-57
+  s_7cb232349c6b20::t_f0d05fb03abf3c 8,47,58-63
+  s_7cb232349c6b20::t_c9645df44c5775 14-15
+  s_7cb232349c6b20::t_c2265affffe3e2 1-3,7,9-10,34-46,48-49
+"backlog/tasks/task-1 - Définir-le-langage-métier-du-registre-et-de-l’autorisation.md"
+  s_7cb232349c6b20::t_25d0efb7543903 18-19
+  s_7cb232349c6b20::t_573717d24acfce 5-6,14-15,36-43
+  s_7cb232349c6b20::t_5a246bfce9947a 1-3,7,9-13,20-31,35
+  s_7cb232349c6b20::t_4122ee4d2df6c4 4,8,32-34,44-49
+  s_7cb232349c6b20::t_cb4e5ca7dc679f 16-17
+"backlog/tasks/task-28 - Configurer-le-premier-super-administrateur.md"
+  s_7cb232349c6b20::t_a7e8cebdf3eb1d 2-3,6,8-15,18-23,26-27
+"backlog/tasks/task-25 - Vérifier-la-prise-en-charge-des-artefacts-OCI-et-modèles-LLM.md"
+  s_7cb232349c6b20::t_bcaaf6e94cf49e 1-25
+"backlog/tasks/task-29 - Inviter-les-utilisateurs-et-attribuer-leurs-permissions.md"
+  s_7cb232349c6b20::t_f7589ffe6f4fd2 1-29
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "69308a605578f8166b16a1ebcaca5515d5b17822",
+  "prompts": {},
+  "sessions": {
+    "s_7cb232349c6b20": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a24cc1-ba2d-7d81-be02-d53355275b9e",
+        "model": "gpt-6.1-terra"
+      },
+      "human_author": "Mahmoud <mahmoudnjoya99@gmail.com>"
+    }
+  }
+}
