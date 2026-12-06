@@ -1,3 +1,4 @@
+import { fileURLToPath, URL } from 'node:url';
 import inertia from '@inertiajs/vite';
 import tailwindcss from '@tailwindcss/vite';
 import { wgslVitePlugin } from '@vgpu/wgsl/loader-vite';
@@ -28,6 +29,11 @@ export default defineConfig({
         tailwindcss(),
         wgslVitePlugin(),
     ]),
+    resolve: {
+        alias: {
+            '@': fileURLToPath(new URL('./resources/js', import.meta.url)),
+        },
+    },
     server: {
         host: 'localhost',
         // The app writes to storage/ and Cargo to target/: neither is a change to the frontend.
