@@ -1,0 +1,30 @@
+resources/views/app.html
+  s_9c6df9bafc0693::t_401124d02814be 2
+resources/js/pages/Welcome.tsx
+  s_9c6df9bafc0693::t_8dbbf8f072ffac 1-18,21-52
+README.md
+  s_9c6df9bafc0693::t_af8570d3ba92cf 1,3,5,7,9,11-14,16,18,20,22,24
+.github/workflows/ci.yml
+  s_9c6df9bafc0693::t_51a405414cd834 24
+  s_9c6df9bafc0693::t_33d9f8622d654b 37
+  s_9c6df9bafc0693::t_fc964fe73db2ae 64,66,69,72,75,78
+  s_9c6df9bafc0693::t_4b04eb9d530e5e 41
+src/config/database.rs
+  s_9c6df9bafc0693::t_d7cd2bb3eeb33a 11
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "b310af8b8b48210641ced50809079ab61066b8b9",
+  "prompts": {},
+  "sessions": {
+    "s_9c6df9bafc0693": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "6ec30e42-22bd-4fb4-9b85-cfbbe721df76",
+        "model": "grok-4.7"
+      },
+      "human_author": "Mahmoud <mahmoudnjoya99@gmail.com>"
+    }
+  }
+}
