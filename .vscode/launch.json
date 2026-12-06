@@ -1,0 +1,33 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "Hawse : application",
+            "type": "node-terminal",
+            "request": "launch",
+            "command": "bun run dev",
+            "cwd": "${workspaceFolder}"
+        },
+        {
+            "name": "Hawse : Backlog",
+            "type": "node-terminal",
+            "request": "launch",
+            "command": "bun run backlog",
+            "cwd": "${workspaceFolder}"
+        },
+        {
+            "name": "Hawse : Groma",
+            "type": "node-terminal",
+            "request": "launch",
+            "command": "bun run groma --port 8541",
+            "cwd": "${workspaceFolder}"
+        }
+    ],
+    "compounds": [
+        {
+            "name": "Hawse : application + Backlog + Groma",
+            "configurations": ["Hawse : application", "Hawse : Backlog", "Hawse : Groma"],
+            "stopAll": true
+        }
+    ]
+}

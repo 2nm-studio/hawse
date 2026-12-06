@@ -13,7 +13,15 @@ bun install
 bun run dev
 ```
 
-L’application répond sur http://127.0.0.1:8000. La base locale s’appelle `hawse-db`. PGLite l’écoute sur `127.0.0.1:5432`.
+L’application répond sur http://127.0.0.1:8540. La base locale s’appelle `hawse-db`. PGLite l’écoute sur `127.0.0.1:5432`.
+
+## Tests
+
+```sh
+bun run test
+```
+
+La commande démarre un serveur PGLite en mémoire sur `127.0.0.1:55432`, exécute les tests séquentiellement, puis ferme le serveur. La base de développement reste séparée. Pour cibler un test : `bun run test --test authentication`. Un `cargo test` direct refuse de lancer les tests applicatifs sans ce serveur isolé.
 
 ## Image
 

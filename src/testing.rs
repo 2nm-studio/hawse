@@ -7,10 +7,27 @@ pub fn create() -> Application {
 }
 
 pub fn configure() -> ApplicationBuilder {
+    assert_eq!(
+        std::env::var("HAWSE_TEST_SERVER").as_deref(),
+        Ok("127.0.0.1:55432"),
+        "Run tests with `bun run test` to start the isolated test database"
+    );
     crate::configure()
         .for_testing(env!("CARGO_MANIFEST_DIR"))
+        .replace_env([("APP_BASE_PATH", env!("CARGO_MANIFEST_DIR"))].into_iter().collect())
         .with_envs([
             ("APP_ENV", "testing"),
+            ("APP_KEY", "base64:AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA="),
+            ("DB_CONNECTION", "postgres"),
+            (
+                "DATABASE_URL",
+                "postgres://postgres@127.0.0.1:55432/hawse_test?statement-cache-capacity=0",
+            ),
+            ("REVERB_PORT", "8080"),
+            ("SESSION_LIFETIME", "120"),
+            ("SESSION_ENCRYPT", "false"),
+            ("AWS_USE_PATH_STYLE_ENDPOINT", "false"),
+            ("LOG_CHANNEL", "stderr"),
             ("APP_DEBUG", "true"),
             ("BCRYPT_ROUNDS", "4"),
             ("BROADCAST_CONNECTION", "discard"),

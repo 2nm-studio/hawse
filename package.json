@@ -2,6 +2,7 @@
     "private": true,
     "type": "module",
     "scripts": {
+        "test": "bun scripts/test.ts",
         "dev": "dotenvx run -- bun scripts/pglite-server.ts",
         "dev:apps": "concurrently --kill-others --names server,queue,vite --prefix-colors blue,green,magenta \"bun run dev:server\" \"bun run dev:queue\" \"bun run dev:vite\"",
         "groma": "groma web",

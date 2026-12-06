@@ -1,19 +1,19 @@
-import { spawn } from "node:child_process";
-import { existsSync, mkdirSync } from "node:fs";
-import { dirname, resolve } from "node:path";
-import { fileURLToPath } from "node:url";
-import { PGlite } from "@electric-sql/pglite";
-import { PGLiteSocketServer } from "@electric-sql/pglite-socket";
+import { spawn } from 'node:child_process';
+import { existsSync, mkdirSync } from 'node:fs';
+import { dirname, resolve } from 'node:path';
+import { fileURLToPath } from 'node:url';
+import { PGlite } from '@electric-sql/pglite';
+import { PGLiteSocketServer } from '@electric-sql/pglite-socket';
 
-const root = resolve(dirname(fileURLToPath(import.meta.url)), "..");
-const dataDir = resolve(root, "storage/pglite");
-const host = "127.0.0.1";
+const root = resolve(dirname(fileURLToPath(import.meta.url)), '..');
+const dataDir = resolve(root, 'storage/pglite');
+const host = '127.0.0.1';
 const port = 5432;
-const database = "hawse-db";
+const database = 'hawse-db';
 
 mkdirSync(dataDir, { recursive: true });
 
-if (!existsSync(resolve(dataDir, "PG_VERSION"))) {
+if (!existsSync(resolve(dataDir, 'PG_VERSION'))) {
     const cluster = await PGlite.create(dataDir);
     await cluster.exec(`CREATE DATABASE "${database}"`);
     await cluster.close();
@@ -29,13 +29,13 @@ const server = new PGLiteSocketServer({
 await server.start();
 console.log(`PGLite listening on ${host}:${port}, database ${database}`);
 
-if (process.env.PGLITE_ONLY === "1") {
+if (process.env.PGLITE_ONLY === '1') {
     await new Promise(() => {});
 }
 
-const child = spawn("bun", ["run", "dev:apps"], {
+const child = spawn('bun', ['run', 'dev:apps'], {
     cwd: root,
-    stdio: "inherit",
+    stdio: 'inherit',
     env: process.env,
 });
 
@@ -47,20 +47,20 @@ async function stop(code: number): Promise<void> {
     }
     stopping = true;
     if (child.exitCode === null && !child.killed) {
-        child.kill("SIGTERM");
+        child.kill('SIGTERM');
     }
     await server.stop();
     await db.close();
     process.exit(code);
 }
 
-child.on("exit", (code) => {
+child.on('exit', (code) => {
     void stop(code ?? 0);
 });
 
-process.on("SIGINT", () => {
+process.on('SIGINT', () => {
     void stop(0);
 });
-process.on("SIGTERM", () => {
+process.on('SIGTERM', () => {
     void stop(0);
 });
