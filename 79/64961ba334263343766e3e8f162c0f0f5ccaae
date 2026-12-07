@@ -1,0 +1,21 @@
+tests/authentication.rs
+  s_7cb232349c6b20::t_eca9e57b0b8c6b 32-33,38
+"backlog/tasks/task-28 - Configurer-le-premier-super-administrateur.md"
+  s_7cb232349c6b20::t_8148b18849fee7 8,63-64
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "7964961ba334263343766e3e8f162c0f0f5ccaae",
+  "prompts": {},
+  "sessions": {
+    "s_7cb232349c6b20": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a24cc1-ba2d-7d81-be02-d53355275b9e",
+        "model": "gpt-6.1-terra"
+      },
+      "human_author": "Mahmoud <mahmoudnjoya99@gmail.com>"
+    }
+  }
+}
