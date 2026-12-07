@@ -34,7 +34,11 @@ pub async fn create() -> laravel::Result<Page> {
     Ok(inertia::render("auth/Register", props! {}))
 }
 
-pub async fn store(auth: Auth<User>, verification: EmailVerification<User>, Valid(form): Valid<Registration>) -> laravel::Result<Redirect> {
+pub async fn store(
+    auth: Auth<User>,
+    verification: EmailVerification<User>,
+    Valid(form): Valid<Registration>,
+) -> laravel::Result<Redirect> {
     let user = db::transaction(async |_| {
         db::query!("LOCK TABLE users IN EXCLUSIVE MODE").statement().await?;
         if !needed().await? {

@@ -31,6 +31,7 @@ pub async fn update(verification: EmailVerification<User>) -> laravel::Result<Re
             user.assign_role(&role).await?;
         }
         Ok(())
-    }).await?;
+    })
+    .await?;
     Ok(Redirect::to("/account"))
 }

@@ -12,7 +12,11 @@ pub fn configure() -> ApplicationBuilder {
         Ok("127.0.0.1:55432"),
         "Run tests with `bun run test` to start the isolated test database"
     );
-    let mailer = if std::env::var("HAWSE_TEST_MAILDEV").as_deref() == Ok("1") { "maildev" } else { "log" };
+    let mailer = if std::env::var("HAWSE_TEST_MAILDEV").as_deref() == Ok("1") {
+        "maildev"
+    } else {
+        "log"
+    };
     crate::configure()
         .for_testing(env!("CARGO_MANIFEST_DIR"))
         .replace_env([("APP_BASE_PATH", env!("CARGO_MANIFEST_DIR"))].into_iter().collect())
