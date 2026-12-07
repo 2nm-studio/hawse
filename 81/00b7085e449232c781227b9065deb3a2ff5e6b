@@ -1,0 +1,22 @@
+"backlog/decisions/decision-2 - Règles-d’accès-aux-dépôts-Distribution.md"
+  s_7cb232349c6b20::t_b0a04d322b2a14 1-30
+"backlog/tasks/task-23 - Choisir-la-variante-dACL-avant-toute-migration.md"
+  s_7cb232349c6b20::t_747ad33ccb8d7b 4-6,8,14,24-34
+  s_7cb232349c6b20::t_91541e1c64e9c7 35-37
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "8100b7085e449232c781227b9065deb3a2ff5e6b",
+  "prompts": {},
+  "sessions": {
+    "s_7cb232349c6b20": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a24cc1-ba2d-7d81-be02-d53355275b9e",
+        "model": "gpt-6.1-terra"
+      },
+      "human_author": "Mahmoud <mahmoudnjoya99@gmail.com>"
+    }
+  }
+}
