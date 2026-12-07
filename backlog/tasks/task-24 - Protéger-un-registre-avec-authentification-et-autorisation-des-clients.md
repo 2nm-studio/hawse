@@ -5,7 +5,7 @@ status: In Progress
 assignee:
   - '@codex'
 created_date: '2026-12-06T19:10:33Z'
-updated_date: '2026-12-07T22:28:34Z'
+updated_date: '2026-12-07T22:30:06Z'
 labels: []
 dependencies:
   - TASK-23
@@ -15,6 +15,9 @@ references:
   - decision-2
 documentation:
   - backlog/docs/doc-8 - Langage-métier-et-autorisation-du-registre.md
+modified_files:
+  - src/registry.rs
+  - src/lib.rs
 priority: high
 type: feature
 ordinal: 100
@@ -38,3 +41,9 @@ Le cœur du produit est de placer un contrôle d’accès devant un registre exi
 <!-- SECTION:PLAN:BEGIN -->
 1. Implémenter le protocole GET de jetons Distribution et la lecture des scopes. 2. Authentifier les clients et calculer les droits par dépôt. 3. Signer les jetons avec une bibliothèque Rust et documenter la configuration Distribution. 4. Vérifier un parcours Docker réel autorisé et refusé.
 <!-- SECTION:PLAN:END -->
+
+## Implementation Notes
+
+<!-- SECTION:NOTES:BEGIN -->
+Module initial de représentation des scopes et d’intersection des actions ajouté ; il ne délivre pas encore de jeton et ne protège pas encore le registre.
+<!-- SECTION:NOTES:END -->
