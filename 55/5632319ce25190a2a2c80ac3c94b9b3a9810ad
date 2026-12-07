@@ -1,0 +1,47 @@
+tests/registry_access.rs
+  s_7cb232349c6b20::t_2cc049f69a2b23 5-26,35-37
+  s_7cb232349c6b20::t_1453a0f623e949 27-34
+src/http/handlers/account.rs
+  s_7cb232349c6b20::t_988ddf1793f89c 8-11
+  s_7cb232349c6b20::t_15d9d697e5d488 1-2,6-7
+src/http/handlers/mod.rs
+  s_7cb232349c6b20::t_c2832804e49170 3
+src/models/mod.rs
+  s_7cb232349c6b20::t_bc3df2cc3cc49f 4
+src/http/handlers/registry_rules.rs
+  s_7cb232349c6b20::t_b43004030512c2 1-28,33-40,43-47,52-53
+  s_7cb232349c6b20::t_8d1a52154e019c 29-32,41-42,48-51
+src/routes/web.rs
+  s_7cb232349c6b20::t_8d1a52154e019c 6-8,34-42
+resources/js/pages/auth/Account.tsx
+  s_7cb232349c6b20::t_988ddf1793f89c 13-17
+  s_7cb232349c6b20::t_0b95d6e19a48c4 3
+  s_7cb232349c6b20::t_9801389bb9f65d 12
+src/models/registry_access_rule.rs
+  s_7cb232349c6b20::t_d4e7cb41a6d61c 4-6,18-25
+  s_7cb232349c6b20::t_8d1a52154e019c 1
+  s_7cb232349c6b20::t_64cb51934d1c84 26
+resources/js/pages/registry/Rules.tsx
+  s_7cb232349c6b20::t_13ddfedf33acb2 1-10,14-20,26-36,40-46,51,57-63
+  s_7cb232349c6b20::t_988ddf1793f89c 11-13,21-25,37-39,47-50,52-56
+"backlog/tasks/task-24 - Protéger-un-registre-avec-authentification-et-autorisation-des-clients.md"
+  s_7cb232349c6b20::t_a88637ec42d974 34-35
+  s_7cb232349c6b20::t_833a08425dad14 33
+  s_7cb232349c6b20::t_4baab1179c108e 8,36,75-76
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "555632319ce25190a2a2c80ac3c94b9b3a9810ad",
+  "prompts": {},
+  "sessions": {
+    "s_7cb232349c6b20": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a24cc1-ba2d-7d81-be02-d53355275b9e",
+        "model": "gpt-6.1-terra"
+      },
+      "human_author": "Mahmoud <mahmoudnjoya99@gmail.com>"
+    }
+  }
+}
