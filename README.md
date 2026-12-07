@@ -21,12 +21,25 @@ Lancez `maildev --ip 127.0.0.1 --web-ip 127.0.0.1`, puis ouvrez http://127.0.0.1
 
 Pour vérifier explicitement MailDev : `bun run test --test maildev -- --ignored`.
 
-Le service de jetons Distribution est exposé sur `/v1/auth/`. Pour l’activer, configurez
-`REGISTRY_TOKEN_SERVICE`, `REGISTRY_TOKEN_ISSUER`, `REGISTRY_TOKEN_KEY_ID` et
+## Autorisation du registre
+
+Le service de jetons est exposé sur `/v1/auth/`. Un administrateur définit les règles de dépôt
+depuis son compte ; un client utilise l’adresse et le mot de passe d’un compte vérifié.
+Configurez `REGISTRY_TOKEN_SERVICE`, `REGISTRY_TOKEN_ISSUER`, `REGISTRY_TOKEN_KEY_ID` et
 `REGISTRY_TOKEN_PRIVATE_KEY_PATH`. La clé RSA privée doit être fournie séparément et rester
-hors de l’image ; le registre doit être configuré avec le même service et émetteur et faire
-confiance au certificat public correspondant. La compatibilité avec un registre réel et la
-gestion des règles depuis l’interface restent à finaliser.
+hors de l’image. Pour calculer l’identifiant attendu par Distribution à partir du certificat :
+
+```sh
+openssl x509 -in registry-auth.crt -pubkey -noout |
+  openssl pkey -pubin -outform DER |
+  openssl dgst -sha256 -binary |
+  python3 -c 'import base64,sys; s=base64.b32encode(sys.stdin.buffer.read()[:30]).decode(); print(":".join(s[i:i+4] for i in range(0,len(s),4)))'
+```
+
+Configurez Distribution avec `auth.token.realm` pointant vers l’URL HTTPS Hawse `/v1/auth/`,
+`service` et `issuer` identiques aux variables Hawse, et `rootcertbundle` pointant vers le
+certificat public correspondant à la clé privée. La compatibilité avec un registre réel reste
+à vérifier avant utilisation.
 
 ## Tests
 
@@ -42,4 +55,4 @@ GitHub Actions compile le `Dockerfile`. L’image n’est pas construite sur la 
 
 ## Ce qui n’est pas encore là
 
-L’authentification, l’explorateur, le client OCI et les règles d’accès. Le modèle d’accès se choisit avant toute table de registre.
+Le parcours complet d’autorisation avec Distribution, l’explorateur et le client OCI restent à finaliser.

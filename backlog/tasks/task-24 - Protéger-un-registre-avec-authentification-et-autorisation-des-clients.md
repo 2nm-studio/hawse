@@ -5,7 +5,7 @@ status: In Progress
 assignee:
   - '@codex'
 created_date: '2026-12-06T19:10:33Z'
-updated_date: '2026-12-07T23:03:58Z'
+updated_date: '2026-12-07T23:06:11Z'
 labels: []
 dependencies:
   - TASK-23
@@ -74,4 +74,6 @@ Signature RS256 ajoutée avec jsonwebtoken : issuer, subject, audience, durée 5
 Route GET /v1/auth/ ajoutée : identifiants Basic vérifiés, service contrôlé, scopes répétés réduits aux droits, signature RS256 configurée par chemin. Refus sans identifiants vérifié ; test avec vrai registre et administration ACL restent nécessaires.
 
 Administration des règles ajoutée : liste, création et suppression, protégées par une policy Spatie ; test du refus pour un utilisateur non autorisé et du cycle création/suppression réussi.
+
+Instructions ajoutées pour calculer le kid depuis le certificat RSA et relier realm, service, issuer et rootcertbundle. Aucune image Distribution locale déjà présente ; la compatibilité réelle reste à vérifier.
 <!-- SECTION:NOTES:END -->
