@@ -1,0 +1,51 @@
+.env.example
+  s_7cb232349c6b20::t_6f5d0c33495c1a 67
+resources/js/pages/registry/Catalog.tsx
+  s_7cb232349c6b20::t_419e9408869a1e 18-20,22-69
+  s_7cb232349c6b20::t_c836906f6ed1ad 1-17,21,70-73
+src/config/services.rs
+  s_7cb232349c6b20::t_8110eee32dc9f8 11-12
+src/http/handlers/repositories.rs
+  s_7cb232349c6b20::t_107446d5959ee3 1-17,23,28-29,35-39,45-49,60-61,65,69-70,75
+  s_7cb232349c6b20::t_419e9408869a1e 18-22,24-27,30-34,40-44,50-59,62-64,66-68,71-74
+src/http/handlers/mod.rs
+  s_7cb232349c6b20::t_cba12d3b215fc7 7
+resources/js/pages/auth/Account.tsx
+  s_7cb232349c6b20::t_419e9408869a1e 21-23
+tests/registry_access.rs
+  s_7cb232349c6b20::t_abf3f9190cfdbf 8-19,68
+  s_7cb232349c6b20::t_004c390d835b9a 37,45-52,55-58,63-67
+  s_7cb232349c6b20::t_2e9b316c682b97 53-54,59-62
+  s_7cb232349c6b20::t_c7dd3f7185477d 69
+src/routes/web.rs
+  s_7cb232349c6b20::t_419e9408869a1e 7-8,39-41
+"backlog/tasks/task-12 - Catalogue-cartes-et-tableau.md"
+  s_7cb232349c6b20::t_d7126107896d09 8,24,39-44
+  s_7cb232349c6b20::t_36095c0c4249d7 15-16
+  s_7cb232349c6b20::t_f9f0946e5cd132 20
+  s_7cb232349c6b20::t_a38cbfcee2b8f0 4-6,14,33-38
+  s_7cb232349c6b20::t_19e410b788213b 21
+  s_7cb232349c6b20::t_2f9fe510f9ab0e 22
+  s_7cb232349c6b20::t_1feedb0b945b2a 23
+  s_7cb232349c6b20::t_7a843cab1d4706 19
+  s_7cb232349c6b20::t_f46826c35aeaad 17
+  s_7cb232349c6b20::t_bef1440dcc00d3 18
+README.md
+  s_7cb232349c6b20::t_15581c8b5d717c 28
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "ce09157fa78b4c7f41dc4d3dc9c7d97ece2ac505",
+  "prompts": {},
+  "sessions": {
+    "s_7cb232349c6b20": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a24cc1-ba2d-7d81-be02-d53355275b9e",
+        "model": "gpt-6.1-terra"
+      },
+      "human_author": "Mahmoud <mahmoudnjoya99@gmail.com>"
+    }
+  }
+}
