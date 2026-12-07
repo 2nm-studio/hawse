@@ -4,6 +4,7 @@ pub mod invitations;
 pub mod registrations;
 pub mod registry_rules;
 pub mod registry_tokens;
+pub mod repositories;
 pub mod sessions;
 pub mod verifications;
 pub mod welcome;

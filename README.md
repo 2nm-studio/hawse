@@ -25,7 +25,7 @@ Pour vérifier explicitement MailDev : `bun run test --test maildev -- --ignored
 
 Le service de jetons est exposé sur `/v1/auth/`. Un administrateur définit les règles de dépôt
 depuis son compte ; un client utilise l’adresse et le mot de passe d’un compte vérifié.
-Configurez `REGISTRY_TOKEN_SERVICE`, `REGISTRY_TOKEN_ISSUER`, `REGISTRY_TOKEN_KEY_ID` et
+Configurez `REGISTRY_URL` (adresse du registre), `REGISTRY_TOKEN_SERVICE`, `REGISTRY_TOKEN_ISSUER`, `REGISTRY_TOKEN_KEY_ID` et
 `REGISTRY_TOKEN_PRIVATE_KEY_PATH`. La clé RSA privée doit être fournie séparément et rester
 hors de l’image. Pour calculer l’identifiant attendu par Distribution à partir du certificat :
 

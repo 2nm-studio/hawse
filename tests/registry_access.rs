@@ -5,6 +5,18 @@ use laravel::model::create;
 use laravel::testing::prelude::*;
 use spatie_permission::{HasRoles, PermissionRegistrar};
 
+#[laravel::test]
+async fn catalogue_reports_when_registry_is_not_configured(app: Application) -> laravel::Result<()> {
+    let user = User::factory().create().await?;
+    app.get("/repositories")
+        .acting_as(&user)
+        .await
+        .assert_inertia()
+        .component("registry/Catalog")
+        .equals("configured", false);
+    Ok(())
+}
+
 fn token_test_app() -> Application {
     let path = std::env::temp_dir().join(format!("hawse-test-rsa-{}.pem", std::process::id()));
     let status = std::process::Command::new("openssl")
@@ -22,11 +34,37 @@ fn token_test_app() -> Application {
         .expect("openssl must be available");
     assert!(status.success());
     app::testing::configure()
+        .with_env("REGISTRY_URL", "https://registry.test")
         .with_env("REGISTRY_TOKEN_SERVICE", "registry.test")
         .with_env("REGISTRY_TOKEN_ISSUER", "hawse.test")
         .with_env("REGISTRY_TOKEN_KEY_ID", "test-key")
         .with_env("REGISTRY_TOKEN_PRIVATE_KEY_PATH", path.to_str().unwrap())
         .create()
+}
+
+#[laravel::test(app = token_test_app)]
+async fn catalogue_only_shows_repositories_the_user_can_pull(app: Application) -> laravel::Result<()> {
+    let user = User::factory().create().await?;
+    create!(RegistryAccessRule {
+        user_id: user.id,
+        resource_type: "repository",
+        name_pattern: "team/*",
+        actions: "pull",
+    })
+    .await?;
+    let _http = laravel::http::client::fake().with(
+        "registry.test/v2/_catalog*",
+        serde_json::json!({"repositories": ["team/app", "other/private"]}),
+    );
+    app.get("/repositories")
+        .acting_as(&user)
+        .await
+        .assert_inertia()
+        .component("registry/Catalog")
+        .equals("repositories", serde_json::json!(["team/app"]));
+    let path = std::env::temp_dir().join(format!("hawse-test-rsa-{}.pem", std::process::id()));
+    std::fs::remove_file(path)?;
+    Ok(())
 }
 
 #[laravel::test(app = token_test_app)]

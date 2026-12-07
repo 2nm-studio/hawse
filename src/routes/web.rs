@@ -4,8 +4,8 @@ use laravel::http::middleware::Throttle;
 use laravel::prelude::*;
 
 use crate::http::handlers::{
-    account, invitation_acceptances, invitations, registrations, registry_rules, registry_tokens, sessions,
-    verifications, welcome,
+    account, invitation_acceptances, invitations, registrations, registry_rules, registry_tokens, repositories,
+    sessions, verifications, welcome,
 };
 use crate::http::middleware::require_installation;
 
@@ -36,6 +36,9 @@ pub fn routes(route: &mut Router) {
                 .get("/verify-email/{id}/{hash}", verifications::update)
                 .middleware(Throttle::per_minute(6).bucket("verification-verify"));
             route.get("/account", account::show).middleware(RequireVerifiedEmail);
+            route
+                .get("/repositories", repositories::index)
+                .middleware(RequireVerifiedEmail);
             route
                 .get("/invitations", invitations::index)
                 .middleware(RequireVerifiedEmail);

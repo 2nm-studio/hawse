@@ -18,6 +18,9 @@ export default function Account({
                 </Link>
                 <h1>Bonjour, {name}.</h1>
                 <p>Votre compte est connecté.</p>
+                <p>
+                    <Link href="/repositories">Explorer les dépôts</Link>
+                </p>
                 {can_invite && (
                     <p>
                         <Link href="/invitations">Inviter des utilisateurs</Link>

@@ -8,6 +8,8 @@ pub struct Sentry {
 
 #[derive(Clone, Section)]
 pub struct RegistryTokens {
+    #[env("REGISTRY_URL")]
+    pub registry_url: Option<String>,
     #[env("REGISTRY_TOKEN_SERVICE")]
     pub service: Option<String>,
     #[env("REGISTRY_TOKEN_ISSUER")]
