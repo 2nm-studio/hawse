@@ -10,7 +10,8 @@ async fn an_empty_installation_redirects_to_setup(app: Application) {
 
 #[laravel::test]
 async fn an_initialized_installation_shows_the_welcome_page(app: Application) -> laravel::Result<()> {
-    User::factory().create().await?;
-    app.get("/").await.assert_ok();
+    let user = User::factory().create().await?;
+    app.get("/").await.assert_inertia().component("Welcome").equals("authenticated", false);
+    app.get("/").acting_as(&user).await.assert_inertia().component("Welcome").equals("authenticated", true);
     Ok(())
 }

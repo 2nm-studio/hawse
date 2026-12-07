@@ -11,7 +11,7 @@ import {
     ShieldCheck,
 } from 'lucide-react';
 
-export default function Welcome() {
+export default function Welcome({ authenticated }: { authenticated: boolean }) {
     return (
         <>
             <Head title="Hawse — Votre registre, sous contrôle">
@@ -33,7 +33,9 @@ export default function Welcome() {
                     <nav aria-label="Navigation principale">
                         <a href="#vision">La vision</a>
                         <a href="#capabilities">Le produit</a>
-                        <Link href="/login">Connexion</Link>
+                        <Link href={authenticated ? '/account' : '/login'}>
+                            {authenticated ? 'Accéder à mon espace' : 'Connexion'}
+                        </Link>
                     </nav>
                     <span className="status">
                         <span /> En construction
