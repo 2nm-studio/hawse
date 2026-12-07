@@ -1,0 +1,25 @@
+tests/registry_access.rs
+  s_7cb232349c6b20::t_29c9f6e3827dc7 2,6-15
+  s_7cb232349c6b20::t_22af7a6c606162 16
+src/registry.rs
+  s_7cb232349c6b20::t_de88dc76e0b023 5-9,16
+  s_7cb232349c6b20::t_46297be7f4a02f 10-15
+"backlog/tasks/task-24 - Protéger-un-registre-avec-authentification-et-autorisation-des-clients.md"
+  s_7cb232349c6b20::t_c045afc943bcb7 8,59-60
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "7fc01a1bbb1e339683f6cb3c3e4571bb6478b478",
+  "prompts": {},
+  "sessions": {
+    "s_7cb232349c6b20": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a24cc1-ba2d-7d81-be02-d53355275b9e",
+        "model": "gpt-6.1-terra"
+      },
+      "human_author": "Mahmoud <mahmoudnjoya99@gmail.com>"
+    }
+  }
+}
