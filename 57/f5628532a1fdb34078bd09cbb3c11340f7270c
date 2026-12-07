@@ -1,0 +1,25 @@
+"backlog/decisions/decision-2 - Règles-d’accès-aux-dépôts-Distribution.md"
+  s_7cb232349c6b20::t_bc1bb20442bec5 2,6
+"backlog/tasks/task-28 - Configurer-le-premier-super-administrateur.md"
+  s_7cb232349c6b20::t_33b0b6f81545d7 4,8,41-42,66-71
+"backlog/tasks/task-23 - Choisir-la-variante-dACL-avant-toute-migration.md"
+  s_7cb232349c6b20::t_bc1bb20442bec5 4,8,21,50-55
+"backlog/tasks/task-24 - Protéger-un-registre-avec-authentification-et-autorisation-des-clients.md"
+  s_7cb232349c6b20::t_11360518b52074 4-6,8,15,35-40
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "57f5628532a1fdb34078bd09cbb3c11340f7270c",
+  "prompts": {},
+  "sessions": {
+    "s_7cb232349c6b20": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a24cc1-ba2d-7d81-be02-d53355275b9e",
+        "model": "gpt-6.1-terra"
+      },
+      "human_author": "Mahmoud <mahmoudnjoya99@gmail.com>"
+    }
+  }
+}
