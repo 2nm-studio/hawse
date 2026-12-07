@@ -1,0 +1,26 @@
+src/registry.rs
+  s_7cb232349c6b20::t_0ec66c0f5ac9ef 26-59,65-66
+  s_7cb232349c6b20::t_c442648bbfaab1 60-64
+Cargo.lock
+  s_7cb232349c6b20::t_630759b9bf33f5 674-679,702-707,760,1142-1158,1180-1189,1206-1244,1279,1308-1345,1355-1375,1485-1500,1699-1709,1760,1859,1861,2366-2388,3338-3364,3394-3412,3425-3444,3513-3539,3739-3748,3763-3783,3931-3944,4042-4051,4126-4135,4152-4163,4225-4234,5293-5304
+Cargo.toml
+  s_7cb232349c6b20::t_e435a5a35a331f 14
+"backlog/tasks/task-24 - Protéger-un-registre-avec-authentification-et-autorisation-des-clients.md"
+  s_7cb232349c6b20::t_da5baf91bdf6e1 8,61-62
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "23b2c250eb2735b69b12f48e32238f6c4b966d8e",
+  "prompts": {},
+  "sessions": {
+    "s_7cb232349c6b20": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a24cc1-ba2d-7d81-be02-d53355275b9e",
+        "model": "gpt-6.1-terra"
+      },
+      "human_author": "Mahmoud <mahmoudnjoya99@gmail.com>"
+    }
+  }
+}
