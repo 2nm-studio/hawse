@@ -23,6 +23,47 @@ pub struct Access {
     pub actions: Vec<String>,
 }
 
+#[derive(Serialize)]
+struct TokenClaims<'a> {
+    iss: &'a str,
+    sub: &'a str,
+    aud: &'a str,
+    exp: i64,
+    nbf: i64,
+    iat: i64,
+    jti: String,
+    access: &'a [Access],
+}
+
+/// Sign a short-lived Distribution token with the configured RSA private key.
+pub fn sign_token(
+    issuer: &str,
+    subject: &str,
+    audience: &str,
+    key_id: &str,
+    private_key_pem: &[u8],
+    access: &[Access],
+) -> Result<String, jsonwebtoken::errors::Error> {
+    let now = laravel::now().timestamp().as_second();
+    let claims = TokenClaims {
+        iss: issuer,
+        sub: subject,
+        aud: audience,
+        exp: now + 300,
+        nbf: now,
+        iat: now,
+        jti: laravel::str::uuid().to_string(),
+        access,
+    };
+    let mut header = jsonwebtoken::Header::new(jsonwebtoken::Algorithm::RS256);
+    header.kid = Some(key_id.to_owned());
+    jsonwebtoken::encode(
+        &header,
+        &claims,
+        &jsonwebtoken::EncodingKey::from_rsa_pem(private_key_pem)?,
+    )
+}
+
 /// Return only the requested actions granted by this user's matching repository rules.
 pub async fn authorized_access(user_id: u64, requested: &Access) -> laravel::Result<Access> {
     let rules = RegistryAccessRule::query()

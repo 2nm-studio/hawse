@@ -5,7 +5,7 @@ status: In Progress
 assignee:
   - '@codex'
 created_date: '2026-12-06T19:10:33Z'
-updated_date: '2026-12-07T22:52:25Z'
+updated_date: '2026-12-07T22:54:09Z'
 labels: []
 dependencies:
   - TASK-23
@@ -58,4 +58,6 @@ Ajout du stockage des règles de dépôt par utilisateur (type, motif et actions
 Calcul des droits : lecture des règles du seul utilisateur et type de ressource, motifs glob, union des actions reconnues puis intersection avec la demande ; motif invalide refusé.
 
 Authentification des identifiants utilisateur ajoutée pour le registre, sans session navigateur et limitée aux comptes vérifiés ; vérification ciblée réussie. Le point HTTP et la signature des jetons restent à implémenter.
+
+Signature RS256 ajoutée avec jsonwebtoken : issuer, subject, audience, durée 5 minutes, identifiant et droits. Le point HTTP et la configuration de confiance ne sont pas encore reliés ; validation de compatibilité Distribution nécessaire.
 <!-- SECTION:NOTES:END -->
