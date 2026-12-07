@@ -1,11 +1,11 @@
 ---
 id: TASK-30
 title: Réparer les contrôles CI et vérifier le build distant
-status: In Progress
+status: Done
 assignee:
   - '@codex'
 created_date: '2026-12-06T20:52:17Z'
-updated_date: '2026-12-06T21:04:10Z'
+updated_date: '2026-12-07T20:19:05Z'
 labels: []
 dependencies: []
 references:
@@ -45,7 +45,7 @@ Le dernier pipeline distant a réussi la construction de l’image mais échoué
 ## Acceptance Criteria
 <!-- AC:BEGIN -->
 - [x] #1 Les jobs utilisent la configuration de test isolée et les vérifications frontend visent les fichiers du projet.
-- [ ] #2 Les contrôles reproductibles en local passent et le résultat du build distant est rapporté avec ses limites.
+- [x] #2 Les contrôles reproductibles en local passent et le résultat du build distant est rapporté avec ses limites.
 <!-- AC:END -->
 
 ## Implementation Plan
@@ -60,4 +60,12 @@ Le dernier pipeline distant a réussi la construction de l’image mais échoué
 
 <!-- SECTION:NOTES:BEGIN -->
 Dernier run distant n°4 : image réussie, contrôles frontend et tests Rust échoués. Workflow corrigé localement ; format, clippy, typage, lint frontend, build frontend et tests isolés passent. Un nouveau run GitHub doit confirmer les modifications après publication.
+
+Le workflow GitHub 47872524951 a réussi les trois jobs Rust, Frontend et Image sur le commit 3ccf1b2.
 <!-- SECTION:NOTES:END -->
+
+## Final Summary
+
+<!-- SECTION:FINAL_SUMMARY:BEGIN -->
+Les contrôles et le build distant passent sur GitHub ; le build vérifie l’image sans la publier.
+<!-- SECTION:FINAL_SUMMARY:END -->
