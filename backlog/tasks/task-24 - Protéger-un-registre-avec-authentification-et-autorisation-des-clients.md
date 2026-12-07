@@ -5,7 +5,7 @@ status: In Progress
 assignee:
   - '@codex'
 created_date: '2026-12-06T19:10:33Z'
-updated_date: '2026-12-07T23:06:11Z'
+updated_date: '2026-12-07T23:07:56Z'
 labels: []
 dependencies:
   - TASK-23
@@ -76,4 +76,6 @@ Route GET /v1/auth/ ajoutée : identifiants Basic vérifiés, service contrôlé
 Administration des règles ajoutée : liste, création et suppression, protégées par une policy Spatie ; test du refus pour un utilisateur non autorisé et du cycle création/suppression réussi.
 
 Instructions ajoutées pour calculer le kid depuis le certificat RSA et relier realm, service, issuer et rootcertbundle. Aucune image Distribution locale déjà présente ; la compatibilité réelle reste à vérifier.
+
+Vérification du point HTTP avec clé RSA temporaire : le jeton émis vérifie issuer et audience et ne contient que pull lorsque pull,push est demandé mais seul pull est accordé. Le parcours avec Distribution réel reste à vérifier.
 <!-- SECTION:NOTES:END -->

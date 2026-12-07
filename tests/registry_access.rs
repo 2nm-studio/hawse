@@ -1,8 +1,71 @@
 use app::models::{RegistryAccessRule, User};
 use app::registry::{Access, authenticate, authorized_access};
+use base64::{Engine, engine::general_purpose::STANDARD};
 use laravel::model::create;
 use laravel::testing::prelude::*;
 use spatie_permission::{HasRoles, PermissionRegistrar};
+
+fn token_test_app() -> Application {
+    let path = std::env::temp_dir().join(format!("hawse-test-rsa-{}.pem", std::process::id()));
+    let status = std::process::Command::new("openssl")
+        .args([
+            "genpkey",
+            "-algorithm",
+            "RSA",
+            "-pkeyopt",
+            "rsa_keygen_bits:2048",
+            "-out",
+        ])
+        .arg(&path)
+        .stderr(std::process::Stdio::null())
+        .status()
+        .expect("openssl must be available");
+    assert!(status.success());
+    app::testing::configure()
+        .with_env("REGISTRY_TOKEN_SERVICE", "registry.test")
+        .with_env("REGISTRY_TOKEN_ISSUER", "hawse.test")
+        .with_env("REGISTRY_TOKEN_KEY_ID", "test-key")
+        .with_env("REGISTRY_TOKEN_PRIVATE_KEY_PATH", path.to_str().unwrap())
+        .create()
+}
+
+#[laravel::test(app = token_test_app)]
+async fn token_endpoint_signs_only_the_granted_access(app: Application) -> laravel::Result<()> {
+    let user = User::factory().create().await?;
+    create!(RegistryAccessRule {
+        user_id: user.id,
+        resource_type: "repository",
+        name_pattern: "team/*",
+        actions: "pull",
+    })
+    .await?;
+    let credentials = STANDARD.encode(format!("{}:password", user.email));
+    let response = app
+        .get("/v1/auth/?service=registry.test&scope=repository%3Ateam%2Fapp%3Apull%2Cpush")
+        .header("authorization", &format!("Basic {credentials}"))
+        .await;
+    response.assert_ok();
+    let token = response.json()["token"].as_str().unwrap().to_owned();
+    let path = std::env::temp_dir().join(format!("hawse-test-rsa-{}.pem", std::process::id()));
+    let output = std::process::Command::new("openssl")
+        .args(["pkey", "-pubout", "-in"])
+        .arg(&path)
+        .output()?;
+    std::fs::remove_file(path)?;
+    assert!(output.status.success());
+    let mut validation = jsonwebtoken::Validation::new(jsonwebtoken::Algorithm::RS256);
+    validation.set_issuer(&["hawse.test"]);
+    validation.set_audience(&["registry.test"]);
+    let claims = jsonwebtoken::decode::<serde_json::Value>(
+        &token,
+        &jsonwebtoken::DecodingKey::from_rsa_pem(&output.stdout)?,
+        &validation,
+    )?
+    .claims;
+    assert_eq!(claims["sub"], user.email);
+    assert_eq!(claims["access"][0]["actions"], serde_json::json!(["pull"]));
+    Ok(())
+}
 
 #[laravel::test]
 async fn administrators_manage_repository_rules(app: Application) -> laravel::Result<()> {
