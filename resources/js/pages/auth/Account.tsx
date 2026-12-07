@@ -1,6 +1,14 @@
 import { Form, Head, Link } from '@inertiajs/react';
 
-export default function Account({ name, can_manage_registry }: { name: string; can_manage_registry: boolean }) {
+export default function Account({
+    name,
+    can_manage_registry,
+    can_invite,
+}: {
+    name: string;
+    can_manage_registry: boolean;
+    can_invite: boolean;
+}) {
     return (
         <main className="auth-page">
             <Head title="Mon compte — Hawse" />
@@ -10,6 +18,11 @@ export default function Account({ name, can_manage_registry }: { name: string; c
                 </Link>
                 <h1>Bonjour, {name}.</h1>
                 <p>Votre compte est connecté.</p>
+                {can_invite && (
+                    <p>
+                        <Link href="/invitations">Inviter des utilisateurs</Link>
+                    </p>
+                )}
                 {can_manage_registry && (
                     <p>
                         <Link href="/registry/rules">Gérer les accès au registre</Link>

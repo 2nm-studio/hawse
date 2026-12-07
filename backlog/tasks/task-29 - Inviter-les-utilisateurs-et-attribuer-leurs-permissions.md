@@ -5,7 +5,7 @@ status: In Progress
 assignee:
   - '@codex'
 created_date: '2026-12-06T20:51:39Z'
-updated_date: '2026-12-07T23:12:04Z'
+updated_date: '2026-12-07T23:19:49Z'
 labels: []
 milestone: m-1
 dependencies:
@@ -16,6 +16,17 @@ modified_files:
   - database/migrations/2026_12_08_010000_create_invitations.rs
   - src/models/invitation.rs
   - src/models/mod.rs
+  - Cargo.toml
+  - Cargo.lock
+  - src/http/handlers/invitations.rs
+  - src/http/handlers/invitation_acceptances.rs
+  - src/http/handlers/mod.rs
+  - src/routes/web.rs
+  - src/http/handlers/account.rs
+  - resources/js/pages/auth/Account.tsx
+  - resources/js/pages/auth/Invitations.tsx
+  - resources/js/pages/auth/AcceptInvitation.tsx
+  - tests/invitations.rs
 priority: high
 type: feature
 ordinal: 29000
@@ -44,4 +55,6 @@ Après la première installation le super-administrateur invite les utilisateurs
 
 <!-- SECTION:NOTES:BEGIN -->
 Stockage préparé pour invitation à usage unique, expiration, révocation et permissions ; aucun parcours d’envoi ni d’acceptation n’est encore exposé.
+
+Parcours d’invitation ajouté : envoi, création du compte par lien à usage unique, permission déléguée, expiration et révocation. Vérifications ciblées avec mail simulé : acceptation, réutilisation refusée, révocation, expiration et refus de délégation excessive. La réception spécifique par MailDev reste à vérifier.
 <!-- SECTION:NOTES:END -->

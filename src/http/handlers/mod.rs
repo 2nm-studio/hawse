@@ -1,4 +1,6 @@
 pub mod account;
+pub mod invitation_acceptances;
+pub mod invitations;
 pub mod registrations;
 pub mod registry_rules;
 pub mod registry_tokens;

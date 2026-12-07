@@ -1,5 +1,6 @@
 use laravel::model::model;
 use laravel::time::Timestamp;
+use sha2::{Digest, Sha256};
 
 #[model]
 pub struct Invitation {
@@ -14,4 +15,10 @@ pub struct Invitation {
     pub revoked_at: Option<Timestamp>,
     pub created_at: Timestamp,
     pub updated_at: Timestamp,
+}
+
+impl Invitation {
+    pub fn hash_token(token: &str) -> String {
+        format!("{:x}", Sha256::digest(token.as_bytes()))
+    }
 }

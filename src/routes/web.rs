@@ -4,7 +4,8 @@ use laravel::http::middleware::Throttle;
 use laravel::prelude::*;
 
 use crate::http::handlers::{
-    account, registrations, registry_rules, registry_tokens, sessions, verifications, welcome,
+    account, invitation_acceptances, invitations, registrations, registry_rules, registry_tokens, sessions,
+    verifications, welcome,
 };
 use crate::http::middleware::require_installation;
 
@@ -15,6 +16,10 @@ pub fn routes(route: &mut Router) {
     route.get("/setup/status", registrations::status);
     route.get("/setup", registrations::create);
     route.post("/setup", registrations::store);
+    route.get("/invitations/{token}", invitation_acceptances::create);
+    route
+        .post("/invitations/{token}", invitation_acceptances::store)
+        .middleware(Throttle::per_minute(6));
 
     route.middleware(require_installation).group(|route| {
         route.get("/", welcome::show);
@@ -31,6 +36,15 @@ pub fn routes(route: &mut Router) {
                 .get("/verify-email/{id}/{hash}", verifications::update)
                 .middleware(Throttle::per_minute(6).bucket("verification-verify"));
             route.get("/account", account::show).middleware(RequireVerifiedEmail);
+            route
+                .get("/invitations", invitations::index)
+                .middleware(RequireVerifiedEmail);
+            route
+                .post("/invitations", invitations::store)
+                .middleware(RequireVerifiedEmail);
+            route
+                .delete("/invitation-revocations/{id}", invitations::destroy)
+                .middleware(RequireVerifiedEmail);
             route
                 .get("/registry/rules", registry_rules::index)
                 .middleware(RequireVerifiedEmail);
