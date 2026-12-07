@@ -95,10 +95,10 @@ jobs:
                   container_id=$(docker create hawse:ci)
                   trap 'docker rm "$container_id" >/dev/null' EXIT
                   docker cp "$container_id:/usr/local/bin/hawse" /tmp/hawse-ci-binary
-                  image_bytes=$(docker image inspect hawse:ci --format '{{.Size}}')
+                  image_bytes=$(docker export "$container_id" | wc -c | tr -d ' ')
                   binary_bytes=$(stat -c '%s' /tmp/hawse-ci-binary)
                   {
                     echo '## Hawse image size'
-                    echo "- Uncompressed image: $image_bytes bytes"
+                    echo "- Exported filesystem (uncompressed tar): $image_bytes bytes"
                     echo "- Rust binary: $binary_bytes bytes"
                   } | tee -a "$GITHUB_STEP_SUMMARY"
