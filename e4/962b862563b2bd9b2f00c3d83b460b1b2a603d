@@ -1,0 +1,31 @@
+"backlog/tasks/task-29 - Inviter-les-utilisateurs-et-attribuer-leurs-permissions.md"
+  s_7cb232349c6b20::t_e7d0b00d233104 4-6,36-41
+  s_7cb232349c6b20::t_dc40995ebc8a4f 15-16
+  s_7cb232349c6b20::t_675930613ce6d1 17
+  s_7cb232349c6b20::t_6c8a73bbf59b27 8,18
+  s_7cb232349c6b20::t_66ad0d10634f99 42-47
+src/models/mod.rs
+  s_7cb232349c6b20::t_1a3a7fb639d20c 5
+  s_7cb232349c6b20::t_7d236a53e78416 1
+database/migrations/2026_12_08_010000_create_invitations.rs
+  s_7cb232349c6b20::t_08baf1fdcf2acb 7
+  s_7cb232349c6b20::t_2ad2b334e6e545 1-6,8-17
+src/models/invitation.rs
+  s_7cb232349c6b20::t_3978e71cc60a41 1-17
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "e4962b862563b2bd9b2f00c3d83b460b1b2a603d",
+  "prompts": {},
+  "sessions": {
+    "s_7cb232349c6b20": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a24cc1-ba2d-7d81-be02-d53355275b9e",
+        "model": "gpt-6.1-terra"
+      },
+      "human_author": "Mahmoud <mahmoudnjoya99@gmail.com>"
+    }
+  }
+}
