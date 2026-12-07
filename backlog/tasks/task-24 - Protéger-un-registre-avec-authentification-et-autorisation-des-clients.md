@@ -5,7 +5,7 @@ status: In Progress
 assignee:
   - '@codex'
 created_date: '2026-12-06T19:10:33Z'
-updated_date: '2026-12-07T22:54:09Z'
+updated_date: '2026-12-07T22:59:37Z'
 labels: []
 dependencies:
   - TASK-23
@@ -24,6 +24,12 @@ modified_files:
   - Cargo.toml
   - Cargo.lock
   - tests/registry_access.rs
+  - src/config/services.rs
+  - .env.example
+  - src/http/handlers/registry_tokens.rs
+  - src/http/handlers/mod.rs
+  - src/routes/web.rs
+  - README.md
 priority: high
 type: feature
 ordinal: 100
@@ -60,4 +66,6 @@ Calcul des droits : lecture des règles du seul utilisateur et type de ressource
 Authentification des identifiants utilisateur ajoutée pour le registre, sans session navigateur et limitée aux comptes vérifiés ; vérification ciblée réussie. Le point HTTP et la signature des jetons restent à implémenter.
 
 Signature RS256 ajoutée avec jsonwebtoken : issuer, subject, audience, durée 5 minutes, identifiant et droits. Le point HTTP et la configuration de confiance ne sont pas encore reliés ; validation de compatibilité Distribution nécessaire.
+
+Route GET /v1/auth/ ajoutée : identifiants Basic vérifiés, service contrôlé, scopes répétés réduits aux droits, signature RS256 configurée par chemin. Refus sans identifiants vérifié ; test avec vrai registre et administration ACL restent nécessaires.
 <!-- SECTION:NOTES:END -->

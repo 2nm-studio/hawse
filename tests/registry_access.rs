@@ -4,6 +4,13 @@ use laravel::model::create;
 use laravel::testing::prelude::*;
 
 #[laravel::test]
+async fn token_endpoint_requires_credentials(app: Application) {
+    app.get("/v1/auth/?service=registry.example.test")
+        .await
+        .assert_unauthorized();
+}
+
+#[laravel::test]
 async fn registry_credentials_require_a_verified_account(_app: Application) -> laravel::Result<()> {
     let user = User::factory().create().await?;
     let pending = User::factory().unverified().create().await?;

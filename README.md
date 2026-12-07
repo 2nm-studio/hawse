@@ -21,6 +21,13 @@ Lancez `maildev --ip 127.0.0.1 --web-ip 127.0.0.1`, puis ouvrez http://127.0.0.1
 
 Pour vérifier explicitement MailDev : `bun run test --test maildev -- --ignored`.
 
+Le service de jetons Distribution est exposé sur `/v1/auth/`. Pour l’activer, configurez
+`REGISTRY_TOKEN_SERVICE`, `REGISTRY_TOKEN_ISSUER`, `REGISTRY_TOKEN_KEY_ID` et
+`REGISTRY_TOKEN_PRIVATE_KEY_PATH`. La clé RSA privée doit être fournie séparément et rester
+hors de l’image ; le registre doit être configuré avec le même service et émetteur et faire
+confiance au certificat public correspondant. La compatibilité avec un registre réel et la
+gestion des règles depuis l’interface restent à finaliser.
+
 ## Tests
 
 ```sh
