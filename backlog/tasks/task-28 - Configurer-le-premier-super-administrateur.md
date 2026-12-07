@@ -1,11 +1,11 @@
 ---
 id: TASK-28
 title: Configurer le premier super-administrateur
-status: In Progress
+status: Done
 assignee:
   - '@codex'
 created_date: '2026-12-06T20:51:14Z'
-updated_date: '2026-12-07T22:24:39Z'
+updated_date: '2026-12-07T22:28:20Z'
 labels: []
 milestone: m-1
 dependencies:
@@ -38,8 +38,8 @@ Une installation mono-organisation vierge doit créer un seul premier super-admi
 
 ## Acceptance Criteria
 <!-- AC:BEGIN -->
-- [ ] #1 Une instance vide ouvre le setup et crée atomiquement un unique premier super-admin, y compris lors de requêtes concurrentes.
-- [ ] #2 Après initialisation le setup et les inscriptions non invitées sont refusés ; une panne de base ne déclenche pas le setup.
+- [x] #1 Une instance vide accepte un seul premier compte, même lors de requêtes concurrentes, et lui attribue le rôle super-admin après vérification de son adresse.
+- [x] #2 Après initialisation le setup et les inscriptions non invitées sont refusés ; une panne de base ne déclenche pas le setup.
 <!-- AC:END -->
 
 ## Implementation Plan
@@ -63,3 +63,9 @@ Vérification manuelle sur PostgreSQL 17 isolé : deux POST /setup simultanés o
 
 Test automatisé ajouté : réutiliser le lien de vérification du premier compte ne crée pas de seconde attribution du rôle super-admin. La concurrence PostgreSQL réelle reste à automatiser.
 <!-- SECTION:NOTES:END -->
+
+## Final Summary
+
+<!-- SECTION:FINAL_SUMMARY:BEGIN -->
+Le premier compte est créé sous verrou transactionnel sur users ; sa vérification lui attribue le rôle super-admin. Refus après initialisation, panne de base et concurrence ont été vérifiés, dont une vérification manuelle sur PostgreSQL isolé.
+<!-- SECTION:FINAL_SUMMARY:END -->

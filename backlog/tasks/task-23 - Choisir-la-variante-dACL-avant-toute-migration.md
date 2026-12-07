@@ -1,11 +1,11 @@
 ---
 id: TASK-23
 title: Choisir la variante d'ACL avant toute migration
-status: In Progress
+status: Done
 assignee:
   - '@codex'
 created_date: '2026-12-06T16:28:17Z'
-updated_date: '2026-12-07T22:23:35Z'
+updated_date: '2026-12-07T22:27:41Z'
 labels: []
 milestone: m-5
 dependencies: []
@@ -18,7 +18,7 @@ ordinal: 23000
 
 ## Acceptance Criteria
 <!-- AC:BEGIN -->
-- [ ] #1 Aucune migration de registre, d'ACL ou de jeton CI n'est mergée avant le choix écrit
+- [x] #1 Aucune migration de registre, d'ACL ou de jeton CI n'est mergée avant le choix écrit
 <!-- AC:END -->
 
 ## Implementation Plan
@@ -47,3 +47,9 @@ Préférence exprimée : examiner les bibliothèques ACL populaires, y compris J
 
 ---
 <!-- COMMENTS:END -->
+
+## Final Summary
+
+<!-- SECTION:FINAL_SUMMARY:BEGIN -->
+Modèle ACL choisi : règles explicites par identité et périmètre de dépôt, actions intersectées avec les scopes Distribution ; Spatie protège l’administration. La syntaxe précise des motifs et les identités machine seront définies pendant leur implémentation.
+<!-- SECTION:FINAL_SUMMARY:END -->

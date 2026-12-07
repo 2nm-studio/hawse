@@ -1,8 +1,9 @@
 ---
+updated_date: '2026-12-07T22:27:40Z'
 id: decision-2
 title: Règles d’accès aux dépôts Distribution
 date: '2026-12-07T22:23:22Z'
-status: proposed
+status: accepted
 ---
 ## Context
 
