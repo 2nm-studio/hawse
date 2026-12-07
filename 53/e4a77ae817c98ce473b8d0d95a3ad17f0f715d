@@ -1,0 +1,41 @@
+src/http/handlers/repositories.rs
+  s_7cb232349c6b20::t_c7522007c64922 5,17-27,34-36,42-45,54-59,65-69,76-79
+  s_7cb232349c6b20::t_80ba6de5b463b6 28-33,37-41,46-53,60-64,70-75
+  s_7cb232349c6b20::t_d14993b681657e 80
+src/routes/web.rs
+  s_7cb232349c6b20::t_4787b3f5f336d6 43-44
+  s_7cb232349c6b20::t_337de00f380cc9 42
+resources/js/pages/registry/Repository.tsx
+  s_7cb232349c6b20::t_80ba6de5b463b6 8-10,13-21
+  s_7cb232349c6b20::t_3f383634d706db 1-7,11-12,22-25
+tests/registry_access.rs
+  s_7cb232349c6b20::t_e204e15eed0746 71-72,77,84-87,94-98
+  s_7cb232349c6b20::t_80ba6de5b463b6 73-76,78-83,88-93
+  s_7cb232349c6b20::t_aa5dc58a917f0b 70
+"backlog/tasks/task-14 - Page-dépôt.md"
+  s_7cb232349c6b20::t_2f5c8967cfcbcd 8,20
+  s_7cb232349c6b20::t_3c606cc608eb4e 4-6,16,29-34
+  s_7cb232349c6b20::t_3a74e072255ef9 14-15
+  s_7cb232349c6b20::t_99f1e4daac4f3d 18
+  s_7cb232349c6b20::t_1ac85b23d4b187 19
+  s_7cb232349c6b20::t_568d597038e78a 17
+  s_7cb232349c6b20::t_8be9e3494cf0e7 35-40
+resources/js/pages/registry/Catalog.tsx
+  s_7cb232349c6b20::t_80ba6de5b463b6 48-54,68-74
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "53e4a77ae817c98ce473b8d0d95a3ad17f0f715d",
+  "prompts": {},
+  "sessions": {
+    "s_7cb232349c6b20": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a24cc1-ba2d-7d81-be02-d53355275b9e",
+        "model": "gpt-6.1-terra"
+      },
+      "human_author": "Mahmoud <mahmoudnjoya99@gmail.com>"
+    }
+  }
+}
