@@ -1,0 +1,64 @@
+src/http/handlers/account.rs
+  s_7cb232349c6b20::t_027b964b23471f 1,8,11
+"backlog/tasks/task-29 - Inviter-les-utilisateurs-et-attribuer-leurs-permissions.md"
+  s_7cb232349c6b20::t_25c9a64896f212 8,20,23-29
+  s_7cb232349c6b20::t_d1cff29d00bafe 19
+  s_7cb232349c6b20::t_47abfd135e5a0e 21-22
+  s_7cb232349c6b20::t_a41a456d058c92 58-59
+src/models/invitation.rs
+  s_7cb232349c6b20::t_df479b5f646b26 3,19-23
+  s_7cb232349c6b20::t_8857026917efdd 24
+src/http/handlers/invitations.rs
+  s_7cb232349c6b20::t_c5f5cd16285edd 9,28-35,55-56,59-61
+  s_7cb232349c6b20::t_8aef5f90088474 1,4-5,7-8,10-19,26-27,37,42-54,57-58,62,64-68,70
+  s_7cb232349c6b20::t_60aa7512d1312e 2,20-25,63,69
+  s_7cb232349c6b20::t_a2c4197de866b1 3
+  s_7cb232349c6b20::t_430d8c0a4a2832 6,36,38-41
+src/http/handlers/invitation_acceptances.rs
+  s_7cb232349c6b20::t_96af22ffb80f71 49
+  s_7cb232349c6b20::t_c5f5cd16285edd 22-28,31-34,37-41,44-48,50-55,64-65,69-72,74-75
+  s_7cb232349c6b20::t_5225bd38e3fe86 1-21,29-30,35-36,42-43,56-63,66-68,73,76-78
+src/routes/web.rs
+  s_7cb232349c6b20::t_cda81d2c2d0de8 46
+  s_7cb232349c6b20::t_c5f5cd16285edd 7-8,20-22,42-45,47
+  s_7cb232349c6b20::t_a2c4197de866b1 39-41
+  s_7cb232349c6b20::t_ff7380f5b1e573 19
+Cargo.toml
+  s_7cb232349c6b20::t_8fa82151a09b97 22
+resources/js/pages/auth/Invitations.tsx
+  s_7cb232349c6b20::t_ffd175e6369227 1-9,13-15,32-34,51-54
+  s_7cb232349c6b20::t_9f0185d66fbc14 10-12,16-31,35-40,42-50
+  s_7cb232349c6b20::t_cda81d2c2d0de8 41
+resources/js/pages/auth/AcceptInvitation.tsx
+  s_7cb232349c6b20::t_8b502f483930fb 1-7,11-13,35-39
+  s_7cb232349c6b20::t_9f0185d66fbc14 8-10,14-34
+resources/js/pages/auth/Account.tsx
+  s_7cb232349c6b20::t_9f0185d66fbc14 3-11,21-25
+src/http/handlers/mod.rs
+  s_7cb232349c6b20::t_d14f7b4cae3628 2-3
+tests/invitations.rs
+  s_7cb232349c6b20::t_9f0185d66fbc14 13-20,26-36
+  s_7cb232349c6b20::t_17e22c8cafcbce 56-62
+  s_7cb232349c6b20::t_201ffe5c76982e 1-12,21-25,37-41
+  s_7cb232349c6b20::t_f231445173f867 81-84
+  s_7cb232349c6b20::t_7e1eacb28cac26 42-50,68-70,75,85-86
+  s_7cb232349c6b20::t_074310d032ee0d 51-55,63-67,71-74,76-80
+Cargo.lock
+  s_7cb232349c6b20::t_227afd67e40884 393,1341,1768,2386,2450,2483,2576,2730,2905,2930,3351,3365,3781,4083-4093,4289,4329,4360,4396
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "aee25756d7a3527b45f5b5494646967eaab63eb5",
+  "prompts": {},
+  "sessions": {
+    "s_7cb232349c6b20": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a24cc1-ba2d-7d81-be02-d53355275b9e",
+        "model": "gpt-6.1-terra"
+      },
+      "human_author": "Mahmoud <mahmoudnjoya99@gmail.com>"
+    }
+  }
+}
