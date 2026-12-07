@@ -1,0 +1,23 @@
+tests/welcome.rs
+  s_7cb232349c6b20::t_4aa95e95ef60ba 13-15
+resources/js/pages/Welcome.tsx
+  s_7cb232349c6b20::t_648cab39048a59 14,36-38
+src/http/handlers/welcome.rs
+  s_7cb232349c6b20::t_0530d2e4107601 1,4-8
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "affbf4fc559279f1815e54b593c41cb6ac0166cc",
+  "prompts": {},
+  "sessions": {
+    "s_7cb232349c6b20": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a24cc1-ba2d-7d81-be02-d53355275b9e",
+        "model": "gpt-6.1-terra"
+      },
+      "human_author": "Mahmoud <mahmoudnjoya99@gmail.com>"
+    }
+  }
+}
