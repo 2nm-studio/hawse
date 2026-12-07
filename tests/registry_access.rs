@@ -68,6 +68,35 @@ async fn catalogue_only_shows_repositories_the_user_can_pull(app: Application) -
 }
 
 #[laravel::test(app = token_test_app)]
+async fn repository_tags_require_pull_access(app: Application) -> laravel::Result<()> {
+    let user = User::factory().create().await?;
+    app.get("/repositories/team/app")
+        .acting_as(&user)
+        .await
+        .assert_not_found();
+    create!(RegistryAccessRule {
+        user_id: user.id,
+        resource_type: "repository",
+        name_pattern: "team/*",
+        actions: "pull",
+    })
+    .await?;
+    let _http = laravel::http::client::fake().with(
+        "registry.test/v2/team/app/tags/list*",
+        serde_json::json!({"name":"team/app", "tags":["latest", "v1"]}),
+    );
+    app.get("/repositories/team/app")
+        .acting_as(&user)
+        .await
+        .assert_inertia()
+        .component("registry/Repository")
+        .equals("tags", serde_json::json!(["latest", "v1"]));
+    let path = std::env::temp_dir().join(format!("hawse-test-rsa-{}.pem", std::process::id()));
+    std::fs::remove_file(path)?;
+    Ok(())
+}
+
+#[laravel::test(app = token_test_app)]
 async fn token_endpoint_signs_only_the_granted_access(app: Application) -> laravel::Result<()> {
     let user = User::factory().create().await?;
     create!(RegistryAccessRule {

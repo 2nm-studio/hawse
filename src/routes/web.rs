@@ -40,6 +40,9 @@ pub fn routes(route: &mut Router) {
                 .get("/repositories", repositories::index)
                 .middleware(RequireVerifiedEmail);
             route
+                .get("/repositories/{*name}", repositories::show)
+                .middleware(RequireVerifiedEmail);
+            route
                 .get("/invitations", invitations::index)
                 .middleware(RequireVerifiedEmail);
             route

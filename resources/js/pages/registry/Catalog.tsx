@@ -45,7 +45,13 @@ export default function Catalog({ configured, repositories }: { configured: bool
                             <div>
                                 {visible.map((name) => (
                                     <article key={name}>
-                                        <h2>{name}</h2>
+                                        <h2>
+                                            <Link
+                                                href={`/repositories/${name.split('/').map(encodeURIComponent).join('/')}`}
+                                            >
+                                                {name}
+                                            </Link>
+                                        </h2>
                                     </article>
                                 ))}
                             </div>
@@ -59,7 +65,13 @@ export default function Catalog({ configured, repositories }: { configured: bool
                                 <tbody>
                                     {visible.map((name) => (
                                         <tr key={name}>
-                                            <td>{name}</td>
+                                            <td>
+                                                <Link
+                                                    href={`/repositories/${name.split('/').map(encodeURIComponent).join('/')}`}
+                                                >
+                                                    {name}
+                                                </Link>
+                                            </td>
                                         </tr>
                                     ))}
                                 </tbody>
