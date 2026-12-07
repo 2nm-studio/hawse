@@ -3,7 +3,9 @@ use laravel::http::middleware::PreventRequestForgery;
 use laravel::http::middleware::Throttle;
 use laravel::prelude::*;
 
-use crate::http::handlers::{account, registrations, registry_tokens, sessions, verifications, welcome};
+use crate::http::handlers::{
+    account, registrations, registry_rules, registry_tokens, sessions, verifications, welcome,
+};
 use crate::http::middleware::require_installation;
 
 pub fn routes(route: &mut Router) {
@@ -29,6 +31,15 @@ pub fn routes(route: &mut Router) {
                 .get("/verify-email/{id}/{hash}", verifications::update)
                 .middleware(Throttle::per_minute(6).bucket("verification-verify"));
             route.get("/account", account::show).middleware(RequireVerifiedEmail);
+            route
+                .get("/registry/rules", registry_rules::index)
+                .middleware(RequireVerifiedEmail);
+            route
+                .post("/registry/rules", registry_rules::store)
+                .middleware(RequireVerifiedEmail);
+            route
+                .delete("/registry/rules/{id}", registry_rules::destroy)
+                .middleware(RequireVerifiedEmail);
             route.post("/logout", sessions::destroy);
         });
     });

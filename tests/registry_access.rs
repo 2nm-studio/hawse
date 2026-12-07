@@ -2,6 +2,39 @@ use app::models::{RegistryAccessRule, User};
 use app::registry::{Access, authenticate, authorized_access};
 use laravel::model::create;
 use laravel::testing::prelude::*;
+use spatie_permission::{HasRoles, PermissionRegistrar};
+
+#[laravel::test]
+async fn administrators_manage_repository_rules(app: Application) -> laravel::Result<()> {
+    let admin = User::factory().create().await?;
+    let other = User::factory().create().await?;
+    let registrar = laravel::resolve::<PermissionRegistrar>().await?;
+    let role = registrar.create_role("super-admin", "web", None).await?;
+    admin.assign_role(&role).await?;
+    app.get("/registry/rules").acting_as(&other).await.assert_forbidden();
+    app.get("/registry/rules").acting_as(&admin).await.assert_ok();
+    app.post("/registry/rules")
+        .acting_as(&admin)
+        .form([
+            ("user_id", other.id.to_string().as_str()),
+            ("name_pattern", "team/*"),
+            ("actions", "pull,push"),
+        ])
+        .await
+        .assert_redirect_to("/registry/rules");
+    let rule = RegistryAccessRule::query().first().await?.expect("rule created");
+    let requested = Access::parse("repository:team/app:pull,push").unwrap();
+    assert_eq!(
+        authorized_access(other.id, &requested).await?.actions,
+        vec!["pull", "push"]
+    );
+    app.delete(&format!("/registry/rules/{}", rule.id))
+        .acting_as(&admin)
+        .await
+        .assert_redirect();
+    assert!(authorized_access(other.id, &requested).await?.actions.is_empty());
+    Ok(())
+}
 
 #[laravel::test]
 async fn token_endpoint_requires_credentials(app: Application) {

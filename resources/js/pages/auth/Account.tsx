@@ -1,6 +1,6 @@
 import { Form, Head, Link } from '@inertiajs/react';
 
-export default function Account({ name }: { name: string }) {
+export default function Account({ name, can_manage_registry }: { name: string; can_manage_registry: boolean }) {
     return (
         <main className="auth-page">
             <Head title="Mon compte — Hawse" />
@@ -9,7 +9,12 @@ export default function Account({ name }: { name: string }) {
                     hawse.
                 </Link>
                 <h1>Bonjour, {name}.</h1>
-                <p>Votre compte est connecté. Le contrôle des accès au registre est en cours de construction.</p>
+                <p>Votre compte est connecté.</p>
+                {can_manage_registry && (
+                    <p>
+                        <Link href="/registry/rules">Gérer les accès au registre</Link>
+                    </p>
+                )}
                 <Form action="/logout" method="post">
                     {({ processing }) => (
                         <button disabled={processing} type="submit">
