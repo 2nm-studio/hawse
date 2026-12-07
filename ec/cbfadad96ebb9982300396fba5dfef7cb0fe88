@@ -1,0 +1,19 @@
+"backlog/tasks/task-28 - Configurer-le-premier-super-administrateur.md"
+  s_7cb232349c6b20::t_a21a2fba822ac3 8,61-62
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "eccbfadad96ebb9982300396fba5dfef7cb0fe88",
+  "prompts": {},
+  "sessions": {
+    "s_7cb232349c6b20": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a24cc1-ba2d-7d81-be02-d53355275b9e",
+        "model": "gpt-6.1-terra"
+      },
+      "human_author": "Mahmoud <mahmoudnjoya99@gmail.com>"
+    }
+  }
+}
