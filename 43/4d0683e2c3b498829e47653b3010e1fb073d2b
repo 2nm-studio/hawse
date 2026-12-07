@@ -1,0 +1,24 @@
+.github/workflows/ci.yml
+  s_7cb232349c6b20::t_92568bfb6fc211 88-89,92-104
+"backlog/tasks/task-30 - Réparer-les-contrôles-CI-et-vérifier-le-build-distant.md"
+  s_7cb232349c6b20::t_74981023ccbb04 4,8,48,63-64,66-71
+"backlog/tasks/task-33 - Mesurer-la-taille-de-l’image-et-du-binaire-en-CI.md"
+  s_7cb232349c6b20::t_28bece9e2a4e50 1-7,9-11,14-36
+  s_7cb232349c6b20::t_9982152da57d2d 8,12-13
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "434d0683e2c3b498829e47653b3010e1fb073d2b",
+  "prompts": {},
+  "sessions": {
+    "s_7cb232349c6b20": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a24cc1-ba2d-7d81-be02-d53355275b9e",
+        "model": "gpt-6.1-terra"
+      },
+      "human_author": "Mahmoud <mahmoudnjoya99@gmail.com>"
+    }
+  }
+}
