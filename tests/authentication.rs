@@ -29,10 +29,13 @@ async fn users_can_register_and_log_out(app: Application) -> laravel::Result<()>
     assert_eq!(messages.len(), 1);
     let verified = app.get(&messages[0].mailable().url).with_cookies_from(&response).await;
     verified.assert_redirect_to("/account");
+    let verified_again = app.get(&messages[0].mailable().url).with_cookies_from(&verified).await;
+    verified_again.assert_redirect_to("/account");
     let user = User::first_where(User::email.eq("alex@example.com"))
         .await?
         .expect("first user");
     assert!(user.has_role("super-admin").await?);
+    app.assert_database_count("model_has_roles", 1).await;
     app.get("/setup").await.assert_not_found();
     app.post("/register").await.assert_not_found();
     app.get("/account").with_cookies_from(&verified).await.assert_ok();
