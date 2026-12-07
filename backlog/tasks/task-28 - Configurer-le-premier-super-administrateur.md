@@ -5,7 +5,7 @@ status: In Progress
 assignee:
   - '@codex'
 created_date: '2026-12-06T20:51:14Z'
-updated_date: '2026-12-06T21:36:30Z'
+updated_date: '2026-12-07T22:22:10Z'
 labels: []
 milestone: m-1
 dependencies:
@@ -58,4 +58,6 @@ Une installation mono-organisation vierge doit créer un seul premier super-admi
 L’utilisateur autorise un verrou sur la table users existante ; la méthode sérialisable est remplacée car incompatible avec la transaction englobante des tests.
 
 Le setup crée automatiquement le rôle super-admin Spatie dans la transaction ; les tests de création, refus après initialisation et rôle réussissent. Le scénario de deux requêtes sur PostgreSQL réel et la panne de base restent à vérifier ; aucun seeder général de rôles ou de permissions n’existe encore.
+
+Vérification manuelle sur PostgreSQL 17 isolé : deux POST /setup simultanés ont laissé exactement un utilisateur ; après arrêt de cette base, GET /setup/status a répondu 500. Le test HTTP a suivi les redirections et ne démontre pas encore le rôle ni le détail des réponses initiales ; automatiser le scénario. Instance et base temporaires arrêtées.
 <!-- SECTION:NOTES:END -->
