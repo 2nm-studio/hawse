@@ -1,8 +1,9 @@
-use laravel::auth::{Authenticate, RedirectIfAuthenticated};
+use laravel::auth::{Authenticate, RedirectIfAuthenticated, RequireVerifiedEmail};
+use laravel::http::middleware::Throttle;
 use laravel::http::middleware::PreventRequestForgery;
 use laravel::prelude::*;
 
-use crate::http::handlers::{account, registrations, sessions, welcome};
+use crate::http::handlers::{account, registrations, sessions, verifications, welcome};
 use crate::http::middleware::require_installation;
 
 pub fn routes(route: &mut Router) {
@@ -17,7 +18,10 @@ pub fn routes(route: &mut Router) {
             route.post("/login", sessions::store);
         });
         route.middleware(Authenticate).group(|route| {
-            route.get("/account", account::show);
+            route.get("/verify-email", verifications::notice);
+            route.post("/verify-email", verifications::store).middleware(Throttle::per_minute(6).bucket("verification-resend"));
+            route.get("/verify-email/{id}/{hash}", verifications::update).middleware(Throttle::per_minute(6).bucket("verification-verify"));
+            route.get("/account", account::show).middleware(RequireVerifiedEmail);
             route.post("/logout", sessions::destroy);
         });
     });

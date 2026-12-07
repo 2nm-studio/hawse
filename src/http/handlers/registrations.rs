@@ -1,10 +1,9 @@
-use laravel::auth::Auth;
+use laravel::auth::{Auth, EmailVerification};
 use laravel::db;
 use laravel::hash::Password;
 use laravel::inertia::{self, Page, props};
 use laravel::model::create;
 use laravel::prelude::*;
-use spatie_permission::{HasRoles, PermissionRegistrar};
 
 use crate::models::User;
 
@@ -35,7 +34,7 @@ pub async fn create() -> laravel::Result<Page> {
     Ok(inertia::render("auth/Register", props! {}))
 }
 
-pub async fn store(auth: Auth<User>, Valid(form): Valid<Registration>) -> laravel::Result<Redirect> {
+pub async fn store(auth: Auth<User>, verification: EmailVerification<User>, Valid(form): Valid<Registration>) -> laravel::Result<Redirect> {
     let user = db::transaction(async |_| {
         db::query!("LOCK TABLE users IN EXCLUSIVE MODE").statement().await?;
         if !needed().await? {
@@ -47,12 +46,10 @@ pub async fn store(auth: Auth<User>, Valid(form): Valid<Registration>) -> larave
             password: &form.password
         })
         .await?;
-        let registrar = laravel::resolve::<PermissionRegistrar>().await?;
-        let role = registrar.find_or_create_role("super-admin", "web", None).await?;
-        user.assign_role(&role).await?;
         Ok(user)
     })
     .await?;
     auth.login(&user).await?;
-    Ok(Redirect::to("/account"))
+    verification.send_link(&user).await?;
+    Ok(Redirect::to("/verify-email"))
 }

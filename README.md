@@ -15,6 +15,12 @@ bun run dev
 
 L’application répond sur http://127.0.0.1:8540. La base locale s’appelle `hawse-db`. PGLite l’écoute sur `127.0.0.1:5432`.
 
+## E-mails de développement
+
+Lancez `maildev --ip 127.0.0.1 --web-ip 127.0.0.1`, puis ouvrez http://127.0.0.1:1080. Le transport `MAIL_MAILER=maildev` envoie uniquement au serveur SMTP local sur `127.0.0.1:1025`. Il est destiné au développement ; pour une livraison réelle, configurez un transport adapté. Les tests automatisés utilisent leur propre configuration et n’envoient pas de courriel externe.
+
+Pour vérifier explicitement MailDev : `bun run test --test maildev -- --ignored`.
+
 ## Tests
 
 ```sh

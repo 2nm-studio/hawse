@@ -1,11 +1,11 @@
-use laravel::auth::{Authenticatable, Authorizable, RememberToken, policy};
+use laravel::auth::{Authenticatable, Authorizable, MustVerifyEmail, RememberToken, policy};
 use laravel::hash::PasswordHash;
 use laravel::model::{Faker, IntoCreate, create, factory, model};
 use laravel::time::Timestamp;
 use spatie_permission::permission_to;
 
 #[model]
-#[derive(Authenticatable)]
+#[derive(Authenticatable, MustVerifyEmail)]
 pub struct User {
     pub id: u64,
     pub name: String,
@@ -17,6 +17,12 @@ pub struct User {
     pub remember_token: Option<RememberToken>,
     pub created_at: Timestamp,
     pub updated_at: Timestamp,
+}
+
+impl From<&User> for laravel::mail::Address {
+    fn from(user: &User) -> Self {
+        Self::new(&user.email).with_name(&user.name)
+    }
 }
 
 pub struct UserPolicy;

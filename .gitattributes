@@ -2,6 +2,7 @@
 
 # The global dotenvx.protect clean filter stays off in this repository.
 .env -filter
+.env.example -filter
 
 *.css diff=css
 *.html diff=html

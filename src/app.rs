@@ -1,3 +1,4 @@
+use laravel::config::mail::MailerConfig;
 use laravel::foundation::ApplicationBuilder;
 use laravel::{Application, inertia, model};
 use spatie_permission::{PermissionConfig, PermissionRegistrar, Subject};
@@ -10,12 +11,18 @@ laravel::db::migrations!(fn migrations = "database/migrations");
 
 pub fn configure() -> ApplicationBuilder {
     Application::configure()
+        .with_config(|config, _| {
+            config.mail.add_mailer("maildev", MailerConfig::custom("maildev"));
+        })
         .with_migrations(migrations())
         .with_schema(laravel::db::schema!("database/schema"))
         .with_providers(|providers| {
             providers.add(spatie_permission::service_provider::<User, spatie_permission::Role>());
         })
         .with_services(|services| {
+            services
+                .mail()
+                .extend("maildev", async |_app, _mailer| Ok(crate::mail::MaildevTransport));
             let registrar = PermissionRegistrar::new(PermissionConfig::default())
                 .expect("default permission configuration is valid")
                 .before(|subject: Subject| async move {

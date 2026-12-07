@@ -11,7 +11,11 @@ try {
     throw error;
 }
 
-const child = spawn('cargo', ['test', ...process.argv.slice(2), '--', '--test-threads=1'], {
+const args = process.argv.slice(2);
+const separator = args.indexOf('--');
+const cargoArgs = separator < 0 ? args : args.slice(0, separator);
+const testArgs = separator < 0 ? [] : args.slice(separator + 1);
+const child = spawn('cargo', ['test', ...cargoArgs, '--', '--test-threads=1', ...testArgs], {
     stdio: 'inherit',
     env: { ...process.env, HAWSE_TEST_SERVER: '127.0.0.1:55432' },
 });
