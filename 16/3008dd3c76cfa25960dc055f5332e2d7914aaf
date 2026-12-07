@@ -1,0 +1,28 @@
+"backlog/tasks/task-24 - Protéger-un-registre-avec-authentification-et-autorisation-des-clients.md"
+  s_7cb232349c6b20::t_6a6c97484baac4 21
+  s_7cb232349c6b20::t_ab7335c1392450 8,23
+  s_7cb232349c6b20::t_57d2a3f9e3b98b 22
+  s_7cb232349c6b20::t_04287a978d799a 52-53
+src/models/registry_access_rule.rs
+  s_7cb232349c6b20::t_22556aab058ac4 1-13
+src/models/mod.rs
+  s_7cb232349c6b20::t_2fdc72a36ab1ab 1,4
+database/migrations/2026_12_07_230000_create_registry_access_rules.rs
+  s_7cb232349c6b20::t_94cf8c52f6a6c2 1-14
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "163008dd3c76cfa25960dc055f5332e2d7914aaf",
+  "prompts": {},
+  "sessions": {
+    "s_7cb232349c6b20": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a24cc1-ba2d-7d81-be02-d53355275b9e",
+        "model": "gpt-6.1-terra"
+      },
+      "human_author": "Mahmoud <mahmoudnjoya99@gmail.com>"
+    }
+  }
+}
