@@ -5,7 +5,7 @@ status: In Progress
 assignee:
   - '@codex'
 created_date: '2026-12-06T19:10:33Z'
-updated_date: '2026-12-07T22:30:06Z'
+updated_date: '2026-12-07T22:31:59Z'
 labels: []
 dependencies:
   - TASK-23
@@ -18,6 +18,9 @@ documentation:
 modified_files:
   - src/registry.rs
   - src/lib.rs
+  - database/migrations/2026_12_07_230000_create_registry_access_rules.rs
+  - src/models/registry_access_rule.rs
+  - src/models/mod.rs
 priority: high
 type: feature
 ordinal: 100
@@ -46,4 +49,6 @@ Le cœur du produit est de placer un contrôle d’accès devant un registre exi
 
 <!-- SECTION:NOTES:BEGIN -->
 Module initial de représentation des scopes et d’intersection des actions ajouté ; il ne délivre pas encore de jeton et ne protège pas encore le registre.
+
+Ajout du stockage des règles de dépôt par utilisateur (type, motif et actions). La gestion des règles, leur évaluation et le serveur de jetons restent à implémenter ; aucun accès registre n’est encore activé.
 <!-- SECTION:NOTES:END -->
