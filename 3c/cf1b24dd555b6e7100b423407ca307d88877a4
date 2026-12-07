@@ -1,0 +1,31 @@
+tests/welcome.rs
+  s_7cb232349c6b20::t_9bacb9711338a6 14-24
+src/http/handlers/registrations.rs
+  s_7cb232349c6b20::t_9bacb9711338a6 37-41
+src/http/handlers/verifications.rs
+  s_7cb232349c6b20::t_9bacb9711338a6 34-35
+src/routes/web.rs
+  s_7cb232349c6b20::t_9bacb9711338a6 3,22-27
+src/testing.rs
+  s_7cb232349c6b20::t_9bacb9711338a6 15-19
+tests/maildev.rs
+  s_7cb232349c6b20::t_9bacb9711338a6 18-26
+resources/js/pages/auth/VerifyEmail.tsx
+  s_7cb232349c6b20::t_d576e46995549e 9-11,13-16,19-23,26-30
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "3ccf1b24dd555b6e7100b423407ca307d88877a4",
+  "prompts": {},
+  "sessions": {
+    "s_7cb232349c6b20": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a24cc1-ba2d-7d81-be02-d53355275b9e",
+        "model": "gpt-6.1-terra"
+      },
+      "human_author": "Mahmoud <mahmoudnjoya99@gmail.com>"
+    }
+  }
+}
