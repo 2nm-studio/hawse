@@ -26,3 +26,5 @@ https://distribution.github.io/distribution/
 https://distribution.github.io/distribution/spec/auth/token/
 https://distribution.github.io/distribution/recipes/notifications/
 https://builddaily.io/resources/distribution-registry/
+
+https://distribution.github.io/distribution/spec/auth/oauth/
