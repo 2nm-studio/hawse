@@ -5,7 +5,7 @@ status: In Progress
 assignee:
   - '@codex'
 created_date: '2026-12-06T19:10:33Z'
-updated_date: '2026-12-07T22:49:45Z'
+updated_date: '2026-12-07T22:52:25Z'
 labels: []
 dependencies:
   - TASK-23
@@ -56,4 +56,6 @@ Module initial de représentation des scopes et d’intersection des actions ajo
 Ajout du stockage des règles de dépôt par utilisateur (type, motif et actions). La gestion des règles, leur évaluation et le serveur de jetons restent à implémenter ; aucun accès registre n’est encore activé.
 
 Calcul des droits : lecture des règles du seul utilisateur et type de ressource, motifs glob, union des actions reconnues puis intersection avec la demande ; motif invalide refusé.
+
+Authentification des identifiants utilisateur ajoutée pour le registre, sans session navigateur et limitée aux comptes vérifiés ; vérification ciblée réussie. Le point HTTP et la signature des jetons restent à implémenter.
 <!-- SECTION:NOTES:END -->

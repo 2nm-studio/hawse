@@ -1,7 +1,18 @@
 use app::models::{RegistryAccessRule, User};
-use app::registry::{Access, authorized_access};
+use app::registry::{Access, authenticate, authorized_access};
 use laravel::model::create;
 use laravel::testing::prelude::*;
+
+#[laravel::test]
+async fn registry_credentials_require_a_verified_account(_app: Application) -> laravel::Result<()> {
+    let user = User::factory().create().await?;
+    let pending = User::factory().unverified().create().await?;
+    assert!(authenticate(&user.email, "password").await?.is_some());
+    assert!(authenticate(&user.email, "wrong").await?.is_none());
+    assert!(authenticate(&pending.email, "password").await?.is_none());
+    assert!(authenticate("missing@example.test", "password").await?.is_none());
+    Ok(())
+}
 
 #[laravel::test]
 async fn registry_access_is_limited_to_matching_user_and_repository(_app: Application) -> laravel::Result<()> {
