@@ -2,12 +2,39 @@
 
 use serde::Serialize;
 
+use crate::models::RegistryAccessRule;
+
 #[derive(Debug, Clone, PartialEq, Eq, Serialize)]
 pub struct Access {
     #[serde(rename = "type")]
     pub resource_type: String,
     pub name: String,
     pub actions: Vec<String>,
+}
+
+/// Return only the requested actions granted by this user's matching repository rules.
+pub async fn authorized_access(user_id: u64, requested: &Access) -> laravel::Result<Access> {
+    let rules = RegistryAccessRule::query()
+        .filter(RegistryAccessRule::user_id.eq(user_id))
+        .filter(RegistryAccessRule::resource_type.eq(&requested.resource_type))
+        .get()
+        .await?;
+    let mut granted = Vec::new();
+    for rule in rules {
+        let Ok(pattern) = glob::Pattern::new(&rule.name_pattern) else {
+            continue;
+        };
+        if pattern.matches(&requested.name) {
+            granted.extend(
+                rule.actions
+                    .split(',')
+                    .map(str::trim)
+                    .filter(|action| matches!(*action, "pull" | "push" | "delete"))
+                    .map(str::to_owned),
+            );
+        }
+    }
+    Ok(requested.intersect(&granted))
 }
 
 impl Access {
