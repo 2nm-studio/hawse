@@ -1,15 +1,21 @@
 ---
 id: TASK-29
 title: Inviter les utilisateurs et attribuer leurs permissions
-status: To Do
-assignee: []
+status: In Progress
+assignee:
+  - '@codex'
 created_date: '2026-12-06T20:51:39Z'
+updated_date: '2026-12-07T23:12:04Z'
 labels: []
 milestone: m-1
 dependencies:
   - TASK-28
 documentation:
   - backlog/docs/doc-7 - Installation-initiale-et-autorisation.md
+modified_files:
+  - database/migrations/2026_12_08_010000_create_invitations.rs
+  - src/models/invitation.rs
+  - src/models/mod.rs
 priority: high
 type: feature
 ordinal: 29000
@@ -27,3 +33,15 @@ Après la première installation le super-administrateur invite les utilisateurs
 - [ ] #2 Les invitations expirées, révoquées ou déjà utilisées et les délégations excessives sont refusées.
 - [ ] #3 Le transport de développement est vérifié avec MailDev et les tests ne transmettent pas de vrai message.
 <!-- AC:END -->
+
+## Implementation Plan
+
+<!-- SECTION:PLAN:BEGIN -->
+1. Enregistrer des invitations à usage unique et expirables, en conservant une empreinte du secret. 2. Permettre aux administrateurs autorisés de les créer et révoquer par e-mail. 3. Accepter atomiquement une invitation et attribuer seulement les permissions déléguées. 4. Ajouter les écrans et vérifier les scénarios essentiels.
+<!-- SECTION:PLAN:END -->
+
+## Implementation Notes
+
+<!-- SECTION:NOTES:BEGIN -->
+Stockage préparé pour invitation à usage unique, expiration, révocation et permissions ; aucun parcours d’envoi ni d’acceptation n’est encore exposé.
+<!-- SECTION:NOTES:END -->
