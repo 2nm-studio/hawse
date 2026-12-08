@@ -13,6 +13,126 @@
       "skillPath": "skills/fluid-functionalism/SKILL.md",
       "source": "mickadesign/fluid-functionalism",
       "sourceType": "github"
+    },
+    "ux-accessibility-audit": {
+      "commit": "5007cd0241ccaa51ae2e4681f9618912dc10e239",
+      "computedHash": "91d2fe833f072d3114f8932a9bb71138cf02ec487d05cdbc323e207fe777f26d",
+      "installMode": "copy",
+      "skillPath": "ux/audits/accessibility/SKILL.md",
+      "source": "Uxcel-Lab/product-skills",
+      "sourceType": "github"
+    },
+    "ux-cards": {
+      "commit": "5007cd0241ccaa51ae2e4681f9618912dc10e239",
+      "computedHash": "c8b0c2481168167a9d46118da5a8d5c71b4f5e2b28a3b8525f7793ade273fa7a",
+      "installMode": "copy",
+      "skillPath": "ux/components/cards/SKILL.md",
+      "source": "Uxcel-Lab/product-skills",
+      "sourceType": "github"
+    },
+    "ux-dashboard": {
+      "commit": "5007cd0241ccaa51ae2e4681f9618912dc10e239",
+      "computedHash": "5af6ea2e197609157dc4530c14343c11f024a9f74c32f2623ccf901d30600e3a",
+      "installMode": "copy",
+      "skillPath": "ux/screens/dashboard/SKILL.md",
+      "source": "Uxcel-Lab/product-skills",
+      "sourceType": "github"
+    },
+    "ux-design-review": {
+      "commit": "5007cd0241ccaa51ae2e4681f9618912dc10e239",
+      "computedHash": "9b533e75734f21b514d27e746a3caa07e1ec1f48243bdb659176b483729944de",
+      "installMode": "copy",
+      "skillPath": "ux/workflows/design-review/SKILL.md",
+      "source": "Uxcel-Lab/product-skills",
+      "sourceType": "github"
+    },
+    "ux-empty-states": {
+      "commit": "5007cd0241ccaa51ae2e4681f9618912dc10e239",
+      "computedHash": "e0d982c3115d83e4bfe61f15e1559063540cf5ef615fabd31030505ca55699aa",
+      "installMode": "copy",
+      "skillPath": "ux/screens/empty-states/SKILL.md",
+      "source": "Uxcel-Lab/product-skills",
+      "sourceType": "github"
+    },
+    "ux-error-recovery": {
+      "commit": "5007cd0241ccaa51ae2e4681f9618912dc10e239",
+      "computedHash": "d02c8307a6fa7c9e21528414c47449e5506428fefb3fb43a42728f6f1e93f3d5",
+      "installMode": "copy",
+      "skillPath": "ux/flows/error-recovery/SKILL.md",
+      "source": "Uxcel-Lab/product-skills",
+      "sourceType": "github"
+    },
+    "ux-information-architecture-audit": {
+      "commit": "5007cd0241ccaa51ae2e4681f9618912dc10e239",
+      "computedHash": "e1c8f21a92a9ee454e1f4da2cc3a526b106cdfffb2a2382188ae98eb3a18b0fa",
+      "installMode": "copy",
+      "skillPath": "ux/audits/information-architecture/SKILL.md",
+      "source": "Uxcel-Lab/product-skills",
+      "sourceType": "github"
+    },
+    "ux-layout-spacing-grids": {
+      "commit": "5007cd0241ccaa51ae2e4681f9618912dc10e239",
+      "computedHash": "c72fc380604d7eaca04f7b80312706c7c285550732c56ffaef49cc9bd77ea291",
+      "installMode": "copy",
+      "skillPath": "ux/foundations/layout-spacing-grids/SKILL.md",
+      "source": "Uxcel-Lab/product-skills",
+      "sourceType": "github"
+    },
+    "ux-login-signup": {
+      "commit": "5007cd0241ccaa51ae2e4681f9618912dc10e239",
+      "computedHash": "285743edd6537bd5505285c2378d6dfd597b1a75f33e2be5cb359da23d57d204",
+      "installMode": "copy",
+      "skillPath": "ux/screens/login-signup/SKILL.md",
+      "source": "Uxcel-Lab/product-skills",
+      "sourceType": "github"
+    },
+    "ux-menus": {
+      "commit": "5007cd0241ccaa51ae2e4681f9618912dc10e239",
+      "computedHash": "6e0d944436f3511cabe59f119a1bf24461c673c43218828f024aa4d915d44bbc",
+      "installMode": "copy",
+      "skillPath": "ux/components/menus/SKILL.md",
+      "source": "Uxcel-Lab/product-skills",
+      "sourceType": "github"
+    },
+    "ux-microcopy": {
+      "commit": "5007cd0241ccaa51ae2e4681f9618912dc10e239",
+      "computedHash": "6c991202f92e1782709fb76ec05f14acd457e91cbc1387108f29ef7144c5a9b1",
+      "installMode": "copy",
+      "skillPath": "ux/foundations/microcopy/SKILL.md",
+      "source": "Uxcel-Lab/product-skills",
+      "sourceType": "github"
+    },
+    "ux-navigation": {
+      "commit": "5007cd0241ccaa51ae2e4681f9618912dc10e239",
+      "computedHash": "4aad48857ef9597b2e68d9cad73d66aac03515049e893ae65b78723b20f65858",
+      "installMode": "copy",
+      "skillPath": "ux/components/navigation/SKILL.md",
+      "source": "Uxcel-Lab/product-skills",
+      "sourceType": "github"
+    },
+    "ux-onboarding": {
+      "commit": "5007cd0241ccaa51ae2e4681f9618912dc10e239",
+      "computedHash": "89f1322f0487dbe3d330977892fa8575345d758eb6a61c162aa439012bbaed3a",
+      "installMode": "copy",
+      "skillPath": "ux/flows/onboarding/SKILL.md",
+      "source": "Uxcel-Lab/product-skills",
+      "sourceType": "github"
+    },
+    "ux-search": {
+      "commit": "5007cd0241ccaa51ae2e4681f9618912dc10e239",
+      "computedHash": "67b840c05cc87417fb2f8746d3747b472a330cb9030f0e76097d60439c89c493",
+      "installMode": "copy",
+      "skillPath": "ux/components/search/SKILL.md",
+      "source": "Uxcel-Lab/product-skills",
+      "sourceType": "github"
+    },
+    "ux-tables": {
+      "commit": "5007cd0241ccaa51ae2e4681f9618912dc10e239",
+      "computedHash": "14b0f89845ad88129bb18e7eb896ae6e3e69d787b6b96773846052b9ac812996",
+      "installMode": "copy",
+      "skillPath": "ux/components/tables/SKILL.md",
+      "source": "Uxcel-Lab/product-skills",
+      "sourceType": "github"
     }
   },
   "version": 2

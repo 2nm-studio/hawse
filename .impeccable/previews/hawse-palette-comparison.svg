@@ -1,0 +1,116 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1560" height="900" viewBox="0 0 1560 900" fill="none">
+  <title>Hawse — comparaison de trois palettes</title>
+  <desc>Trois aperçus de page d’accueil Hawse côte à côte : bleu pétrole, vert profond et graphite avec cyan. Chaque aperçu présente l’accès au registre avant l’exploration des artefacts.</desc>
+  <defs>
+    <filter id="shadow" x="0" y="0" width="1" height="1" color-interpolation-filters="sRGB" filterUnits="objectBoundingBox">
+      <feDropShadow dx="0" dy="8" stdDeviation="12" flood-color="#10231F" flood-opacity=".08"/>
+    </filter>
+    <style>
+      text { font-family: Inter, ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; }
+      .eyebrow { font-size: 11px; font-weight: 700; letter-spacing: 1.7px; }
+      .body { font-size: 13px; }
+      .small { font-size: 10px; }
+      .card-title { font-size: 14px; font-weight: 700; }
+      .micro { font-size: 9px; font-weight: 650; letter-spacing: .45px; }
+    </style>
+  </defs>
+
+  <rect width="1560" height="900" fill="#F1F0EC"/>
+  <text x="64" y="62" fill="#626763" class="eyebrow">HAWSE  /  BRAND EXPLORATION</text>
+  <text x="64" y="111" fill="#171B1A" font-size="32" font-weight="700" letter-spacing="-1.1">Trois directions. La même vision.</text>
+  <text x="64" y="143" fill="#656A66" font-size="14">L’accès au registre d’abord. L’exploration des artefacts ensuite.</text>
+
+  <!-- Palette 1: petrol blue -->
+  <g transform="translate(64 184)">
+    <rect width="456" height="650" rx="18" fill="#F5F3ED" stroke="#D9D8D1"/>
+    <path d="M18 0h420a18 18 0 0 1 18 18v4H0v-4A18 18 0 0 1 18 0Z" fill="#123B4A"/>
+    <text x="24" y="54" fill="#123B4A" class="eyebrow">01  /  BLEU PÉTROLE</text>
+    <text x="24" y="88" fill="#142B32" class="small" font-weight="700">PALETTE</text>
+    <g transform="translate(99 72)">
+      <rect width="42" height="24" rx="6" fill="#123B4A"/><rect x="49" width="42" height="24" rx="6" fill="#2A7180"/><rect x="98" width="42" height="24" rx="6" fill="#D8E8E8"/><rect x="147" width="42" height="24" rx="6" fill="#F5F3ED" stroke="#D9D8D1"/>
+    </g>
+    <text x="24" y="124" fill="#142B32" font-size="25" font-weight="650" letter-spacing="-1">Votre registre.</text>
+    <text x="24" y="153" fill="#2A7180" font-size="25" font-weight="650" letter-spacing="-1">Vos règles.</text>
+    <text x="24" y="181" fill="#52636A" class="body">L’accès au registre, pensé comme</text>
+    <text x="24" y="200" fill="#52636A" class="body">une partie intégrante du produit.</text>
+    <rect x="24" y="220" width="188" height="42" rx="8" fill="#123B4A"/>
+    <text x="40" y="246" fill="#FFFFFF" font-size="12" font-weight="700">Explorer la vision</text><path d="M185 241h9m-4-4 4 4-4 4" stroke="#fff" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="24" y="282" width="408" height="133" rx="12" fill="#FFFFFF" stroke="#DDE3DF" filter="url(#shadow)"/>
+    <rect x="40" y="300" width="28" height="28" rx="8" fill="#D8E8E8"/><path d="M49 314h10m-5-5v10" stroke="#123B4A" stroke-width="1.6" stroke-linecap="round"/>
+    <text x="80" y="310" fill="#2A7180" class="micro">01  /  ACCÈS AU REGISTRE</text><text x="80" y="330" fill="#142B32" class="card-title">Qui peut accéder à quoi ?</text>
+    <line x1="40" y1="346" x2="416" y2="346" stroke="#ECEEEA"/>
+    <circle cx="51" cy="368" r="8" fill="#D8E8E8"/><text x="68" y="371" fill="#35474B" class="small">Équipe plateforme</text><text x="340" y="371" fill="#2A7180" class="small" font-weight="700">AUTORISÉ</text>
+    <circle cx="51" cy="393" r="8" fill="#EDF1EE"/><path d="M48 393h6m-3-3v6" stroke="#52636A" stroke-width="1.2"/><text x="68" y="396" fill="#35474B" class="small">Pipeline de livraison</text><text x="340" y="396" fill="#2A7180" class="small" font-weight="700">AUTORISÉ</text>
+    <rect x="24" y="431" width="408" height="105" rx="12" fill="#E9EEEA" stroke="#D9E2DE"/>
+    <rect x="40" y="449" width="28" height="28" rx="8" fill="#FFFFFF"/><path d="M48 457h12v12H48zM51 454h12v12" stroke="#2A7180" stroke-width="1.3" stroke-linejoin="round"/>
+    <text x="80" y="459" fill="#2A7180" class="micro">02  /  EXPLORATION</text><text x="80" y="479" fill="#142B32" class="card-title">Explorer les artefacts</text>
+    <text x="40" y="511" fill="#52636A" class="small">Images conteneur  ·  Modèles LLM  ·  SVG</text>
+    <line x1="24" y1="558" x2="432" y2="558" stroke="#D9D8D1"/>
+    <text x="24" y="584" fill="#142B32" class="micro">COULEURS</text>
+    <text x="24" y="607" fill="#52636A" class="small">#123B4A  ·  #2A7180  ·  #D8E8E8  ·  #F5F3ED</text>
+    <text x="24" y="632" fill="#52636A" class="small">Fiable, posé, avec une touche minérale.</text>
+  </g>
+
+  <!-- Palette 2: deep green -->
+  <g transform="translate(552 184)">
+    <rect width="456" height="650" rx="18" fill="#F4F2E9" stroke="#D9D8D1"/>
+    <path d="M18 0h420a18 18 0 0 1 18 18v4H0v-4A18 18 0 0 1 18 0Z" fill="#203C32"/>
+    <text x="24" y="54" fill="#203C32" class="eyebrow">02  /  VERT PROFOND</text>
+    <text x="24" y="88" fill="#1C3027" class="small" font-weight="700">PALETTE</text>
+    <g transform="translate(99 72)">
+      <rect width="42" height="24" rx="6" fill="#203C32"/><rect x="49" width="42" height="24" rx="6" fill="#527A62"/><rect x="98" width="42" height="24" rx="6" fill="#DCE6D9"/><rect x="147" width="42" height="24" rx="6" fill="#F4F2E9" stroke="#D9D8D1"/>
+    </g>
+    <text x="24" y="124" fill="#1C3027" font-size="25" font-weight="650" letter-spacing="-1">Votre registre.</text>
+    <text x="24" y="153" fill="#527A62" font-size="25" font-weight="650" letter-spacing="-1">Vos règles.</text>
+    <text x="24" y="181" fill="#58655C" class="body">L’accès au registre, pensé comme</text>
+    <text x="24" y="200" fill="#58655C" class="body">une partie intégrante du produit.</text>
+    <rect x="24" y="220" width="188" height="42" rx="8" fill="#203C32"/>
+    <text x="40" y="246" fill="#FFFFFF" font-size="12" font-weight="700">Explorer la vision</text><path d="M185 241h9m-4-4 4 4-4 4" stroke="#fff" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="24" y="282" width="408" height="133" rx="12" fill="#FFFFFF" stroke="#DDE3DF" filter="url(#shadow)"/>
+    <rect x="40" y="300" width="28" height="28" rx="8" fill="#DCE6D9"/><path d="M49 314h10m-5-5v10" stroke="#203C32" stroke-width="1.6" stroke-linecap="round"/>
+    <text x="80" y="310" fill="#527A62" class="micro">01  /  ACCÈS AU REGISTRE</text><text x="80" y="330" fill="#1C3027" class="card-title">Qui peut accéder à quoi ?</text>
+    <line x1="40" y1="346" x2="416" y2="346" stroke="#ECEEEA"/>
+    <circle cx="51" cy="368" r="8" fill="#DCE6D9"/><text x="68" y="371" fill="#35453C" class="small">Équipe plateforme</text><text x="340" y="371" fill="#527A62" class="small" font-weight="700">AUTORISÉ</text>
+    <circle cx="51" cy="393" r="8" fill="#EDF1EE"/><path d="M48 393h6m-3-3v6" stroke="#58655C" stroke-width="1.2"/><text x="68" y="396" fill="#35453C" class="small">Pipeline de livraison</text><text x="340" y="396" fill="#527A62" class="small" font-weight="700">AUTORISÉ</text>
+    <rect x="24" y="431" width="408" height="105" rx="12" fill="#E9EEE7" stroke="#D8E0D7"/>
+    <rect x="40" y="449" width="28" height="28" rx="8" fill="#FFFFFF"/><path d="M48 457h12v12H48zM51 454h12v12" stroke="#527A62" stroke-width="1.3" stroke-linejoin="round"/>
+    <text x="80" y="459" fill="#527A62" class="micro">02  /  EXPLORATION</text><text x="80" y="479" fill="#1C3027" class="card-title">Explorer les artefacts</text>
+    <text x="40" y="511" fill="#58655C" class="small">Images conteneur  ·  Modèles LLM  ·  SVG</text>
+    <line x1="24" y1="558" x2="432" y2="558" stroke="#D9D8D1"/>
+    <text x="24" y="584" fill="#1C3027" class="micro">COULEURS</text>
+    <text x="24" y="607" fill="#58655C" class="small">#203C32  ·  #527A62  ·  #DCE6D9  ·  #F4F2E9</text>
+    <text x="24" y="632" fill="#58655C" class="small">Organique, stable, légèrement chaleureux.</text>
+  </g>
+
+  <!-- Palette 3: graphite and cyan -->
+  <g transform="translate(1040 184)">
+    <rect width="456" height="650" rx="18" fill="#F3F5F7" stroke="#D9DDE0"/>
+    <path d="M18 0h420a18 18 0 0 1 18 18v4H0v-4A18 18 0 0 1 18 0Z" fill="#171B22"/>
+    <text x="24" y="54" fill="#171B22" class="eyebrow">03  /  GRAPHITE &amp; CYAN</text>
+    <text x="24" y="88" fill="#171B22" class="small" font-weight="700">PALETTE</text>
+    <g transform="translate(99 72)">
+      <rect width="42" height="24" rx="6" fill="#171B22"/><rect x="49" width="42" height="24" rx="6" fill="#55C7D9"/><rect x="98" width="42" height="24" rx="6" fill="#D7EEF1"/><rect x="147" width="42" height="24" rx="6" fill="#F3F5F7" stroke="#D9DDE0"/>
+    </g>
+    <text x="24" y="124" fill="#171B22" font-size="25" font-weight="650" letter-spacing="-1">Votre registre.</text>
+    <text x="24" y="153" fill="#171B22" font-size="25" font-weight="650" letter-spacing="-1">Vos règles.</text>
+    <rect x="24" y="165" width="105" height="3" rx="1.5" fill="#55C7D9"/>
+    <text x="24" y="193" fill="#58636A" class="body">L’accès au registre, pensé comme</text>
+    <text x="24" y="212" fill="#58636A" class="body">une partie intégrante du produit.</text>
+    <rect x="24" y="232" width="188" height="42" rx="8" fill="#171B22"/>
+    <text x="40" y="258" fill="#FFFFFF" font-size="12" font-weight="700">Explorer la vision</text><path d="M185 253h9m-4-4 4 4-4 4" stroke="#55C7D9" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="24" y="294" width="408" height="133" rx="12" fill="#FFFFFF" stroke="#DDE2E5" filter="url(#shadow)"/>
+    <rect x="40" y="312" width="28" height="28" rx="8" fill="#D7EEF1"/><path d="M49 326h10m-5-5v10" stroke="#171B22" stroke-width="1.6" stroke-linecap="round"/>
+    <text x="80" y="322" fill="#16798A" class="micro">01  /  ACCÈS AU REGISTRE</text><text x="80" y="342" fill="#171B22" class="card-title">Qui peut accéder à quoi ?</text>
+    <line x1="40" y1="358" x2="416" y2="358" stroke="#ECEFF1"/>
+    <circle cx="51" cy="380" r="8" fill="#D7EEF1"/><text x="68" y="383" fill="#303A41" class="small">Équipe plateforme</text><text x="340" y="383" fill="#16798A" class="small" font-weight="700">AUTORISÉ</text>
+    <circle cx="51" cy="405" r="8" fill="#EDF1F2"/><path d="M48 405h6m-3-3v6" stroke="#58636A" stroke-width="1.2"/><text x="68" y="408" fill="#303A41" class="small">Pipeline de livraison</text><text x="340" y="408" fill="#16798A" class="small" font-weight="700">AUTORISÉ</text>
+    <rect x="24" y="443" width="408" height="105" rx="12" fill="#E8F0F2" stroke="#D6E2E5"/>
+    <rect x="40" y="461" width="28" height="28" rx="8" fill="#FFFFFF"/><path d="M48 469h12v12H48zM51 466h12v12" stroke="#16798A" stroke-width="1.3" stroke-linejoin="round"/>
+    <text x="80" y="471" fill="#16798A" class="micro">02  /  EXPLORATION</text><text x="80" y="491" fill="#171B22" class="card-title">Explorer les artefacts</text>
+    <text x="40" y="523" fill="#58636A" class="small">Images conteneur  ·  Modèles LLM  ·  SVG</text>
+    <line x1="24" y1="570" x2="432" y2="570" stroke="#D9DDE0"/>
+    <text x="24" y="596" fill="#171B22" class="micro">COULEURS</text>
+    <text x="24" y="619" fill="#58636A" class="small">#171B22  ·  #55C7D9  ·  #D7EEF1  ·  #F3F5F7</text>
+    <text x="24" y="644" fill="#58636A" class="small">Précis, contemporain, plus technique.</text>
+  </g>
+</svg>
