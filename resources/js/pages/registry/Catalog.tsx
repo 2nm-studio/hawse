@@ -1,5 +1,12 @@
 import { Head, Link } from '@inertiajs/react';
 import { useState } from 'react';
+import { Box, Grid2X2, List, Search } from 'lucide-react';
+import { AppShell } from '@/components/AppShell';
+import { Badge } from '@/components/ui/badge';
+import { Button } from '@/components/ui/button';
+import { Card, CardContent, CardGroup, CardTitle } from '@/components/ui/card';
+import { Input } from '@/components/ui/input';
+import { Table, TableBody, TableCell, TableHead, TableHeader, TableRow } from '@/components/ui/table';
 
 export default function Catalog({ configured, repositories }: { configured: boolean; repositories: string[] }) {
     const [search, setSearch] = useState('');
@@ -12,74 +19,28 @@ export default function Catalog({ configured, repositories }: { configured: bool
         localStorage.setItem('hawse.catalog.view', next);
     }
     return (
-        <main className="auth-page">
-            <Head title="Dépôts — Hawse" />
-            <div className="auth-panel">
-                <Link className="auth-brand" href="/account">
-                    hawse.
-                </Link>
-                <h1>Dépôts</h1>
-                {!configured ? (
-                    <p>Configurez l’adresse du registre et le service de jetons pour afficher les dépôts.</p>
-                ) : (
-                    <>
-                        <p>{repositories.length} dépôts accessibles</p>
-                        <label htmlFor="repository-search">Rechercher</label>
-                        <input
-                            id="repository-search"
-                            value={search}
-                            onChange={(event) => setSearch(event.target.value)}
-                            placeholder="Nom du dépôt"
-                        />
-                        <div>
-                            <button type="button" aria-pressed={view === 'cards'} onClick={() => chooseView('cards')}>
-                                Cartes
-                            </button>
-                            <button type="button" aria-pressed={view === 'table'} onClick={() => chooseView('table')}>
-                                Tableau
-                            </button>
-                        </div>
-                        {visible.length === 0 ? (
-                            <p>Aucun dépôt trouvé.</p>
-                        ) : view === 'cards' ? (
-                            <div>
-                                {visible.map((name) => (
-                                    <article key={name}>
-                                        <h2>
-                                            <Link
-                                                href={`/repositories/${name.split('/').map(encodeURIComponent).join('/')}`}
-                                            >
-                                                {name}
-                                            </Link>
-                                        </h2>
-                                    </article>
-                                ))}
-                            </div>
-                        ) : (
-                            <table>
-                                <thead>
-                                    <tr>
-                                        <th>Nom du dépôt</th>
-                                    </tr>
-                                </thead>
-                                <tbody>
-                                    {visible.map((name) => (
-                                        <tr key={name}>
-                                            <td>
-                                                <Link
-                                                    href={`/repositories/${name.split('/').map(encodeURIComponent).join('/')}`}
-                                                >
-                                                    {name}
-                                                </Link>
-                                            </td>
-                                        </tr>
-                                    ))}
-                                </tbody>
-                            </table>
-                        )}
-                    </>
-                )}
-            </div>
-        </main>
+        <AppShell active="explore" title="Catalogue" eyebrow="EXPLORATION" description="Parcourez les dépôts, images et modèles disponibles sur votre registre.">
+            <Head title="Catalogue — Hawse" />
+            {!configured ? (
+                <Card className="catalog-empty"><CardContent><Badge color="gray">Registre à configurer</Badge><Box size={22} /><h2>Le catalogue n’est pas encore disponible</h2><p>Configurez la connexion à Distribution et au service de jetons pour explorer les dépôts.</p><Button variant="secondary" render={<Link href="/account" />}>Retour à la vue d’ensemble</Button></CardContent></Card>
+            ) : (
+                <>
+                    <div className="catalog-toolbar"><div><p className="catalog-count"><strong>{repositories.length}</strong> dépôts accessibles</p><p className="catalog-hint">Le registre reste la source de vérité de vos artefacts.</p></div><div className="catalog-controls"><label className="catalog-search"><Search size={16} /><Input id="repository-search" value={search} onChange={(event) => setSearch(event.target.value)} placeholder="Rechercher un dépôt" aria-label="Rechercher un dépôt" /></label><div className="view-toggle" aria-label="Présentation du catalogue"><Button type="button" variant={view === 'cards' ? 'secondary' : 'ghost'} size="icon-compact" aria-pressed={view === 'cards'} onClick={() => chooseView('cards')} aria-label="Afficher en cartes" leadingIcon={Grid2X2} /><Button type="button" variant={view === 'table' ? 'secondary' : 'ghost'} size="icon-compact" aria-pressed={view === 'table'} onClick={() => chooseView('table')} aria-label="Afficher en liste" leadingIcon={List} /></div></div></div>
+                    {visible.length === 0 ? (
+                        <Card className="catalog-empty"><CardContent><Search size={21} /><h2>Aucun dépôt ne correspond</h2><p>Essayez un autre nom ou effacez la recherche.</p><Button type="button" variant="secondary" onClick={() => setSearch('')}>Effacer la recherche</Button></CardContent></Card>
+                    ) : view === 'cards' ? (
+                        <CardGroup className="catalog-grid" columns={3} separated fluidHover>{visible.map((name) => <RepositoryCard key={name} name={name} />)}</CardGroup>
+                    ) : (
+                        <Card className="catalog-table-wrap"><Table aria-label="Dépôts accessibles"><TableHeader><TableRow keepRule><TableHead>Nom du dépôt</TableHead><TableHead>Type</TableHead><TableHead>Accès</TableHead><TableHead /></TableRow></TableHeader><TableBody>{visible.map((name, index) => { const href = '/repositories/' + name.split('/').map(encodeURIComponent).join('/'); return <TableRow key={name} index={index}><TableCell><Button variant="ghost" size="compact" render={<Link href={href} />} leadingIcon={Box}><code>{name}</code></Button></TableCell><TableCell><Badge color="gray">Image OCI</Badge></TableCell><TableCell><Badge color="green">Autorisé</Badge></TableCell><TableCell><Button variant="ghost" size="compact" render={<Link href={href} />} trailingIcon={Search}>Ouvrir</Button></TableCell></TableRow>; })}</TableBody></Table></Card>
+                    )}
+                    <div className="catalog-footnote"><Badge color="green" size="compact">Connecté</Badge> Distribution <span>·</span> Les artefacts IA apparaissent selon leur format OCI.</div>
+                </>
+            )}
+        </AppShell>
     );
+}
+
+function RepositoryCard({ name }: { name: string }) {
+    const href = '/repositories/' + name.split('/').map(encodeURIComponent).join('/');
+    return <Card href={href} label={'Ouvrir le dépôt ' + name} className="repo-card"><CardContent><div className="repo-card-top"><span className="repo-icon"><Box size={17} /></span><Badge color="gray" size="compact">OCI</Badge></div><CardTitle className="repo-name"><code>{name}</code></CardTitle><span className="repo-card-foot">Dépôt accessible <span aria-hidden="true">↗</span></span></CardContent></Card>;
 }

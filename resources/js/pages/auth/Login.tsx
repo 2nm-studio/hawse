@@ -1,46 +1,29 @@
-import { Form, Head, Link } from '@inertiajs/react';
+import { Form, Head } from '@inertiajs/react';
+import { Button } from '@/components/ui/button';
+import { Card, CardContent } from '@/components/ui/card';
+import { Checkbox } from '@/components/ui/checkbox';
+import { Field, FieldError, FieldGroup, FieldLabel } from '@/components/ui/field';
+import { Input } from '@/components/ui/input';
+import { PublicFlow } from '@/components/PublicFlow';
 
 export default function Login() {
     return (
-        <main className="auth-page">
+        <PublicFlow kind="login">
             <Head title="Connexion — Hawse" />
-            <div className="auth-panel">
-                <Link className="auth-brand" href="/">
-                    hawse.
-                </Link>
+            <Card className="auth-panel"><CardContent>
                 <h1>Bon retour.</h1>
                 <p>Connectez-vous à votre espace Hawse.</p>
                 <Form action="/login" method="post">
                     {({ errors, processing }) => (
-                        <>
-                            <label>
-                                Adresse e-mail
-                                <input name="email" type="email" autoComplete="email" required />
-                            </label>
-                            {errors.email && (
-                                <span className="auth-error" role="alert">
-                                    {errors.email}
-                                </span>
-                            )}
-                            <label>
-                                Mot de passe
-                                <input name="password" type="password" autoComplete="current-password" required />
-                            </label>
-                            {errors.password && (
-                                <span className="auth-error" role="alert">
-                                    {errors.password}
-                                </span>
-                            )}
-                            <label className="auth-remember">
-                                <input type="checkbox" name="remember" value="true" /> Se souvenir de moi
-                            </label>
-                            <button disabled={processing} type="submit">
-                                {processing ? 'Connexion…' : 'Se connecter'}
-                            </button>
-                        </>
+                        <FieldGroup>
+                            <Field><FieldLabel htmlFor="email">Adresse e-mail</FieldLabel><Input id="email" name="email" type="email" autoComplete="email" required />{errors.email && <FieldError>{errors.email}</FieldError>}</Field>
+                            <Field><FieldLabel htmlFor="password">Mot de passe</FieldLabel><Input id="password" name="password" type="password" autoComplete="current-password" required />{errors.password && <FieldError>{errors.password}</FieldError>}</Field>
+                            <Field orientation="horizontal" className="auth-remember"><Checkbox id="remember" name="remember" value="true" /><FieldLabel htmlFor="remember">Se souvenir de moi</FieldLabel></Field>
+                            <Button disabled={processing} type="submit">{processing ? 'Connexion…' : 'Se connecter'}</Button>
+                        </FieldGroup>
                     )}
                 </Form>
-            </div>
-        </main>
+            </CardContent></Card>
+        </PublicFlow>
     );
 }
