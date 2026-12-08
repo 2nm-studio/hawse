@@ -1,0 +1,42 @@
+"backlog/tasks/task-8 - Écrans-Fluid-en-Base-UI.md"
+  s_7cb232349c6b20::t_50bf0621eec798 21
+  s_7cb232349c6b20::t_3ba5e2bbe62c9c 20
+  s_7cb232349c6b20::t_863cc07a855ecc 5-6,33-40
+  s_7cb232349c6b20::t_c1626dda947c2f 23
+  s_7cb232349c6b20::t_6bc3f1818976f4 18
+  s_7cb232349c6b20::t_e821559e4497d3 15-16
+  s_7cb232349c6b20::t_d8ab3ef1dc99cf 4,8,30-31,41-52
+  s_7cb232349c6b20::t_d4659bf8cfe56b 17
+  s_7cb232349c6b20::t_ba1a1491ffdf24 19
+  s_7cb232349c6b20::t_2163c7dfd46777 22
+"backlog/tasks/task-34 - Refondre-l’architecture-d’information-et-l’expérience-Hawse.md"
+  s_7cb232349c6b20::t_94b42eea98c14b 112
+  s_7cb232349c6b20::t_ce622befbd5d79 144
+  s_7cb232349c6b20::t_529dd153bddb16 17-18
+  s_7cb232349c6b20::t_8bb191d3f271b7 145
+  s_7cb232349c6b20::t_34cac1de5cfa05 143
+  s_7cb232349c6b20::t_dd1504920a5337 8,182-187
+  s_7cb232349c6b20::t_8af0ce8784685e 19-34
+  s_7cb232349c6b20::t_e39dbc88a38227 122,124-125
+  s_7cb232349c6b20::t_d639813fb3c741 35-109,111,114-117,119-121,123,126-142,147-150
+  s_7cb232349c6b20::t_988c3c6f3fd493 146
+  s_7cb232349c6b20::t_bb5bcfad0d3f15 113,118
+  s_7cb232349c6b20::t_a2dd463754825c 1-7,9-16,151-181
+  s_7cb232349c6b20::t_c66bb2020e1527 110
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "53378106bd98205d32655cf9288f0685b25654a8",
+  "prompts": {},
+  "sessions": {
+    "s_7cb232349c6b20": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a24cc1-ba2d-7d81-be02-d53355275b9e",
+        "model": "gpt-6-luna"
+      },
+      "human_author": "Mahmoud <mahmoudnjoya99@gmail.com>"
+    }
+  }
+}
