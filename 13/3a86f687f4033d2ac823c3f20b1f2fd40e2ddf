@@ -1,0 +1,54 @@
+.agents/skills/ux-empty-states/SKILL.md
+  s_7cb232349c6b20::t_912dc65daa916e 1-103
+.agents/skills/ux-design-review/SKILL.md
+  s_7cb232349c6b20::t_912dc65daa916e 1-142
+.agents/skills/ux-error-recovery/SKILL.md
+  s_7cb232349c6b20::t_912dc65daa916e 1-132
+.agents/skills/ux-microcopy/SKILL.md
+  s_7cb232349c6b20::t_912dc65daa916e 1-117
+.agents/skills/ux-layout-spacing-grids/SKILL.md
+  s_7cb232349c6b20::t_912dc65daa916e 1-129
+"backlog/docs/product/doc-9 - Architecture-d’information-Hawse.md"
+  s_7cb232349c6b20::t_cb23c4525f2a1c 1-5,7,9
+  s_7cb232349c6b20::t_529dd153bddb16 6,8,10-142
+.agents/skills/ux-cards/SKILL.md
+  s_7cb232349c6b20::t_912dc65daa916e 1-110
+.agents/skills/ux-dashboard/SKILL.md
+  s_7cb232349c6b20::t_912dc65daa916e 1-115
+.agents/skills/ux-login-signup/SKILL.md
+  s_7cb232349c6b20::t_912dc65daa916e 1-139
+.agents/skills/ux-navigation/SKILL.md
+  s_7cb232349c6b20::t_912dc65daa916e 1-143
+skills-lock.json
+  s_7cb232349c6b20::t_912dc65daa916e 16-135
+.agents/skills/ux-search/SKILL.md
+  s_7cb232349c6b20::t_912dc65daa916e 1-124
+.impeccable/previews/hawse-palette-comparison.svg
+  s_7cb232349c6b20::t_f555caa1205822 1-116
+.agents/skills/ux-onboarding/SKILL.md
+  s_7cb232349c6b20::t_912dc65daa916e 1-121
+.agents/skills/ux-menus/SKILL.md
+  s_7cb232349c6b20::t_912dc65daa916e 1-121
+.agents/skills/ux-tables/SKILL.md
+  s_7cb232349c6b20::t_912dc65daa916e 1-124
+.agents/skills/ux-accessibility-audit/SKILL.md
+  s_7cb232349c6b20::t_912dc65daa916e 1-262
+.agents/skills/ux-information-architecture-audit/SKILL.md
+  s_7cb232349c6b20::t_912dc65daa916e 1-178
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "133a86f687f4033d2ac823c3f20b1f2fd40e2ddf",
+  "prompts": {},
+  "sessions": {
+    "s_7cb232349c6b20": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a24cc1-ba2d-7d81-be02-d53355275b9e",
+        "model": "gpt-6-luna"
+      },
+      "human_author": "Mahmoud <mahmoudnjoya99@gmail.com>"
+    }
+  }
+}
