@@ -1,0 +1,171 @@
+groma/systems/hawse/components/springs.md
+  s_7cb232349c6b20::t_5fd6ec784f0539 1-11
+groma/systems/hawse/components/fluid-hover-highlight.md
+  s_7cb232349c6b20::t_5fd6ec784f0539 1-13
+groma/systems/hawse/components/use-fluid-hover.md
+  s_7cb232349c6b20::t_5fd6ec784f0539 1-11
+groma/systems/hawse/components/checkbox.md
+  s_7cb232349c6b20::t_4d561f785b3c3e 1-8
+groma/systems/hawse/components/components-ui-button.md
+  s_7cb232349c6b20::t_89fac76ff91281 1-8
+groma/systems/hawse/components/components-ui-scroll-area.md
+  s_7cb232349c6b20::t_5ecb889ecb8d35 1-8
+groma/systems/hawse/components/components-ui-tooltip.md
+  s_7cb232349c6b20::t_35561279a9ed40 1-8
+groma/systems/hawse/components/select.md
+  s_7cb232349c6b20::t_456a134c4457c4 1-8
+groma/systems/hawse/components/acceptinvitation.md
+  s_7cb232349c6b20::t_635c472cd0e6a9 1-14
+groma/systems/hawse/components/appshell.md
+  s_26dedc453dcd51::t_6ea6af2d6f50af 1-8
+groma/systems/hawse/components/auth-invitations.md
+  s_26dedc453dcd51::t_0844cf7660df56 1-8
+groma/systems/hawse/components/badge.md
+  s_26dedc453dcd51::t_7c1b5a3c68a7e4 1-13
+groma/systems/hawse/components/banner.md
+  s_26dedc453dcd51::t_4f1fef745a28e3 1-13
+groma/systems/hawse/components/breadcrumb.md
+  s_26dedc453dcd51::t_24c549dc919a5f 1-13
+groma/systems/hawse/components/card.md
+  s_26dedc453dcd51::t_d0f95c8b6ac573 1-13
+groma/systems/hawse/components/catalog.md
+  s_26dedc453dcd51::t_df7ae7f8da3fe8 1-8
+groma/systems/hawse/components/command-menu.md
+  s_26dedc453dcd51::t_9943a83109f0d5 1-13
+groma/systems/hawse/components/components-appshell.md
+  s_26dedc453dcd51::t_bc208f59e08623 1-14
+groma/systems/hawse/components/dialog.md
+  s_26dedc453dcd51::t_206e01fd3b90dc 1-8
+groma/systems/hawse/components/elevated.md
+  s_26dedc453dcd51::t_9d2a9bcffe79fd 1-14
+groma/systems/hawse/components/field.md
+  s_26dedc453dcd51::t_7026bb9995c729 1-13
+groma/systems/hawse/components/input.md
+  s_26dedc453dcd51::t_bc3115b497df08 1-19
+groma/systems/hawse/components/invitation-acceptances.md
+  s_7cb232349c6b20::t_5125d432354af2 1-11
+groma/systems/hawse/components/invitation.md
+  s_7cb232349c6b20::t_1f0237214f7046 1-12
+groma/systems/hawse/components/invitations.md
+  s_7cb232349c6b20::t_f77549b2bf6b7e 1-11
+groma/systems/hawse/components/pages-auth-account.md
+  s_26dedc453dcd51::t_988c486e0acb67 1-14
+groma/systems/hawse/components/pages-auth-invitations.md
+  s_26dedc453dcd51::t_f4d89833cbd0af 1-14
+groma/systems/hawse/components/pages-error.md
+  s_26dedc453dcd51::t_d06fda12331535 1-14
+groma/systems/hawse/components/pages-registry-rules.md
+  s_26dedc453dcd51::t_28922e52a1f837 1-14
+groma/systems/hawse/components/popup.md
+  s_26dedc453dcd51::t_1c1878b0d120f8 1-11
+groma/systems/hawse/components/publicflow.md
+  s_26dedc453dcd51::t_975cb2e41c2227 1-14
+groma/systems/hawse/components/registry-access-rule.md
+  s_7cb232349c6b20::t_bb64f2ba2d97a7 1-12
+groma/systems/hawse/components/registry-catalog.md
+  s_26dedc453dcd51::t_f5f3e33699789f 1-14
+groma/systems/hawse/components/registry-repository.md
+  s_26dedc453dcd51::t_2aa56987029b1b 1-14
+groma/systems/hawse/components/registry-rules.md
+  s_7cb232349c6b20::t_be4c192ec2a6c9 1-11
+groma/systems/hawse/components/registry-tokens.md
+  s_7cb232349c6b20::t_a9450244016201 1-12
+groma/systems/hawse/components/registry.md
+  s_7cb232349c6b20::t_11e5317ced6e35 1-11
+groma/systems/hawse/components/repositories.md
+  s_7cb232349c6b20::t_6b2f3dacb6ef13 1-12
+groma/systems/hawse/components/repository.md
+  s_26dedc453dcd51::t_6cfe524bd91442 1-8
+groma/systems/hawse/components/rules.md
+  s_26dedc453dcd51::t_e36e3ab45cd0ec 1-8
+groma/systems/hawse/components/scroll-area.md
+  s_26dedc453dcd51::t_d5a6346e33b94a 1-8
+groma/systems/hawse/components/sidebar-core.md
+  s_26dedc453dcd51::t_fecf4ff3cdf1ba 1-8
+groma/systems/hawse/components/sidebar-menu.md
+  s_26dedc453dcd51::t_ee853b894884f7 1-8
+groma/systems/hawse/components/sidebar.md
+  s_26dedc453dcd51::t_95f16e3eac09df 1-8
+groma/systems/hawse/components/surface-classes.md
+  s_26dedc453dcd51::t_6dabbb22e05325 1-11
+groma/systems/hawse/components/surface-context.md
+  s_26dedc453dcd51::t_dcb13f36adcdeb 1-13
+groma/systems/hawse/components/table.md
+  s_26dedc453dcd51::t_a75baa190315ec 1-13
+groma/systems/hawse/components/tabs.md
+  s_26dedc453dcd51::t_4b3cedad278096 1-8
+groma/systems/hawse/components/textarea.md
+  s_26dedc453dcd51::t_89f748fb55b55d 1-13
+groma/systems/hawse/components/tooltip.md
+  s_26dedc453dcd51::t_064eee527689af 1-8
+groma/systems/hawse/components/ui-button.md
+  s_26dedc453dcd51::t_e18981a8e7087c 1-8
+groma/systems/hawse/components/ui-checkbox.md
+  s_26dedc453dcd51::t_4ac088c66543f6 1-13
+groma/systems/hawse/components/ui-dialog.md
+  s_26dedc453dcd51::t_ed478159e58892 1-19
+groma/systems/hawse/components/ui-font-weight.md
+  s_26dedc453dcd51::t_ac0649cb4cfd96 1-8
+groma/systems/hawse/components/ui-icon-context.md
+  s_26dedc453dcd51::t_6a8bbf61b5848e 1-8
+groma/systems/hawse/components/ui-scroll-area.md
+  s_26dedc453dcd51::t_c8dfe411f3da51 1-13
+groma/systems/hawse/components/ui-select.md
+  s_26dedc453dcd51::t_92425270e9cca9 1-13
+groma/systems/hawse/components/ui-shape-context.md
+  s_26dedc453dcd51::t_1c89473b5eabe9 1-8
+groma/systems/hawse/components/ui-sidebar-core.md
+  s_26dedc453dcd51::t_d79f52238cbf63 1-13
+groma/systems/hawse/components/ui-sidebar-menu.md
+  s_26dedc453dcd51::t_643ea5befb18e6 1-13
+groma/systems/hawse/components/ui-sidebar.md
+  s_26dedc453dcd51::t_094a2b663bca0e 1-13
+groma/systems/hawse/components/ui-size-context.md
+  s_26dedc453dcd51::t_a54e2dd383a22e 1-8
+groma/systems/hawse/components/ui-tabs.md
+  s_26dedc453dcd51::t_4756a120ac5004 1-19
+groma/systems/hawse/components/ui-tooltip.md
+  s_26dedc453dcd51::t_26e6683dc8e6d4 1-13
+groma/systems/hawse/components/ui-type-scale.md
+  s_26dedc453dcd51::t_a8b9fbf3c832d1 1-8
+groma/systems/hawse/components/ui-utils.md
+  s_26dedc453dcd51::t_79301b99b20099 1-8
+groma/systems/hawse/components/use-keyboard-nav-gate.md
+  s_26dedc453dcd51::t_da4819a2bf6be1 1-12
+groma/systems/hawse/components/use-merge-split.md
+  s_26dedc453dcd51::t_c197505fe784c9 1-13
+groma/systems/hawse/components/use-touch-primary.md
+  s_1685a7c5e56245::t_c74f537edd6fc3 1-14
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "77cd8ec64d0a14e89237a1c262ce9c4e8bcc8180",
+  "prompts": {},
+  "sessions": {
+    "s_1685a7c5e56245": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a25664-0123-74e3-9678-2dfbb5391382",
+        "model": "unknown"
+      },
+      "human_author": "Mahmoud <mahmoudnjoya99@gmail.com>"
+    },
+    "s_26dedc453dcd51": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a255b9-5175-7560-b15a-640973a69fa5",
+        "model": "unknown"
+      },
+      "human_author": "Mahmoud <mahmoudnjoya99@gmail.com>"
+    },
+    "s_7cb232349c6b20": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a24cc1-ba2d-7d81-be02-d53355275b9e",
+        "model": "gpt-6-luna"
+      },
+      "human_author": "Mahmoud <mahmoudnjoya99@gmail.com>"
+    }
+  }
+}
