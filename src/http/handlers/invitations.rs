@@ -20,7 +20,8 @@ pub struct NewInvitation {
 pub async fn index(user: Authenticated<User>) -> laravel::Result<Page> {
     user.authorize(UserPolicy::invite, ()).await?;
     let invitations = Invitation::query().get().await?;
-    Ok(inertia::render("auth/Invitations", props! { invitations }))
+    let members = User::query().order_by(User::name).get().await?;
+    Ok(inertia::render("auth/Invitations", props! { invitations, members }))
 }
 
 pub async fn store(user: Authenticated<User>, Valid(input): Valid<NewInvitation>) -> laravel::Result<Redirect> {
