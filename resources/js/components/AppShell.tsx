@@ -1,23 +1,23 @@
 import { Head, Link, router } from '@inertiajs/react';
-import { Activity, ArrowUpRight, Box, CircleHelp, Fingerprint, Home, Layers3, Search, Settings2, ShieldCheck, Sparkles, Users, UserRound } from 'lucide-react';
+import { Activity, Box, CircleHelp, Fingerprint, Home, Layers3, Search, Settings2, ShieldCheck, Sparkles, Users, UserRound } from 'lucide-react';
 import { useMemo, useState, type ReactNode } from 'react';
+import { HawseCopilotPanel } from '@/components/HawseCopilotPanel';
+import { useHawseCopilot } from '@/components/HawseCopilotProvider';
 import { Badge } from '@/components/ui/badge';
 import { Button } from '@/components/ui/button';
 import { CommandMenu, CommandMenuDialog, CommandMenuEmpty, CommandMenuFooter, CommandMenuInput, CommandMenuList } from '@/components/ui/command-menu';
-import { Dialog, DialogContent, DialogDescription, DialogFooter, DialogHeader, DialogTitle, DialogTrigger } from '@/components/ui/dialog';
-import { Input } from '@/components/ui/input';
 import {
     Sidebar, SidebarContent, SidebarFooter, SidebarGroup, SidebarGroupContent, SidebarGroupLabel,
-    SidebarHeader, SidebarInset, SidebarMenu, SidebarMenuBadge, SidebarMenuButton, SidebarMenuItem, SidebarProvider,
+    SidebarHeader, SidebarInset, SidebarMenu, SidebarMenuBadge, SidebarMenuButton, SidebarMenuItem, SidebarProvider, SidebarTrigger,
 } from '@/components/ui/sidebar';
 import { Breadcrumb, BreadcrumbItem, BreadcrumbLink, BreadcrumbList, BreadcrumbPage } from '@/components/ui/breadcrumb';
 
 type Section = 'overview' | 'access-rules' | 'access-members' | 'explore';
 
 const navigation: { label: string; href: string; section: Section; icon: typeof Home; group: string }[] = [
-    { label: 'Vue d’ensemble', href: '/account', section: 'overview', icon: Home, group: 'Espace' },
+    { label: 'Compte', href: '/account', section: 'overview', icon: Home, group: 'Espace' },
     { label: 'Règles d’accès', href: '/registry/rules', section: 'access-rules', icon: ShieldCheck, group: 'Accès au registre' },
-    { label: 'Membres & invitations', href: '/invitations', section: 'access-members', icon: Users, group: 'Accès au registre' },
+    { label: 'Membres', href: '/invitations', section: 'access-members', icon: Users, group: 'Accès au registre' },
     { label: 'Catalogue', href: '/repositories', section: 'explore', icon: Box, group: 'Explorer' },
 ];
 
@@ -26,95 +26,106 @@ export function AppShell({ active, title, eyebrow, description, name, registryVe
     registryVersion?: 'V2' | 'V3'; children: ReactNode;
 }) {
     const [searchOpen, setSearchOpen] = useState(false);
-    const [copilotOpen, setCopilotOpen] = useState(false);
+    const { open: copilotOpen, toggle: toggleCopilot, setOpen: setCopilotOpen } = useHawseCopilot();
+
     const commandItems = useMemo(() => navigation.map((item) => ({
         value: item.href, label: item.label, description: item.group, group: item.group, icon: item.icon,
     })), []);
 
     return (
-        <SidebarProvider className="console-shell" persist={false} shortcut={null} mobileBreakpoint={0}>
+        <SidebarProvider className="console-shell" persist defaultOpen peek="hover" width="17rem">
             <Head title={title + ' — Hawse'} />
-            <Sidebar className="console-sidebar" collapsible="none" rail={false}>
-                <SidebarHeader className="console-sidebar-header">
-                    <Link className="console-brand" href="/account" aria-label="Hawse, vue d’ensemble">
+            <Sidebar variant="sidebar" collapsible="offcanvas" rail={false}>
+                <SidebarHeader className="console-sidebar-header gap-3 p-2">
+                    <Link className="console-brand px-2" href="/account" aria-label="Hawse, vue d’ensemble">
                         <span className="brand-mark"><span /><span /><span /></span>
                         <span>hawse<span className="brand-period">.</span></span>
                     </Link>
-                    <div className="registry-connection" aria-label={'Registre connecté, Distribution ' + registryVersion}>
-                        <span className="registry-switcher-icon"><Layers3 size={17} /></span>
-                        <span><strong>Registre connecté</strong><small>Distribution · {registryVersion}</small></span>
+                    <div className="registry-status" aria-label={'Registre Distribution ' + registryVersion}>
+                        <span className="registry-status-icon" aria-hidden><Layers3 size={16} /></span>
+                        <span className="registry-status-label">Distribution · {registryVersion}</span>
                         <Badge color="green" size="compact">Connecté</Badge>
                     </div>
                 </SidebarHeader>
-                <SidebarContent className="console-nav">
-                    <SidebarGroup><SidebarGroupLabel>ESPACE</SidebarGroupLabel>
+                <SidebarContent>
+                    <SidebarGroup>
+                        <SidebarGroupLabel>Espace</SidebarGroupLabel>
                         <SidebarGroupContent><SidebarMenu><NavItem item={navigation[0]} active={active} /></SidebarMenu></SidebarGroupContent>
                     </SidebarGroup>
-                    <SidebarGroup><SidebarGroupLabel>ACCÈS AU REGISTRE</SidebarGroupLabel>
+                    <SidebarGroup>
+                        <SidebarGroupLabel>Accès au registre</SidebarGroupLabel>
                         <SidebarGroupContent><SidebarMenu>
                             <NavItem item={navigation[1]} active={active} />
                             <NavItem item={navigation[2]} active={active} />
                         </SidebarMenu></SidebarGroupContent>
                     </SidebarGroup>
-                    <SidebarGroup><SidebarGroupLabel>EXPLORER</SidebarGroupLabel>
+                    <SidebarGroup>
+                        <SidebarGroupLabel>Explorer</SidebarGroupLabel>
                         <SidebarGroupContent><SidebarMenu>
                             <NavItem item={navigation[3]} active={active} />
                             <PreviewItem href="/account#activity" label="Activité" icon={Activity} />
                         </SidebarMenu></SidebarGroupContent>
                     </SidebarGroup>
-                    <SidebarGroup><SidebarGroupLabel>GOUVERNANCE <Badge color="gray" size="compact">Aperçu</Badge></SidebarGroupLabel>
+                    <SidebarGroup>
+                        <SidebarGroupLabel>Gouvernance · aperçu</SidebarGroupLabel>
                         <SidebarGroupContent><SidebarMenu>
                             <PreviewItem href="/account#machine-access" label="Accès CI" icon={Fingerprint} />
                             <PreviewItem href="/account#policy-preview" label="Tester une règle" icon={Settings2} />
                         </SidebarMenu></SidebarGroupContent>
                     </SidebarGroup>
                 </SidebarContent>
-                <SidebarFooter className="sidebar-bottom">
-                    <Dialog open={copilotOpen} onOpenChange={setCopilotOpen}>
-                        <DialogTrigger render={<Button variant="secondary" className="copilot-link" leadingIcon={Sparkles} trailingIcon={ArrowUpRight} aria-label="Ouvrir le copilote Hawse">
-                            <span className="copilot-label"><strong>Copilote Hawse</strong><small>Exploration · aperçu</small></span>
-                        </Button>} />
-                        <DialogContent className="copilot-dialog">
-                            <DialogHeader>
-                                <div className="copilot-dialog-heading"><Sparkles size={18} /><Badge color="cyan" size="compact">Aperçu</Badge></div>
-                                <DialogTitle>Copilote Hawse</DialogTitle>
-                                <DialogDescription>Une question sur vos accès ou vos artefacts&nbsp;?</DialogDescription>
-                            </DialogHeader>
-                            <div className="copilot-body">
-                                <Button variant="secondary" className="copilot-suggestion" leadingIcon={ShieldCheck}>Qui peut publier dans le registre&nbsp;?</Button>
-                                <Button variant="secondary" className="copilot-suggestion" leadingIcon={Box}>Où trouver les modèles disponibles&nbsp;?</Button>
-                                <p className="copilot-note">Le copilote est une piste d’évolution. Il ne consulte pas encore votre registre.</p>
-                            </div>
-                            <DialogFooter>
-                                <Input disabled placeholder="Le copilote sera bientôt disponible" aria-label="Message au copilote" />
-                                <Button disabled variant="secondary" size="icon" aria-label="Envoyer"><ArrowUpRight size={16} /></Button>
-                            </DialogFooter>
-                        </DialogContent>
-                    </Dialog>
-                    <SidebarMenu><SidebarMenuItem><SidebarMenuButton render={<Link href="/" />} icon={CircleHelp}>À propos de Hawse</SidebarMenuButton></SidebarMenuItem></SidebarMenu>
-                    <SidebarMenu><SidebarMenuItem><SidebarMenuButton disabled icon={UserRound} className="sidebar-profile">
-                        <span className="sidebar-profile-label"><strong>{name ?? 'Votre espace'}</strong><small>Compte utilisateur</small></span>
-                    </SidebarMenuButton></SidebarMenuItem></SidebarMenu>
+                <SidebarFooter className="sidebar-bottom p-2">
+                    <SidebarMenu className="sidebar-footer-about">
+                        <SidebarMenuItem><SidebarMenuButton render={<Link href="/" />} icon={CircleHelp}>À propos de Hawse</SidebarMenuButton></SidebarMenuItem>
+                    </SidebarMenu>
+                    <div className="sidebar-footer-account">
+                        <SidebarMenu>
+                            <SidebarMenuItem>
+                                <SidebarMenuButton render={<Link href="/account" />} icon={UserRound} className="sidebar-profile" isActive={active === 'overview'}>
+                                    <span className="sidebar-profile-label">
+                                        <strong>{name ?? 'Votre espace'}</strong>
+                                        <small>Aperçu et raccourcis</small>
+                                    </span>
+                                </SidebarMenuButton>
+                            </SidebarMenuItem>
+                        </SidebarMenu>
+                    </div>
                 </SidebarFooter>
             </Sidebar>
             <SidebarInset className="console-main">
                 <header className="console-topbar">
-                    <Breadcrumb><BreadcrumbList>
-                        <BreadcrumbItem><BreadcrumbLink href="/account">Hawse</BreadcrumbLink></BreadcrumbItem>
-                        <BreadcrumbItem><BreadcrumbPage>{title}</BreadcrumbPage></BreadcrumbItem>
-                    </BreadcrumbList></Breadcrumb>
+                    <div className="console-topbar-start">
+                        <SidebarTrigger aria-label="Afficher ou masquer la navigation" />
+                        <Breadcrumb>
+                            <BreadcrumbList>
+                                <BreadcrumbItem><BreadcrumbLink href="/account">Hawse</BreadcrumbLink></BreadcrumbItem>
+                                <BreadcrumbItem><BreadcrumbPage>{title}</BreadcrumbPage></BreadcrumbItem>
+                            </BreadcrumbList>
+                        </Breadcrumb>
+                    </div>
                     <div className="topbar-actions">
-                        <Button type="button" variant="secondary" className="command-search" onClick={() => setSearchOpen(true)} leadingIcon={Search} shortcut="mod+k" aria-label="Rechercher une page">Rechercher une page</Button>
+                        <Button
+                            type="button"
+                            variant={copilotOpen ? 'secondary' : 'tertiary'}
+                            size="compact"
+                            onClick={toggleCopilot}
+                            aria-label={copilotOpen ? 'Fermer le copilote Hawse' : 'Ouvrir le copilote Hawse'}
+                            aria-expanded={copilotOpen}
+                            leadingIcon={Sparkles}
+                        >
+                            Copilote
+                        </Button>
+                        <Button type="button" variant="secondary" size="compact" className="command-search" onClick={() => setSearchOpen(true)} leadingIcon={Search} shortcut="mod+k" aria-label="Rechercher une page">Rechercher</Button>
                     </div>
                 </header>
                 <main className="console-content">
-                    <div className="page-heading">
+                    <div className="page-heading page-heading-simple">
                         <div><p className="page-eyebrow">{eyebrow}</p><h1>{title}</h1><p className="page-description">{description}</p></div>
-                        <Badge color="green" className="environment-badge"><span className="status-dot" /> Distribution · {registryVersion}</Badge>
                     </div>
                     {children}
                 </main>
             </SidebarInset>
+            <HawseCopilotPanel open={copilotOpen} onOpenChange={setCopilotOpen} />
             <CommandMenuDialog open={searchOpen} onOpenChange={setSearchOpen} title="Recherche Hawse" description="Rechercher les pages de la console">
                 <CommandMenu items={commandItems} onSelect={(item) => { setSearchOpen(false); router.visit(item.value); }} className="command-menu-content">
                     <CommandMenuInput placeholder="Que souhaitez-vous ouvrir ?" />
@@ -133,5 +144,5 @@ function NavItem({ item, active }: { item: (typeof navigation)[number]; active: 
 
 function PreviewItem({ href, label, icon }: { href: string; label: string; icon: typeof Home }) {
     const Icon = icon;
-    return <SidebarMenuItem><SidebarMenuButton render={<Link href={href} />} icon={Icon}>{label}<SidebarMenuBadge><Badge color="gray" size="compact">Aperçu</Badge></SidebarMenuBadge></SidebarMenuButton></SidebarMenuItem>;
+    return <SidebarMenuItem><SidebarMenuButton render={<Link href={href} />} icon={Icon}>{label}<SidebarMenuBadge>Aperçu</SidebarMenuBadge></SidebarMenuButton></SidebarMenuItem>;
 }
