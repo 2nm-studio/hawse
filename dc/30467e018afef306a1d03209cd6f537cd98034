@@ -1,0 +1,16 @@
+resources/js/lib/registry-rights.tsx
+  h_67b583662427de 1-25
+resources/js/pages/registry/Rules.tsx
+  h_67b583662427de 3,8,12-13,19-20,23-106,108-146,149-150,153
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "dc30467e018afef306a1d03209cd6f537cd98034",
+  "prompts": {},
+  "humans": {
+    "h_67b583662427de": {
+      "author": "Mahmoud <mahmoudnjoya99@gmail.com>"
+    }
+  }
+}
