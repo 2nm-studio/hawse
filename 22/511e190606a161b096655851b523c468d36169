@@ -1,0 +1,19 @@
+"backlog/tasks/task-34 - Refondre-l’architecture-d’information-et-l’expérience-Hawse.md"
+  s_c22fef1822e3fd::t_37a04d7cb4ab07 8,187-188
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "22511e190606a161b096655851b523c468d36169",
+  "prompts": {},
+  "sessions": {
+    "s_c22fef1822e3fd": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "ddc60498-ddb3-46f7-adc4-68a5fa8551e9",
+        "model": "headless"
+      },
+      "human_author": "Mahmoud <mahmoudnjoya99@gmail.com>"
+    }
+  }
+}
