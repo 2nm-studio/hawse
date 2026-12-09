@@ -1,0 +1,31 @@
+resources/js/components/ui/chat-message.tsx
+  s_c22fef1822e3fd::t_b33c3686670910 1-157
+resources/js/components/ui/input-message.tsx
+  s_c22fef1822e3fd::t_b33c3686670910 1-1441
+resources/js/components/ui/message-scroller.tsx
+  s_c22fef1822e3fd::t_b33c3686670910 1-476
+package.json
+  s_c22fef1822e3fd::t_cc27c21e8d8157 53
+  s_c22fef1822e3fd::t_dc7675778f9667 27-28,37
+  s_c22fef1822e3fd::t_cb038890587d59 18-19
+resources/js/components/ui/file-thumbnail.tsx
+  s_c22fef1822e3fd::t_b33c3686670910 1-249
+bun.lock
+  s_c22fef1822e3fd::t_7192b57c70eb88 12-13,22,38,177-200,291-328,477-478,831-832
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "33f70c86e700c7375aa202dba851a6f42ecb26fc",
+  "prompts": {},
+  "sessions": {
+    "s_c22fef1822e3fd": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "ddc60498-ddb3-46f7-adc4-68a5fa8551e9",
+        "model": "headless"
+      },
+      "human_author": "Mahmoud <mahmoudnjoya99@gmail.com>"
+    }
+  }
+}
