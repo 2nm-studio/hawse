@@ -1,0 +1,14 @@
+resources/js/components/AppShell.tsx
+  h_67b583662427de 2,4-5,11,18,20,29-30,36,38-40,44-46,50-52,55-56,62-63,69-70,77-92,97-105,107-118,122,128,147-148
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "0773a339a8546401928618e255a76ac20fcefede",
+  "prompts": {},
+  "humans": {
+    "h_67b583662427de": {
+      "author": "Mahmoud <mahmoudnjoya99@gmail.com>"
+    }
+  }
+}
