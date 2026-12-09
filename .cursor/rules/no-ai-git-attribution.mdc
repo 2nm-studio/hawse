@@ -1,0 +1,13 @@
+---
+description: Never attribute git commits to AI tools or agents
+alwaysApply: true
+---
+
+# Git commits — aucune attribution IA
+
+Lors de `git commit` pour ce projet :
+
+- N’ajoute **jamais** de ligne `Co-authored-by:` (ni Cursor, ni Copilot, ni Claude, ni autre agent ou outil).
+- N’utilise **pas** `--trailer` pour un co-auteur.
+- Ne modifie **pas** `user.name` / `user.email` git : seul l’utilisateur est auteur et committer.
+- Les messages restent des Conventional Commits factuels, sans mention d’IA dans le titre ou le corps.
