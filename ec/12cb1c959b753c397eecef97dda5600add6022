@@ -1,0 +1,78 @@
+resources/css/app.css
+  s_c22fef1822e3fd::t_b947c434dc9ca4 1418
+  s_c22fef1822e3fd::t_624509c280e08c 1420-1421
+  s_c22fef1822e3fd::t_822ac4a81fa349 1109
+  s_c22fef1822e3fd::t_eb2bba88ed34e7 1446,1448-1453
+  s_c22fef1822e3fd::t_7ad917958d4ae4 1143-1144
+  s_c22fef1822e3fd::t_aec80ee4e85062 1260
+  s_c22fef1822e3fd::t_38aca16fcc08a3 1092-1096
+  s_c22fef1822e3fd::t_87c68f5c0aada2 1191
+  s_c22fef1822e3fd::t_0e6046198935dd 1243
+  s_c22fef1822e3fd::t_b4ce8c6daa84a0 1040,1043
+  s_c22fef1822e3fd::t_5f3772efe4132a 1235-1238
+  s_c22fef1822e3fd::t_e9bb6daa33618f 1459-1461,1463
+  s_c22fef1822e3fd::t_fdf4c162dc79fd 1166-1172
+  s_c22fef1822e3fd::t_258993d9cc1dfc 1250
+  s_c22fef1822e3fd::t_2ab0216aa5f163 1422-1423,1428-1433,1435
+  s_c22fef1822e3fd::t_7b869ea4b1ab8a 1048-1063
+  s_c22fef1822e3fd::t_ae095a4e7a2f33 1045
+  s_c22fef1822e3fd::t_c4ff33a93a7b3c 1047
+  s_c22fef1822e3fd::t_2c18d8bdc2fe1b 1475-1476,1479-1481
+  s_c22fef1822e3fd::t_90007ab6849794 1097
+  s_c22fef1822e3fd::t_3f8e9ba2658bb4 1065
+  s_c22fef1822e3fd::t_725a123b16e25f 1070-1078
+  s_c22fef1822e3fd::t_fb486ccedb6e3c 1255
+  s_c22fef1822e3fd::t_9268f8adbca3a5 1177
+  s_c22fef1822e3fd::t_2c9297becba75f 1079-1082
+  s_c22fef1822e3fd::t_461ebdfe159ab7 1462,1464-1465
+  s_c22fef1822e3fd::t_5d214125d54095 1102
+  s_c22fef1822e3fd::t_ef06605a12a607 1518
+  s_c22fef1822e3fd::t_53f84c59326b50 1485-1486
+  s_c22fef1822e3fd::t_d5ce9d0432598e 1083-1085
+  s_c22fef1822e3fd::t_38c3fea9b7bd11 1442-1445
+  s_c22fef1822e3fd::t_aa92b00858f0e2 1467
+  s_c22fef1822e3fd::t_f29a83270a2890 1123-1124,1126
+  s_c22fef1822e3fd::t_e105d5391492af 1125
+  s_c22fef1822e3fd::t_da11790b36037e 1154,1157
+  s_c22fef1822e3fd::t_0d3b499552bbc2 1042,1044
+  s_c22fef1822e3fd::t_fa7671e8b00627 1103-1104,1106,1108
+  s_c22fef1822e3fd::t_3297e33bc7d3a2 1196
+  s_c22fef1822e3fd::t_5ecc5a62a99a69 1224
+  s_c22fef1822e3fd::t_c76ac2222308ee 1119-1122
+  s_c22fef1822e3fd::t_ef921722b21a58 1087
+  s_c22fef1822e3fd::t_26f5e8d6a63504 1153,1155-1156,1158
+  s_c22fef1822e3fd::t_aa600747b4b6e0 1471-1474,1477-1478
+  s_c22fef1822e3fd::t_3ad281d78047cc 1069
+  s_c22fef1822e3fd::t_d3589df75a814c 1424-1427
+  s_c22fef1822e3fd::t_58305d5236a722 1276
+  s_c22fef1822e3fd::t_ce280c8ded57d1 1068
+  s_c22fef1822e3fd::t_64c7119b686e65 1105,1107,1110-1118
+  s_c22fef1822e3fd::t_199e8e3919fab9 1454-1457
+  s_c22fef1822e3fd::t_80575d2baca934 1274
+  s_c22fef1822e3fd::t_bc5ba59b900e2a 1160-1165
+  s_c22fef1822e3fd::t_3a148e8daeb79d 1491-1504
+  s_c22fef1822e3fd::t_8ad8c556e537b4 1434
+  s_c22fef1822e3fd::t_e2219d965e0498 1286
+  s_c22fef1822e3fd::t_83cfb8a29a0dc8 1482
+  s_c22fef1822e3fd::t_7a518f0d570df5 1184-1185
+  s_c22fef1822e3fd::t_0a40cceff39153 1032-1039
+  s_c22fef1822e3fd::t_0e078d216bdcd6 1199
+  s_c22fef1822e3fd::t_98dce9fc4f6c8c 1447
+  s_c22fef1822e3fd::t_e19ae523cd28af 1419
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "ec12cb1c959b753c397eecef97dda5600add6022",
+  "prompts": {},
+  "sessions": {
+    "s_c22fef1822e3fd": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "ddc60498-ddb3-46f7-adc4-68a5fa8551e9",
+        "model": "headless"
+      },
+      "human_author": "Mahmoud <mahmoudnjoya99@gmail.com>"
+    }
+  }
+}
