@@ -5,7 +5,7 @@ status: In Progress
 assignee:
   - '@codex'
 created_date: '2026-12-08T15:58:28Z'
-updated_date: '2026-12-08T18:46:24Z'
+updated_date: '2026-12-08T20:23:17Z'
 labels: []
 milestone: m-0
 dependencies: []
@@ -184,4 +184,6 @@ Les pages actuelles partagent un panneau centré qui ne reflète pas le rôle ce
 
 <!-- SECTION:NOTES:BEGIN -->
 Revue Fluid : conversion des pages hors Welcome et corrections visuelles du shell, des liens et de l’état 404. Navigation Règles / Membres distincte, registre Distribution V3 affiché sans sélecteur. Vérifié dans Chrome : vue d’ensemble, règles, invitations, catalogue (état non configuré), 404 ; navigation clavier dans le sélecteur, la recherche et le dialogue du copilote. bun run types:check et bun run build passent ; aucun test automatisé lancé. La tâche reste en cours pour les pages et parcours qui ne sont pas accessibles visuellement dans la session authentifiée.
+
+Alignement visuel Fluid (Cursor): consolidation CSS app.css (suppression nav morte, typo 7-10px → tokens --fs-*, topbar/content padding 42px alignés), AppShell SidebarMenuBadge texte seul, AppProviders MotionConfig+ShapeProvider, parcours publics plancher typo. bun run types:check et bun run build OK.
 <!-- SECTION:NOTES:END -->
