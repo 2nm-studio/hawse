@@ -1,0 +1,16 @@
+resources/js/pages/auth/Invitations.tsx
+  h_67b583662427de 3,8,12,14,17-18,20,22-149,151-188,191
+src/http/handlers/invitations.rs
+  h_67b583662427de 23-24
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "d4a8175eb1fc4b7b8f56a929ca5307478259ed84",
+  "prompts": {},
+  "humans": {
+    "h_67b583662427de": {
+      "author": "Mahmoud <mahmoudnjoya99@gmail.com>"
+    }
+  }
+}
