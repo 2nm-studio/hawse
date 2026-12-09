@@ -1,0 +1,32 @@
+groma/systems/hawse/components/appproviders.md
+  h_67b583662427de 1-14
+groma/systems/hawse/components/chat-message.md
+  h_67b583662427de 1-13
+groma/systems/hawse/components/file-thumbnail.md
+  h_67b583662427de 1-13
+groma/systems/hawse/components/hawsecopilotpanel.md
+  h_67b583662427de 1-14
+groma/systems/hawse/components/hawsecopilotprovider.md
+  h_67b583662427de 1-13
+groma/systems/hawse/components/input-message.md
+  h_67b583662427de 1-13
+groma/systems/hawse/components/message-scroller.md
+  h_67b583662427de 1-13
+groma/systems/hawse/components/registry-rights.md
+  h_67b583662427de 1-14
+groma/systems/hawse/components/src-components-ui-button.md
+  h_67b583662427de 1-8
+groma/systems/hawse/components/src-components-ui-tooltip.md
+  h_67b583662427de 1-8
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "6160654fb3ffae86add4381fd3c5c5a5b05c2eab",
+  "prompts": {},
+  "humans": {
+    "h_67b583662427de": {
+      "author": "Mahmoud <mahmoudnjoya99@gmail.com>"
+    }
+  }
+}
