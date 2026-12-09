@@ -1,0 +1,33 @@
+resources/js/lib/font-weight.ts
+  s_c22fef1822e3fd::t_1ae96d373ea850 2-4
+resources/js/lib/icon-context.tsx
+  s_c22fef1822e3fd::t_e1068070bcd7c2 1,17,20-88,95-97,106-120,123-190,204-205,213-214,225-233
+resources/js/lib/key-cap.tsx
+  s_c22fef1822e3fd::t_c8607dd756df97 1-2,7,10-11,16-17,23,27-29,35,39,43-50,52-54,57-60,65-79,81
+resources/js/lib/omit.ts
+  s_c22fef1822e3fd::t_864a637c0bffb0 1-7
+resources/js/lib/shape-context.tsx
+  s_c22fef1822e3fd::t_d747c970845cdf 1,3-12,14,17-33,43-48,52-95,99-101,111-113,120,124-126,129-153,155,157-185
+resources/js/lib/size-context.tsx
+  s_c22fef1822e3fd::t_afd5c9ccf056ae 1,4-20,22,25-62,66-98,104-115,119-121,128-129,134,138-140,144-146,148-152,154-156,158-167,169-172,174,178-195
+resources/js/lib/type-scale.ts
+  s_c22fef1822e3fd::t_1188077911db5d 1,5-6,11-12,16-46,56-59,71-86,92-93,100
+resources/js/lib/utils.ts
+  s_c22fef1822e3fd::t_90a2ebff8c7405 1
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "b7fe8cc30b9eb5a2f4b5a95240a78b806bfb2fe8",
+  "prompts": {},
+  "sessions": {
+    "s_c22fef1822e3fd": {
+      "agent_id": {
+        "tool": "cursor",
+        "id": "ddc60498-ddb3-46f7-adc4-68a5fa8551e9",
+        "model": "headless"
+      },
+      "human_author": "Mahmoud <mahmoudnjoya99@gmail.com>"
+    }
+  }
+}
