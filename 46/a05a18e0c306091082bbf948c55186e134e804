@@ -1,0 +1,22 @@
+"backlog/tasks/task-14 - Page-dépôt.md"
+  s_7fbf8ac3460014::t_fd959185fc70a2 8,31,63-64
+tests/registry_access.rs
+  s_7fbf8ac3460014::t_79672810a36703 439-445,451,458-474
+  s_7fbf8ac3460014::t_ea7d9a3e4b6b1f 475
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "46a05a18e0c306091082bbf948c55186e134e804",
+  "prompts": {},
+  "sessions": {
+    "s_7fbf8ac3460014": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a25baf-3e9d-7861-9f82-cf8fb6aafbcb",
+        "model": "gpt-6-luna"
+      },
+      "human_author": "Mahmoud <mahmoudnjoya99@gmail.com>"
+    }
+  }
+}
