@@ -51,6 +51,7 @@ async fn users_can_register_and_log_out(app: Application) -> laravel::Result<()>
 
 #[laravel::test]
 async fn users_can_log_in_and_wrong_password_is_rejected(app: Application) -> laravel::Result<()> {
+    let mail = mail::fake();
     let user = create!(User::factory() { password: "password123" }).await?;
     app.post("/login")
         .from("/login")
@@ -58,13 +59,62 @@ async fn users_can_log_in_and_wrong_password_is_rejected(app: Application) -> la
         .await
         .assert_redirect_back_with_errors(&["username"])
         .assert_guest();
-    app.post("/login")
+    let login = app
+        .post("/login")
         .form([("username", user.username.as_str()), ("password", "password123")])
+        .await;
+    login.assert_redirect().assert_guest();
+    let challenge_url = login.header("location").unwrap().to_owned();
+    app.get(&challenge_url)
+        .await
+        .assert_inertia()
+        .component("auth/LoginCode");
+    let messages = mail.sent::<mail::Message>();
+    assert_eq!(messages.len(), 1);
+    let code = messages[0]
+        .text()
+        .unwrap()
+        .split("Code : ")
+        .nth(1)
+        .unwrap()
+        .split_whitespace()
+        .next()
+        .unwrap()
+        .to_owned();
+    app.post(&challenge_url)
+        .from(&challenge_url)
+        .form([("code", "INVALID1")])
+        .await
+        .assert_redirect_back_with_errors(&["code"])
+        .assert_guest();
+    app.post(&challenge_url)
+        .form([("code", code.as_str())])
         .await
         .assert_redirect_to("/account")
         .assert_authenticated_as(&user);
-    app.post("/login")
+    app.post(&challenge_url)
+        .form([("code", code.as_str())])
+        .await
+        .assert_not_found();
+
+    let email_login = app
+        .post("/login")
         .form([("username", user.email.as_str()), ("password", "password123")])
+        .await;
+    let email_challenge_url = email_login.header("location").unwrap().to_owned();
+    let messages = mail.sent::<mail::Message>();
+    let email_code = messages[1]
+        .text()
+        .unwrap()
+        .split("Code : ")
+        .nth(1)
+        .unwrap()
+        .split_whitespace()
+        .next()
+        .unwrap()
+        .to_owned();
+    app.post(&email_challenge_url)
+        .form([("code", email_code.as_str())])
         .await
         .assert_redirect_to("/account")
         .assert_authenticated_as(&user);
@@ -72,7 +122,46 @@ async fn users_can_log_in_and_wrong_password_is_rejected(app: Application) -> la
 }
 
 #[laravel::test]
+async fn login_codes_expire_after_five_failed_attempts(app: Application) -> laravel::Result<()> {
+    let mail = mail::fake();
+    let user = User::factory().create().await?;
+    let login = app
+        .post("/login")
+        .form([("username", user.username.as_str()), ("password", "password")])
+        .await;
+    let challenge_url = login.header("location").unwrap().to_owned();
+    let messages = mail.sent::<mail::Message>();
+    let code = messages[0]
+        .text()
+        .unwrap()
+        .split("Code : ")
+        .nth(1)
+        .unwrap()
+        .split_whitespace()
+        .next()
+        .unwrap()
+        .to_owned();
+
+    for _ in 0..5 {
+        app.post(&challenge_url)
+            .from(&challenge_url)
+            .form([("code", "WRONG123")])
+            .await
+            .assert_redirect_back_with_errors(&["code"])
+            .assert_guest();
+    }
+    app.get(&challenge_url).await.assert_not_found();
+    app.post(&challenge_url)
+        .form([("code", code.as_str())])
+        .await
+        .assert_too_many_requests();
+
+    Ok(())
+}
+
+#[laravel::test]
 async fn users_can_change_their_username_but_not_claim_another_users(app: Application) -> laravel::Result<()> {
+    let mail = mail::fake();
     let user = User::factory().create().await?;
     let other = User::factory().create().await?;
 
@@ -83,8 +172,23 @@ async fn users_can_change_their_username_but_not_claim_another_users(app: Applic
         .assert_redirect_to("/account");
     app.assert_database_has("users", json!({"id": user.id, "username": "new-name"}))
         .await;
-    app.post("/login")
+    let login = app
+        .post("/login")
         .form([("username", "new-name"), ("password", "password")])
+        .await;
+    let challenge_url = login.header("location").unwrap().to_owned();
+    let code = mail.sent::<mail::Message>()[0]
+        .text()
+        .unwrap()
+        .split("Code : ")
+        .nth(1)
+        .unwrap()
+        .split_whitespace()
+        .next()
+        .unwrap()
+        .to_owned();
+    app.post(&challenge_url)
+        .form([("code", code.as_str())])
         .await
         .assert_redirect_to("/account")
         .assert_authenticated_as(&user);

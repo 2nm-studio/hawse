@@ -25,7 +25,13 @@ pub fn routes(route: &mut Router) {
         route.get("/", welcome::show);
         route.middleware(RedirectIfAuthenticated).group(|route| {
             route.get("/login", sessions::create);
-            route.post("/login", sessions::store);
+            route
+                .post("/login", sessions::store)
+                .middleware(Throttle::per_minute(5).bucket("login"));
+            route.get("/login/code/{token}", sessions::code);
+            route
+                .post("/login/code/{token}", sessions::verify_code)
+                .middleware(Throttle::per_minute(20).bucket("login-code"));
         });
         route.middleware(Authenticate).group(|route| {
             route.get("/verify-email", verifications::notice);
