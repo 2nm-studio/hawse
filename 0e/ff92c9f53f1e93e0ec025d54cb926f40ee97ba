@@ -1,0 +1,51 @@
+resources/js/pages/registry/Tag.tsx
+  s_a7dc29cf6d3c98::t_81960e06f6413a 2,8-16,18-27,30-40,52-62,64,66-86,89,92,101,103,105,109,112-113,117,119,122,125-127,129,131-145
+  s_a7dc29cf6d3c98::t_5c7c294a5a2f55 28-29,88,120
+  s_7fbf8ac3460014::t_fb404cc3892d3c 123-124,128
+  s_a7dc29cf6d3c98::t_bebd16e04de6b7 130
+tests/registry_access.rs
+  s_a7dc29cf6d3c98::t_5c0eabc21ff575 95,264-267,276-279,366
+  s_a7dc29cf6d3c98::t_08fb83cad9d7a7 97-98,111-114,133-136,191-192,250
+  s_a7dc29cf6d3c98::t_aa64ef22467670 103-110,115-116,139-142,149-166,173-174,189-190,194,197,199-206,214-223,242-249,251,259-263,268-275,280-286,293-298,304,307
+  s_a7dc29cf6d3c98::t_5f4bff3ad7080f 96,102,117-123,126-132,137-138,143-148,167-172,224-241,252-258,287-292
+  s_a7dc29cf6d3c98::t_e9846cc07217d8 94
+src/http/handlers/repositories.rs
+  s_a7dc29cf6d3c98::t_f49d92ef6f2e24 68-72,131-132,236-239,263-265,282-283,362,422,428-430,461
+  s_a7dc29cf6d3c98::t_eab56bed5e5a06 279,288-291,303,317-327,329-330
+  s_a7dc29cf6d3c98::t_e0ae32ec032bf9 311
+  s_a7dc29cf6d3c98::t_dfc50854285ade 259-262,266-269,272-278,280-281,316,328,331-360
+  s_a7dc29cf6d3c98::t_e3a70bbd3ac123 54-55,153-154,176-177,284-287,292-302,304-310,312-315
+  s_a7dc29cf6d3c98::t_e6163ce9ed5bf2 8,27,30,32,34-39,42,44-53,56-67,73-115,126-130,133,135-152,155-175,178-185
+  s_a7dc29cf6d3c98::t_264042816f936c 116-125,134
+"backlog/tasks/task-36 - Explore-OCI-image-layers.md"
+  s_7fbf8ac3460014::t_96fad9e1e72028 4,7,38-43,58-59,65
+  s_7fbf8ac3460014::t_61d73829544281 25
+  s_a7dc29cf6d3c98::t_170556c5826219 56-57
+  s_a7dc29cf6d3c98::t_1dbebbb3f54a2a 15-18,33,49
+groma/systems/hawse/components/registry-tag.md
+  s_7fbf8ac3460014::t_40b1611a4ca719 1-14
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "0eff92c9f53f1e93e0ec025d54cb926f40ee97ba",
+  "prompts": {},
+  "sessions": {
+    "s_7fbf8ac3460014": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a25baf-3e9d-7861-9f82-cf8fb6aafbcb",
+        "model": "gpt-6-luna"
+      },
+      "human_author": "Mahmoud <mahmoudnjoya99@gmail.com>"
+    },
+    "s_a7dc29cf6d3c98": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a261b6-f8fe-7932-80a3-2b30d03ff803",
+        "model": "gpt-6-luna"
+      },
+      "human_author": "Mahmoud <mahmoudnjoya99@gmail.com>"
+    }
+  }
+}
