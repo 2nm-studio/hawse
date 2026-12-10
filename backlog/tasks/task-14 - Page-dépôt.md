@@ -5,7 +5,7 @@ status: In Progress
 assignee:
   - '@codex'
 created_date: '2026-12-06T16:27:51Z'
-updated_date: '2026-12-10T17:24:37Z'
+updated_date: '2026-12-10T23:48:24Z'
 labels: []
 milestone: m-2
 dependencies: []
@@ -28,7 +28,7 @@ ordinal: 14000
 ## Acceptance Criteria
 <!-- AC:BEGIN -->
 - [ ] #1 La page dépôt liste les tags et les plateformes du manifeste
-- [ ] #2 Les pages sont des pages Inertia composées avec Fluid
+- [x] #2 Les pages sont des pages Inertia composées avec Fluid
 - [ ] #3 La fiche dépôt présente les tags et les accès dans deux onglets visibles et distincts ; les personnes autorisées peuvent attribuer et modifier les droits depuis l’onglet Accès.
 <!-- AC:END -->
 
@@ -60,4 +60,6 @@ Les modifications et retraits sur un accès direct mettent à jour toutes les r�
 Le bénéficiaire du droit est verrouillé pendant la modification d’une règle pour éviter de modifier le mauvais compte.
 
 Les règles portant sur un dépôt précis ouvrent désormais sa fiche depuis leur motif ; les motifs glob restent du texte.
+
+Ajout d’une couverture HTTP ciblée pour l’édition d’un accès direct depuis le flux utilisé par l’onglet Accès : refus d’un non-gestionnaire, mise à jour autorisée et propagation aux règles exactes en doublon. bun run test --test registry_access passe (10/10), bun run types:check passe, git diff --check passe. Le navigateur CUA reste inaccessible; l’apparence et l’interaction visuelles des onglets ainsi que l’inspection des plateformes dans la fiche restent à vérifier dans le navigateur.
 <!-- SECTION:NOTES:END -->

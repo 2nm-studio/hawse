@@ -436,17 +436,42 @@ async fn administrators_manage_repository_rules(app: Application) -> laravel::Re
         .await
         .assert_redirect_to("/registry/rules");
     let rule = RegistryAccessRule::query().first().await?.expect("rule created");
+    create!(RegistryAccessRule {
+        user_id: other.id,
+        resource_type: "repository",
+        name_pattern: "team/*",
+        actions: "pull",
+    })
+    .await?;
     app.get("/registry/rules")
         .acting_as(&admin)
         .await
         .assert_inertia()
         .component("registry/Rules")
-        .has_count("rules", 1)
+        .has_count("rules", 2)
         .has_count("users", 2);
     let requested = Access::parse("repository:team/app:pull,push").unwrap();
     assert_eq!(
         authorized_access(other.id, &requested).await?.actions,
         vec!["pull", "push"]
+    );
+    app.put(&format!("/registry/rules/{}", rule.id))
+        .acting_as(&other)
+        .form([("actions", "pull,delete")])
+        .await
+        .assert_forbidden();
+    app.put(&format!("/registry/rules/{}", rule.id))
+        .acting_as(&admin)
+        .form([("actions", "pull,delete")])
+        .await
+        .assert_redirect_to("/registry/rules");
+    let updated_rules = RegistryAccessRule::query().get().await?;
+    assert_eq!(updated_rules.len(), 2);
+    assert!(updated_rules.iter().all(|rule| rule.actions == "pull,delete"));
+    let requested = Access::parse("repository:team/app:pull,push,delete").unwrap();
+    assert_eq!(
+        authorized_access(other.id, &requested).await?.actions,
+        vec!["pull", "delete"]
     );
     app.delete(&format!("/registry/rules/{}", rule.id))
         .acting_as(&other)
