@@ -1,5 +1,6 @@
 import { Form, Head, Link, router } from '@inertiajs/react';
-import { ArrowLeft, Box, Check, Copy, Layers3, Plus, ShieldCheck, Trash2, Users } from 'lucide-react';
+import { AnimatePresence, motion } from 'motion/react';
+import { ArrowLeft, Box, Check, Copy, Layers3, Plus, ShieldCheck, Trash2, Users, X } from 'lucide-react';
 import { useMemo, useState } from 'react';
 import { AppShell } from '@/components/AppShell';
 import { Badge } from '@/components/ui/badge';
@@ -11,6 +12,7 @@ import { Field, FieldDescription, FieldError, FieldGroup, FieldLabel } from '@/c
 import { Input } from '@/components/ui/input';
 import { Select, SelectContent, SelectItem, SelectTrigger } from '@/components/ui/select';
 import { Tabs, TabsItem, TabsPanel } from '@/components/ui/tabs';
+import { spring } from '@/lib/springs';
 
 type Member = { id: number; name: string; email: string };
 type MemberAccess = Member & { actions: string[]; direct_rule_id: number | null; direct_actions: string[] };
@@ -42,6 +44,7 @@ export default function Repository({
     members: Member[];
     users_with_access: MemberAccess[];
 }) {
+    const [copyState, setCopyState] = useState<'success' | 'error' | null>(null);
     const [tagSearch, setTagSearch] = useState('');
     const [selectedTab, setSelectedTab] = useState(0);
     const [assignmentOpen, setAssignmentOpen] = useState(false);
@@ -52,6 +55,17 @@ export default function Repository({
     const availableMembers = members.filter((member) => member.id.toString() === targetUserId || !activeUserIds.has(member.id));
     const visibleTags = useMemo(() => tags.filter((tag) => tag.toLowerCase().includes(tagSearch.trim().toLowerCase())), [tags, tagSearch]);
     const repositoryUrl = '/repositories/' + name.split('/').map(encodeURIComponent).join('/');
+
+    async function copyRepositoryName() {
+        try {
+            if (!navigator.clipboard) throw new Error('Clipboard unavailable');
+            await navigator.clipboard.writeText(name);
+            setCopyState('success');
+        } catch {
+            setCopyState('error');
+        }
+        window.setTimeout(() => setCopyState(null), 2400);
+    }
 
     function openAssignment(member?: MemberAccess) {
         setTargetUserId(member?.id.toString() ?? '');
@@ -70,7 +84,20 @@ export default function Repository({
             <div className="space-y-4">
                 <div className="flex flex-wrap items-center justify-between gap-3">
                     <Button variant="ghost" size="compact" render={<Link href="/repositories" />} leadingIcon={ArrowLeft}>Retour au catalogue</Button>
-                    <Button variant="secondary" size="compact" leadingIcon={Copy} onClick={() => navigator.clipboard?.writeText(name)}>Copier le nom du dépôt</Button>
+                    <Button variant="secondary" size="compact" onClick={copyRepositoryName} aria-live="polite">
+                        <span className="grid size-4 shrink-0 place-items-center" aria-hidden="true">
+                            <AnimatePresence mode="wait" initial={false}>
+                                {copyState ? <motion.span key={copyState} initial={{ opacity: 0, y: 3 }} animate={{ opacity: 1, y: 0 }} exit={{ opacity: 0, y: -3, transition: spring.fast.exit }} transition={spring.fast}>
+                                    {copyState === 'success' ? <Check size={14} className="text-emerald-600" /> : <X size={14} className="text-destructive" />}
+                                </motion.span> : <motion.span key="copy" initial={{ opacity: 0, y: 3 }} animate={{ opacity: 1, y: 0 }} exit={{ opacity: 0, y: -3, transition: spring.fast.exit }} transition={spring.fast}><Copy size={14} /></motion.span>}
+                            </AnimatePresence>
+                        </span>
+                        <AnimatePresence mode="wait" initial={false}>
+                            <motion.span key={copyState ?? 'idle'} initial={{ opacity: 0, y: 3 }} animate={{ opacity: 1, y: 0 }} exit={{ opacity: 0, y: -3, transition: spring.fast.exit }} transition={spring.fast}>
+                                {copyState === 'success' ? 'Nom copié' : copyState === 'error' ? 'Copie impossible' : 'Copier le nom du dépôt'}
+                            </motion.span>
+                        </AnimatePresence>
+                    </Button>
                 </div>
 
                 <Card className="repository-hero hawse-outlined-card"><CardContent className="flex flex-wrap items-center gap-3 p-4 sm:p-5">
@@ -90,7 +117,7 @@ export default function Repository({
                             <div className="flex items-start justify-between gap-3"><div><p className="section-kicker">RÉFÉRENCES</p><h2 className="m-0 text-base font-semibold">Tags disponibles</h2><p className="m-0 text-sm text-muted-foreground">Versions publiées pour cette application.</p></div><Badge color="gray">{tags.length}</Badge></div>
                             {tags.length > 5 && <Input value={tagSearch} onChange={(event) => setTagSearch(event.target.value)} placeholder="Rechercher un tag" aria-label="Rechercher un tag" />}
                             {!can_view_tags ? <div className="grid justify-items-center gap-2 rounded-lg border border-dashed border-border px-4 py-8 text-center"><ShieldCheck size={22} className="text-muted-foreground" /><h3 className="m-0 text-sm font-semibold">Lecture non autorisée</h3><p className="m-0 max-w-sm text-sm text-muted-foreground">Le droit pull n’est pas accordé à votre compte. Les tags restent masqués.</p></div> : visibleTags.length ? <div className="divide-y divide-border" role="list" aria-label={'Tags disponibles dans ' + name}>
-                                {visibleTags.map((tag) => <div key={tag} role="listitem" className="flex min-w-0 items-center gap-3 py-3"><span className="grid size-8 shrink-0 place-items-center rounded-md bg-muted text-muted-foreground"><Layers3 size={16} /></span><code className="min-w-0 flex-1 break-all text-sm font-medium">{tag}</code><Badge color="cyan" size="compact">Disponible</Badge></div>)}
+                                {visibleTags.map((tag) => <Link key={tag} href={repositoryUrl + '?tag=' + encodeURIComponent(tag)} role="listitem" className="group flex min-w-0 items-center gap-3 py-3 text-foreground no-underline transition-colors hover:text-primary focus-visible:rounded-md focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring"><span className="grid size-8 shrink-0 place-items-center rounded-md bg-muted text-muted-foreground transition-colors group-hover:bg-primary/10 group-hover:text-primary"><Layers3 size={16} /></span><code className="min-w-0 flex-1 break-all text-sm font-medium">{tag}</code><Badge color="cyan" size="compact">Explorer</Badge></Link>)}
                             </div> : <div className="grid justify-items-center gap-2 rounded-lg border border-dashed border-border px-4 py-8 text-center"><Layers3 size={22} className="text-muted-foreground" /><h3 className="m-0 text-sm font-semibold">{tags.length ? 'Aucun tag trouvé' : 'Aucun tag publié'}</h3><p className="m-0 max-w-sm text-sm text-muted-foreground">{tags.length ? 'Essayez un autre nom.' : 'Les versions apparaîtront ici lorsqu’une image sera publiée dans ce dépôt.'}</p></div>}
                         </CardContent>
                     </Card>

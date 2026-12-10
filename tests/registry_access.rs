@@ -82,16 +82,61 @@ async fn repository_tags_require_pull_access(app: Application) -> laravel::Resul
         actions: "pull",
     })
     .await?;
-    let _http = laravel::http::client::fake().with(
-        "registry.test/v2/team/app/tags/list*",
-        serde_json::json!({"name":"team/app", "tags":["latest", "v1"]}),
-    );
+    let http = laravel::http::client::fake()
+        .with(
+            "registry.test/v2/team/app/tags/list*",
+            serde_json::json!({"name":"team/app", "tags":["latest", "8.3-cli"]}),
+        )
+        .with(
+            "registry.test/v2/team/app/manifests/8.3-cli",
+            client::response()
+                .header("content-type", "application/vnd.oci.image.manifest.v1+json")
+                .body(r#"{"schemaVersion":2,"mediaType":"application/vnd.oci.image.manifest.v1+json","layers":[{"mediaType":"application/vnd.oci.image.layer.v1.tar+gzip","size":2048,"digest":"sha256:abc"}]}"#),
+        )
+        .with(
+            "registry.test/v2/team/app/manifests/index-tag",
+            client::response()
+                .header("content-type", "application/vnd.oci.image.index.v1+json")
+                .body(r#"{"schemaVersion":2,"mediaType":"application/vnd.oci.image.index.v1+json","manifests":[]}"#),
+        )
+        .with("registry.test/v2/team/app/manifests/missing", 404);
     app.get("/repositories/team/app")
         .acting_as(&user)
         .await
         .assert_inertia()
         .component("registry/Repository")
-        .equals("tags", serde_json::json!(["latest", "v1"]));
+        .equals("tags", serde_json::json!(["latest", "8.3-cli"]));
+    app.get("/repositories/team/app?tag=8.3-cli")
+        .acting_as(&user)
+        .await
+        .assert_inertia()
+        .component("registry/Tag")
+        .equals("tag", serde_json::json!("8.3-cli"))
+        .equals("manifest_available", serde_json::json!(true))
+        .equals(
+            "layers",
+            serde_json::json!([{
+                "mediaType": "application/vnd.oci.image.layer.v1.tar+gzip",
+                "size": 2048,
+                "digest": "sha256:abc"
+            }]),
+        );
+    app.get("/repositories/team/app?tag=index-tag")
+        .acting_as(&user)
+        .await
+        .assert_inertia()
+        .component("registry/Tag")
+        .equals("manifest_available", serde_json::json!(false));
+    app.get("/repositories/team/app?tag=missing")
+        .acting_as(&user)
+        .await
+        .assert_inertia()
+        .component("registry/Tag")
+        .equals("manifest_available", serde_json::json!(false));
+    http.assert_sent(|request| {
+        request.url().ends_with("/v2/team/app/manifests/8.3-cli")
+            && request.has_header("accept", "application/vnd.oci.image.manifest.v1+json, application/vnd.docker.distribution.manifest.v2+json")
+    });
     let path = std::env::temp_dir().join(format!("hawse-test-rsa-{}.pem", std::process::id()));
     std::fs::remove_file(path)?;
     Ok(())

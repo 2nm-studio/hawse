@@ -20,6 +20,27 @@ struct Tags {
     tags: Option<Vec<String>>,
 }
 
+#[laravel::query]
+pub struct RepositoryFilters {
+    tag: Option<String>,
+}
+
+#[derive(Deserialize)]
+#[serde(rename_all = "camelCase")]
+struct ImageManifest {
+    media_type: Option<String>,
+    #[serde(default)]
+    layers: Vec<ImageLayer>,
+}
+
+#[derive(Deserialize, Serialize)]
+#[serde(rename_all = "camelCase")]
+struct ImageLayer {
+    media_type: String,
+    size: u64,
+    digest: String,
+}
+
 #[derive(Serialize)]
 struct UserAccess {
     id: u64,
@@ -41,6 +62,7 @@ pub async fn show(
     user: Authenticated<User>,
     config: Section<RegistryTokens>,
     Params(name): Params<String>,
+    Query(filters): Query<RepositoryFilters>,
 ) -> laravel::Result<Page> {
     if name.is_empty()
         || name
@@ -62,8 +84,66 @@ pub async fn show(
     if !can_manage_access && own_actions.is_empty() {
         laravel::abort!(404);
     }
-    let mut tags = Vec::new();
     let can_view_tags = can_manage_access || own_actions.iter().any(|action| action == "pull");
+    if let Some(tag) = filters.tag {
+        if !can_view_tags
+            || tag.is_empty()
+            || tag.len() > 128
+            || !tag.bytes().enumerate().all(|(index, byte)| {
+                byte.is_ascii_alphanumeric()
+                    || matches!(byte, b'_' | b'.' | b'-') && index > 0
+            })
+        {
+            laravel::abort!(404);
+        }
+        let (Some(base), Some(service), Some(issuer), Some(key_id), Some(key_path)) = (
+            &config.registry_url,
+            &config.service,
+            &config.issuer,
+            &config.key_id,
+            &config.private_key_path,
+        ) else {
+            laravel::abort!(503)
+        };
+        let key = tokio::fs::read(key_path).await?;
+        let tag_access = Access {
+            resource_type: "repository".into(),
+            name: name.clone(),
+            actions: vec!["pull".into()],
+        };
+        let token = registry::sign_token(issuer, &user.email, service, key_id, &key, &[tag_access])?;
+        let url = format!("{}/v2/{name}/manifests/{tag}", base.trim_end_matches('/'));
+        let response = client::get(&url)
+            .token(&token)
+            .accept("application/vnd.oci.image.manifest.v1+json, application/vnd.docker.distribution.manifest.v2+json")
+            .await?;
+        let manifest = if response.successful() {
+            response.json::<ImageManifest>().ok()
+        } else {
+            None
+        };
+        let media_type = response
+            .header("content-type")
+            .map(|value| value.split(';').next().unwrap_or(value).trim().to_owned())
+            .or_else(|| manifest.as_ref().and_then(|manifest| manifest.media_type.clone()));
+        let supported = media_type.as_deref().is_some_and(|media_type| {
+            matches!(
+                media_type,
+                "application/vnd.oci.image.manifest.v1+json"
+                    | "application/vnd.docker.distribution.manifest.v2+json"
+            )
+        });
+        let manifest_available = supported && manifest.is_some();
+        let layers = manifest
+            .filter(|_| manifest_available)
+            .map(|manifest| manifest.layers)
+            .unwrap_or_default();
+        return Ok(inertia::render(
+            "registry/Tag",
+            props! { name, tag, media_type, layers, manifest_available },
+        ));
+    }
+    let mut tags = Vec::new();
     if can_view_tags {
         let (Some(base), Some(service), Some(issuer), Some(key_id), Some(key_path)) = (
             &config.registry_url,
