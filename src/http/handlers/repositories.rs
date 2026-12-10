@@ -5,6 +5,7 @@ use laravel::inertia::{self, Page, props};
 use laravel::prelude::*;
 use serde::Deserialize;
 use serde::Serialize;
+use serde_json::Value;
 
 use crate::config::services::RegistryTokens;
 use crate::models::{RegistryAccessRule, RegistryAccessRulePolicy, User};
@@ -23,22 +24,165 @@ struct Tags {
 #[laravel::query]
 pub struct RepositoryFilters {
     tag: Option<String>,
+    manifest: Option<String>,
 }
 
-#[derive(Deserialize)]
+#[derive(Serialize)]
 #[serde(rename_all = "camelCase")]
-struct ImageManifest {
+struct ManifestDescriptor {
     media_type: Option<String>,
-    #[serde(default)]
-    layers: Vec<ImageLayer>,
+    digest: Option<String>,
+    size: Option<u64>,
+    artifact_type: Option<String>,
+    platform: Option<Value>,
+    annotations: Option<Value>,
+    raw: Value,
 }
 
-#[derive(Deserialize, Serialize)]
+#[derive(Serialize)]
 #[serde(rename_all = "camelCase")]
-struct ImageLayer {
-    media_type: String,
-    size: u64,
-    digest: String,
+struct ManifestView {
+    available: bool,
+    error_kind: Option<String>,
+    error_message: Option<String>,
+    reference: String,
+    media_type: Option<String>,
+    schema_version: Option<u64>,
+    format: String,
+    artifact_type: Option<String>,
+    config: Option<ManifestDescriptor>,
+    image_config: Option<Value>,
+    legacy_architecture: Option<String>,
+    subject: Option<ManifestDescriptor>,
+    layers: Vec<ManifestDescriptor>,
+    manifests: Vec<ManifestDescriptor>,
+    history: Vec<Value>,
+    annotations: Option<Value>,
+    raw: Option<Value>,
+    layers_reversed: bool,
+}
+
+fn descriptor(value: &Value) -> ManifestDescriptor {
+    ManifestDescriptor {
+        media_type: value.get("mediaType").and_then(Value::as_str).map(str::to_owned),
+        digest: value
+            .get("digest")
+            .or_else(|| value.get("blobSum"))
+            .and_then(Value::as_str)
+            .map(str::to_owned),
+        size: value.get("size").and_then(Value::as_u64),
+        artifact_type: value.get("artifactType").and_then(Value::as_str).map(str::to_owned),
+        platform: value.get("platform").cloned(),
+        annotations: value.get("annotations").cloned(),
+        raw: value.clone(),
+    }
+}
+
+fn descriptor_list(value: Option<&Value>) -> Vec<ManifestDescriptor> {
+    value
+        .and_then(Value::as_array)
+        .into_iter()
+        .flatten()
+        .map(descriptor)
+        .collect()
+}
+
+fn manifest_view(reference: String, media_type: Option<String>, raw: Value) -> ManifestView {
+    let schema_version = raw.get("schemaVersion").and_then(Value::as_u64);
+    let is_schema1 = schema_version == Some(1) || raw.get("fsLayers").is_some();
+    let layers_reversed = is_schema1;
+    let mut layers = if is_schema1 {
+        descriptor_list(raw.get("fsLayers"))
+    } else {
+        descriptor_list(raw.get("layers"))
+    };
+    if layers_reversed {
+        layers.reverse();
+    }
+    let history = raw
+        .get("history")
+        .and_then(Value::as_array)
+        .into_iter()
+        .flatten()
+        .map(|entry| {
+            entry
+                .get("v1Compatibility")
+                .and_then(Value::as_str)
+                .and_then(|value| serde_json::from_str(value).ok())
+                .unwrap_or_else(|| entry.clone())
+        })
+        .collect();
+    let artifact_type = raw.get("artifactType").and_then(Value::as_str).map(str::to_owned);
+    let config_media_type = raw
+        .get("config")
+        .and_then(|config| config.get("mediaType"))
+        .and_then(Value::as_str);
+    let has_artifact_config = config_media_type.is_some_and(|media_type| {
+        !matches!(
+            media_type,
+            "application/vnd.oci.image.config.v1+json" | "application/vnd.docker.container.image.v1+json"
+        )
+    });
+    let format = if is_schema1 {
+        "Docker image manifest (schema 1)"
+    } else if matches!(
+        media_type.as_deref(),
+        Some("application/vnd.oci.image.index.v1+json" | "application/vnd.docker.distribution.manifest.list.v2+json")
+    ) || raw.get("manifests").is_some()
+    {
+        "Image index / manifest list"
+    } else if artifact_type.is_some() || raw.get("subject").is_some() || has_artifact_config {
+        "OCI artifact manifest"
+    } else if raw.get("config").is_some() && raw.get("layers").is_some() {
+        "Container image manifest"
+    } else {
+        "Manifest with unrecognized structure"
+    }
+    .to_owned();
+
+    ManifestView {
+        available: true,
+        error_kind: None,
+        error_message: None,
+        reference,
+        media_type,
+        schema_version,
+        format,
+        artifact_type,
+        config: raw.get("config").map(descriptor),
+        image_config: None,
+        legacy_architecture: raw.get("architecture").and_then(Value::as_str).map(str::to_owned),
+        subject: raw.get("subject").map(descriptor),
+        layers,
+        manifests: descriptor_list(raw.get("manifests")),
+        history,
+        annotations: raw.get("annotations").cloned(),
+        raw: Some(raw),
+        layers_reversed,
+    }
+}
+
+fn unavailable_manifest(reference: String, error_kind: &str, error_message: &str) -> ManifestView {
+    ManifestView {
+        available: false,
+        error_kind: Some(error_kind.to_owned()),
+        error_message: Some(error_message.to_owned()),
+        reference,
+        media_type: None,
+        schema_version: None,
+        format: "Manifest indisponible".to_owned(),
+        artifact_type: None,
+        config: None,
+        image_config: None,
+        legacy_architecture: None,
+        subject: None,
+        layers: Vec::new(),
+        manifests: Vec::new(),
+        history: Vec::new(),
+        annotations: None,
+        raw: None,
+        layers_reversed: false,
+    }
 }
 
 #[derive(Serialize)]
@@ -89,10 +233,10 @@ pub async fn show(
         if !can_view_tags
             || tag.is_empty()
             || tag.len() > 128
-            || !tag.bytes().enumerate().all(|(index, byte)| {
-                byte.is_ascii_alphanumeric()
-                    || matches!(byte, b'_' | b'.' | b'-') && index > 0
-            })
+            || !tag
+                .bytes()
+                .enumerate()
+                .all(|(index, byte)| byte.is_ascii_alphanumeric() || matches!(byte, b'_' | b'.' | b'-') && index > 0)
         {
             laravel::abort!(404);
         }
@@ -112,36 +256,110 @@ pub async fn show(
             actions: vec!["pull".into()],
         };
         let token = registry::sign_token(issuer, &user.email, service, key_id, &key, &[tag_access])?;
-        let url = format!("{}/v2/{name}/manifests/{tag}", base.trim_end_matches('/'));
+        let reference = filters.manifest.clone().unwrap_or_else(|| tag.clone());
+        if filters.manifest.as_ref().is_some_and(|manifest| {
+            manifest.is_empty()
+                || manifest.len() > 160
+                || !manifest
+                    .bytes()
+                    .all(|byte| byte.is_ascii_alphanumeric() || matches!(byte, b':' | b'_' | b'-' | b'.'))
+        }) {
+            laravel::abort!(404);
+        }
+        let url = format!("{}/v2/{name}/manifests/{reference}", base.trim_end_matches('/'));
         let response = client::get(&url)
             .token(&token)
-            .accept("application/vnd.oci.image.manifest.v1+json, application/vnd.docker.distribution.manifest.v2+json")
-            .await?;
-        let manifest = if response.successful() {
-            response.json::<ImageManifest>().ok()
-        } else {
-            None
+            .accept("application/vnd.oci.image.manifest.v1+json, application/vnd.oci.image.index.v1+json, application/vnd.docker.distribution.manifest.v2+json, application/vnd.docker.distribution.manifest.list.v2+json, application/vnd.docker.distribution.manifest.v1+json, application/vnd.docker.distribution.manifest.v1+prettyjws, application/json, */*")
+            .await;
+        let manifest = match response {
+            Ok(response) if response.successful() => {
+                let media_type = response
+                    .header("content-type")
+                    .map(|value| value.split(';').next().unwrap_or(value).trim().to_owned());
+                let content_encoding = response.header("content-encoding").map(str::to_ascii_lowercase);
+                match response.json::<Value>() {
+                    Ok(raw) if raw.is_object() => {
+                        let media_type =
+                            media_type.or_else(|| raw.get("mediaType").and_then(Value::as_str).map(str::to_owned));
+                        let mut manifest = manifest_view(reference, media_type, raw);
+                        let known_image_config = manifest.config.as_ref().is_some_and(|config| {
+                            matches!(
+                                config.media_type.as_deref(),
+                                Some(
+                                    "application/vnd.oci.image.config.v1+json"
+                                        | "application/vnd.docker.container.image.v1+json"
+                                )
+                            )
+                        });
+                        let config_digest = manifest
+                            .config
+                            .as_ref()
+                            .filter(|_| known_image_config)
+                            .and_then(|config| config.digest.as_deref())
+                            .filter(|digest| {
+                                digest.split_once(':').is_some_and(|(algorithm, encoded)| {
+                                    !algorithm.is_empty()
+                                        && !encoded.is_empty()
+                                        && digest.bytes().all(|byte| byte.is_ascii_alphanumeric() || byte == b':')
+                                })
+                            })
+                            .map(str::to_owned);
+                        if let Some(digest) = config_digest {
+                            let config_url = format!("{}/v2/{name}/blobs/{digest}", base.trim_end_matches('/'));
+                            if let Ok(response) = client::get(&config_url).token(&token).await {
+                                if response.successful() {
+                                    manifest.image_config = response.json::<Value>().ok().filter(Value::is_object);
+                                }
+                            }
+                        }
+                        manifest
+                    }
+                    _ if content_encoding
+                        .as_deref()
+                        .is_some_and(|encoding| encoding != "identity") =>
+                    {
+                        unavailable_manifest(
+                            reference,
+                            "unsupported_encoding",
+                            "Le manifeste utilise un encodage de contenu que le lecteur n’a pas pu décoder.",
+                        )
+                    }
+                    _ => unavailable_manifest(
+                        reference,
+                        "malformed_manifest",
+                        "Le registre a renvoyé un manifeste qui n’est pas un objet JSON valide.",
+                    ),
+                }
+            }
+            Ok(response) => match response.status().as_u16() {
+                401 | 403 => unavailable_manifest(
+                    reference,
+                    "access_denied",
+                    "Le registre a refusé l’accès à ce manifeste.",
+                ),
+                404 => unavailable_manifest(
+                    reference,
+                    "not_found",
+                    "Ce tag ou ce manifeste n’existe pas dans le registre.",
+                ),
+                406 => unavailable_manifest(
+                    reference,
+                    "negotiation_failed",
+                    "Le registre ne fournit aucun des formats de manifeste demandés.",
+                ),
+                _ => unavailable_manifest(
+                    reference,
+                    "registry_error",
+                    "Le registre n’a pas pu fournir ce manifeste.",
+                ),
+            },
+            Err(_) => unavailable_manifest(
+                reference,
+                "registry_error",
+                "Impossible de joindre le registre pour lire ce manifeste.",
+            ),
         };
-        let media_type = response
-            .header("content-type")
-            .map(|value| value.split(';').next().unwrap_or(value).trim().to_owned())
-            .or_else(|| manifest.as_ref().and_then(|manifest| manifest.media_type.clone()));
-        let supported = media_type.as_deref().is_some_and(|media_type| {
-            matches!(
-                media_type,
-                "application/vnd.oci.image.manifest.v1+json"
-                    | "application/vnd.docker.distribution.manifest.v2+json"
-            )
-        });
-        let manifest_available = supported && manifest.is_some();
-        let layers = manifest
-            .filter(|_| manifest_available)
-            .map(|manifest| manifest.layers)
-            .unwrap_or_default();
-        return Ok(inertia::render(
-            "registry/Tag",
-            props! { name, tag, media_type, layers, manifest_available },
-        ));
+        return Ok(inertia::render("registry/Tag", props! { name, tag, manifest }));
     }
     let mut tags = Vec::new();
     if can_view_tags {
@@ -201,17 +419,15 @@ pub async fn show(
                 let direct_rules = rules
                     .iter()
                     .filter(|rule| {
-                        rule.user_id == member.id
-                            && rule.resource_type == "repository"
-                            && rule.name_pattern == name
+                        rule.user_id == member.id && rule.resource_type == "repository" && rule.name_pattern == name
                     })
                     .collect::<Vec<_>>();
                 let direct_actions = ["pull", "push", "delete"]
                     .into_iter()
                     .filter(|action| {
-                        direct_rules.iter().any(|rule| {
-                            rule.actions.split(',').any(|granted| granted.trim() == *action)
-                        })
+                        direct_rules
+                            .iter()
+                            .any(|rule| rule.actions.split(',').any(|granted| granted.trim() == *action))
                     })
                     .map(str::to_owned)
                     .collect();
@@ -242,8 +458,7 @@ fn granted_actions(user_id: u64, repository: &str, rules: &[RegistryAccessRule])
             rules.iter().any(|rule| {
                 rule.user_id == user_id
                     && rule.resource_type == "repository"
-                    && glob::Pattern::new(&rule.name_pattern)
-                        .is_ok_and(|pattern| pattern.matches(repository))
+                    && glob::Pattern::new(&rule.name_pattern).is_ok_and(|pattern| pattern.matches(repository))
                     && rule.actions.split(',').any(|granted| granted.trim() == *action)
             })
         })

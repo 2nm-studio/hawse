@@ -91,13 +91,87 @@ async fn repository_tags_require_pull_access(app: Application) -> laravel::Resul
             "registry.test/v2/team/app/manifests/8.3-cli",
             client::response()
                 .header("content-type", "application/vnd.oci.image.manifest.v1+json")
-                .body(r#"{"schemaVersion":2,"mediaType":"application/vnd.oci.image.manifest.v1+json","layers":[{"mediaType":"application/vnd.oci.image.layer.v1.tar+gzip","size":2048,"digest":"sha256:abc"}]}"#),
+                .body(r#"{"schemaVersion":2,"mediaType":"application/vnd.oci.image.manifest.v1+json","config":{"mediaType":"application/vnd.oci.image.config.v1+json","size":1,"digest":"sha256:cfg"},"layers":[{"mediaType":"application/vnd.oci.image.layer.v1.tar+gzip","size":2048,"digest":"sha256:abc"}]}"#),
+        )
+        .with(
+            "registry.test/v2/team/app/blobs/sha256:cfg",
+            serde_json::json!({"os":"linux","architecture":"amd64","variant":"v3"}),
         )
         .with(
             "registry.test/v2/team/app/manifests/index-tag",
             client::response()
+                .header("content-type", "application/vnd.docker.distribution.manifest.list.v2+json")
+                .body(r#"{"schemaVersion":2,"mediaType":"application/vnd.docker.distribution.manifest.list.v2+json","manifests":[{"mediaType":"application/vnd.docker.distribution.manifest.v2+json","size":700,"digest":"sha256:child-amd64","platform":{"os":"linux","architecture":"amd64"}},{"mediaType":"application/vnd.docker.distribution.manifest.v2+json","size":710,"digest":"sha256:child-arm64","platform":{"os":"linux","architecture":"arm64","variant":"v8"}}]}"#),
+        )
+        .with(
+            "registry.test/v2/team/app/manifests/sha256:child-amd64",
+            client::response()
+                .header("content-type", "application/vnd.docker.distribution.manifest.v2+json")
+                .body(r#"{"schemaVersion":2,"mediaType":"application/vnd.docker.distribution.manifest.v2+json","config":{"mediaType":"application/vnd.docker.container.image.v1+json","size":90,"digest":"sha256:config"},"layers":[{"mediaType":"application/vnd.docker.image.rootfs.diff.tar.gzip","size":2048,"digest":"sha256:layer"}]}"#),
+        )
+        .with(
+            "registry.test/v2/team/app/blobs/sha256:config",
+            serde_json::json!({"os":"linux","architecture":"amd64"}),
+        )
+        .with(
+            "registry.test/v2/team/app/manifests/oci-index",
+            client::response()
                 .header("content-type", "application/vnd.oci.image.index.v1+json")
-                .body(r#"{"schemaVersion":2,"mediaType":"application/vnd.oci.image.index.v1+json","manifests":[]}"#),
+                .body(r#"{"schemaVersion":2,"mediaType":"application/vnd.oci.image.index.v1+json","manifests":[{"mediaType":"application/vnd.oci.image.index.v1+json","size":410,"digest":"sha256:nested","platform":{"os":"linux","architecture":"arm"}}]}"#),
+        )
+        .with(
+            "registry.test/v2/team/app/manifests/sha256:nested",
+            client::response()
+                .header("content-type", "application/vnd.oci.image.index.v1+json")
+                .body(r#"{"schemaVersion":2,"mediaType":"application/vnd.oci.image.index.v1+json","manifests":[{"mediaType":"application/vnd.oci.image.manifest.v1+json","size":350,"digest":"sha256:oci-child","platform":{"os":"linux","architecture":"riscv64"}}]}"#),
+        )
+        .with(
+            "registry.test/v2/team/app/manifests/sha256:oci-child",
+            client::response()
+                .header("content-type", "application/vnd.oci.image.manifest.v1+json")
+                .body(r#"{"schemaVersion":2,"mediaType":"application/vnd.oci.image.manifest.v1+json","config":{"mediaType":"application/vnd.oci.image.config.v1+json","size":10,"digest":"sha256:oci-config"},"layers":[]}"#),
+        )
+        .with(
+            "registry.test/v2/team/app/blobs/sha256:oci-config",
+            serde_json::json!({"os":"linux","architecture":"riscv64"}),
+        )
+        .with(
+            "registry.test/v2/team/app/manifests/legacy",
+            client::response()
+                .header("content-type", "application/vnd.docker.distribution.manifest.v1+prettyjws")
+                .body(r#"{"schemaVersion":1,"name":"team/app","tag":"legacy","architecture":"amd64","fsLayers":[{"blobSum":"sha256:top"},{"blobSum":"sha256:base"}],"history":[{"v1Compatibility":"{\"id\":\"top\"}"},{"v1Compatibility":"{\"id\":\"base\"}"}],"signatures":[]}"#),
+        )
+        .with(
+            "registry.test/v2/team/app/manifests/legacy-unsigned",
+            client::response()
+                .header("content-type", "application/vnd.docker.distribution.manifest.v1+json")
+                .body(r#"{"schemaVersion":1,"architecture":"amd64","fsLayers":[{"blobSum":"sha256:old"}],"history":[{"v1Compatibility":"{\"id\":\"old\"}"}]}"#),
+        )
+        .with(
+            "registry.test/v2/team/app/manifests/artifact",
+            client::response()
+                .header("content-type", "application/vnd.oci.image.manifest.v1+json")
+                .body(r#"{"schemaVersion":2,"mediaType":"application/vnd.oci.image.manifest.v1+json","artifactType":"application/vnd.example.model.v1","config":{"mediaType":"application/vnd.example.model.config.v1+json","size":64,"digest":"sha256:model-config"},"layers":[{"mediaType":"application/vnd.example.model.weights.v1","size":4096,"digest":"sha256:weights","annotations":{"format":"safetensors"}}],"subject":{"mediaType":"application/vnd.oci.image.manifest.v1+json","size":700,"digest":"sha256:base"},"annotations":{"org.opencontainers.image.title":"Example model"}}"#),
+        )
+        .with(
+            "registry.test/v2/team/app/manifests/future",
+            client::response()
+                .header("content-type", "application/vnd.example.model.v5+json")
+                .body(r#"{"schemaVersion":5,"mediaType":"application/vnd.example.model.v5+json","weights":[{"name":"model.bin","digest":"sha256:weights","size":900}],"runtime":{"architecture":"riscv64"}}"#),
+        )
+        .with(
+            "registry.test/v2/team/app/manifests/malformed",
+            client::response().body("not json"),
+        )
+        .with(
+            "registry.test/v2/team/app/manifests/unsupported-encoding",
+            client::response()
+                .header("content-encoding", "custom-compression")
+                .body("not decoded"),
+        )
+        .with(
+            "registry.test/v2/team/app/manifests/forbidden",
+            client::response().status(403),
         )
         .with("registry.test/v2/team/app/manifests/missing", 404);
     app.get("/repositories/team/app")
@@ -112,13 +186,24 @@ async fn repository_tags_require_pull_access(app: Application) -> laravel::Resul
         .assert_inertia()
         .component("registry/Tag")
         .equals("tag", serde_json::json!("8.3-cli"))
-        .equals("manifest_available", serde_json::json!(true))
+        .equals("manifest.available", serde_json::json!(true))
+        .equals("manifest.format", serde_json::json!("Container image manifest"))
+        .equals("manifest.imageConfig.architecture", serde_json::json!("amd64"))
+        .equals("manifest.imageConfig.variant", serde_json::json!("v3"))
         .equals(
-            "layers",
+            "manifest.layers",
             serde_json::json!([{
                 "mediaType": "application/vnd.oci.image.layer.v1.tar+gzip",
+                "digest": "sha256:abc",
                 "size": 2048,
-                "digest": "sha256:abc"
+                "artifactType": null,
+                "platform": null,
+                "annotations": null,
+                "raw": {
+                    "mediaType": "application/vnd.oci.image.layer.v1.tar+gzip",
+                    "size": 2048,
+                    "digest": "sha256:abc"
+                }
             }]),
         );
     app.get("/repositories/team/app?tag=index-tag")
@@ -126,16 +211,100 @@ async fn repository_tags_require_pull_access(app: Application) -> laravel::Resul
         .await
         .assert_inertia()
         .component("registry/Tag")
-        .equals("manifest_available", serde_json::json!(false));
+        .equals("manifest.available", serde_json::json!(true))
+        .equals("manifest.format", serde_json::json!("Image index / manifest list"))
+        .equals("manifest.manifests.1.platform.architecture", serde_json::json!("arm64"));
+    app.get("/repositories/team/app?tag=index-tag&manifest=sha256%3Achild-amd64")
+        .acting_as(&user)
+        .await
+        .assert_inertia()
+        .component("registry/Tag")
+        .equals("manifest.reference", serde_json::json!("sha256:child-amd64"))
+        .equals("manifest.config.digest", serde_json::json!("sha256:config"));
+    app.get("/repositories/team/app?tag=oci-index")
+        .acting_as(&user)
+        .await
+        .assert_inertia()
+        .component("registry/Tag")
+        .equals("manifest.format", serde_json::json!("Image index / manifest list"));
+    app.get("/repositories/team/app?tag=oci-index&manifest=sha256%3Anested")
+        .acting_as(&user)
+        .await
+        .assert_inertia()
+        .component("registry/Tag")
+        .equals("manifest.manifests.0.digest", serde_json::json!("sha256:oci-child"));
+    app.get("/repositories/team/app?tag=oci-index&manifest=sha256%3Aoci-child")
+        .acting_as(&user)
+        .await
+        .assert_inertia()
+        .component("registry/Tag")
+        .equals("manifest.config.digest", serde_json::json!("sha256:oci-config"));
+    app.get("/repositories/team/app?tag=legacy")
+        .acting_as(&user)
+        .await
+        .assert_inertia()
+        .component("registry/Tag")
+        .equals("manifest.available", serde_json::json!(true))
+        .equals("manifest.layersReversed", serde_json::json!(true))
+        .equals("manifest.layers.0.digest", serde_json::json!("sha256:base"))
+        .equals("manifest.legacyArchitecture", serde_json::json!("amd64"))
+        .equals("manifest.history.0.id", serde_json::json!("top"));
+    app.get("/repositories/team/app?tag=legacy-unsigned")
+        .acting_as(&user)
+        .await
+        .assert_inertia()
+        .component("registry/Tag")
+        .equals("manifest.available", serde_json::json!(true))
+        .equals("manifest.layers.0.digest", serde_json::json!("sha256:old"));
+    app.get("/repositories/team/app?tag=artifact")
+        .acting_as(&user)
+        .await
+        .assert_inertia()
+        .component("registry/Tag")
+        .equals(
+            "manifest.artifactType",
+            serde_json::json!("application/vnd.example.model.v1"),
+        )
+        .equals("manifest.subject.digest", serde_json::json!("sha256:base"))
+        .equals("manifest.layers.0.annotations.format", serde_json::json!("safetensors"));
+    app.get("/repositories/team/app?tag=future")
+        .acting_as(&user)
+        .await
+        .assert_inertia()
+        .component("registry/Tag")
+        .equals("manifest.available", serde_json::json!(true))
+        .equals(
+            "manifest.format",
+            serde_json::json!("Manifest with unrecognized structure"),
+        )
+        .equals("manifest.raw.runtime.architecture", serde_json::json!("riscv64"));
+    app.get("/repositories/team/app?tag=malformed")
+        .acting_as(&user)
+        .await
+        .assert_inertia()
+        .component("registry/Tag")
+        .equals("manifest.errorKind", serde_json::json!("malformed_manifest"));
+    app.get("/repositories/team/app?tag=unsupported-encoding")
+        .acting_as(&user)
+        .await
+        .assert_inertia()
+        .component("registry/Tag")
+        .equals("manifest.errorKind", serde_json::json!("unsupported_encoding"));
+    app.get("/repositories/team/app?tag=forbidden")
+        .acting_as(&user)
+        .await
+        .assert_inertia()
+        .component("registry/Tag")
+        .equals("manifest.errorKind", serde_json::json!("access_denied"));
     app.get("/repositories/team/app?tag=missing")
         .acting_as(&user)
         .await
         .assert_inertia()
         .component("registry/Tag")
-        .equals("manifest_available", serde_json::json!(false));
+        .equals("manifest.errorKind", serde_json::json!("not_found"));
     http.assert_sent(|request| {
         request.url().ends_with("/v2/team/app/manifests/8.3-cli")
-            && request.has_header("accept", "application/vnd.oci.image.manifest.v1+json, application/vnd.docker.distribution.manifest.v2+json")
+            && request.has_header("accept", "application/vnd.oci.image.manifest.v1+json, application/vnd.oci.image.index.v1+json, application/vnd.docker.distribution.manifest.v2+json, application/vnd.docker.distribution.manifest.list.v2+json, application/vnd.docker.distribution.manifest.v1+json, application/vnd.docker.distribution.manifest.v1+prettyjws, application/json, */*")
     });
     let path = std::env::temp_dir().join(format!("hawse-test-rsa-{}.pem", std::process::id()));
     std::fs::remove_file(path)?;
@@ -194,8 +363,7 @@ async fn registry_managers_can_review_repository_access_without_personal_pull(ap
         .equals("tags", serde_json::json!(["latest", "v1"]))
         .satisfies("users_with_access", |accesses: Vec<serde_json::Value>| {
             accesses.iter().any(|access| {
-                access["id"] == serde_json::json!(member.id)
-                    && access["actions"] == serde_json::json!(["pull", "push"])
+                access["id"] == serde_json::json!(member.id) && access["actions"] == serde_json::json!(["pull", "push"])
             })
         });
     let path = std::env::temp_dir().join(format!("hawse-test-rsa-{}.pem", std::process::id()));
