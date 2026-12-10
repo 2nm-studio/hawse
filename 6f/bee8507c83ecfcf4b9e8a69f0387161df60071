@@ -1,0 +1,57 @@
+resources/js/pages/auth/LoginCode.tsx
+  s_7fbf8ac3460014::t_cf1d2090f84d23 1-31
+database/migrations/2026_12_10_201500_create_login_challenges.rs
+  s_7fbf8ac3460014::t_e6e61957417918 1-17
+src/models/mod.rs
+  s_7fbf8ac3460014::t_116d111d4340a4 2,7
+src/routes/web.rs
+  s_7fbf8ac3460014::t_4e2362d8c9fd4f 31-34
+  s_7fbf8ac3460014::t_4878b0ce62b192 28-30
+src/http/handlers/sessions.rs
+  s_7fbf8ac3460014::t_60c09b124bdbbe 9
+  s_7fbf8ac3460014::t_fc1db08692dfa4 2,5,11,30-34,36-45,57,59-65,67-82,84-143,145
+  s_7fbf8ac3460014::t_60da38eabf642d 6
+  s_7fbf8ac3460014::t_8b53a3bfdeee35 35
+  s_7fbf8ac3460014::t_57b3998b6b12eb 83
+tests/authentication.rs
+  s_7fbf8ac3460014::t_fac4f919523f46 125-161
+  s_7fbf8ac3460014::t_8b53a3bfdeee35 62-63,100-101,175-176
+  s_7fbf8ac3460014::t_e6e0862ced09cc 78-81,110-113,184-187
+  s_7fbf8ac3460014::t_f8e6d0f8ad302b 54,65-77,82-91,95-99,103-109,114-117,164,178-183,188-191
+  s_7fbf8ac3460014::t_636607ed8fe89c 124
+src/models/login_challenge.rs
+  s_7fbf8ac3460014::t_fcbd9d48357808 1-26
+"backlog/tasks/task-6 - Code-à-usage-unique-par-e-mail.md"
+  s_7fbf8ac3460014::t_3e7a43ca222200 17,20
+  s_7fbf8ac3460014::t_323b138312f90a 4,8,34-35,46-57
+  s_7fbf8ac3460014::t_af3ac7d72658dd 23
+  s_7fbf8ac3460014::t_5f355eb44dbb89 14-16,21
+  s_7fbf8ac3460014::t_3375a07a2c3bd6 26
+  s_7fbf8ac3460014::t_169c7088b1ddfb 22
+  s_7fbf8ac3460014::t_c05c433e3678d6 27
+  s_7fbf8ac3460014::t_608708ba3cc977 19
+  s_7fbf8ac3460014::t_b76ffd6782442a 18
+  s_7fbf8ac3460014::t_409661d1af7639 24
+  s_7fbf8ac3460014::t_76f6a9aead0aaf 5-6,37-45
+  s_7fbf8ac3460014::t_fe19ca2719e5a5 25
+groma/systems/hawse/components/login-challenge.md
+  s_7fbf8ac3460014::t_5f7d249c86b87f 1-12
+groma/systems/hawse/components/logincode.md
+  s_7fbf8ac3460014::t_e011c1dc8e7600 1-14
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "6fbee8507c83ecfcf4b9e8a69f0387161df60071",
+  "prompts": {},
+  "sessions": {
+    "s_7fbf8ac3460014": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a25baf-3e9d-7861-9f82-cf8fb6aafbcb",
+        "model": "gpt-6-luna"
+      },
+      "human_author": "Mahmoud <mahmoudnjoya99@gmail.com>"
+    }
+  }
+}
