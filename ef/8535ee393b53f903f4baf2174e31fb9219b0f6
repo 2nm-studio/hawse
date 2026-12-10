@@ -1,0 +1,19 @@
+"backlog/tasks/task-29 - Inviter-les-utilisateurs-et-attribuer-leurs-permissions.md"
+  s_7fbf8ac3460014::t_e3d9574c5c84ab 4,8,43-45,66-67,69-74
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "ef8535ee393b53f903f4baf2174e31fb9219b0f6",
+  "prompts": {},
+  "sessions": {
+    "s_7fbf8ac3460014": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a25baf-3e9d-7861-9f82-cf8fb6aafbcb",
+        "model": "gpt-6-luna"
+      },
+      "human_author": "Mahmoud <mahmoudnjoya99@gmail.com>"
+    }
+  }
+}
