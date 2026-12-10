@@ -5,7 +5,7 @@ status: In Progress
 assignee:
   - '@codex'
 created_date: '2026-12-06T20:51:39Z'
-updated_date: '2026-12-07T23:19:49Z'
+updated_date: '2026-12-10T13:42:29Z'
 labels: []
 milestone: m-1
 dependencies:
@@ -49,6 +49,8 @@ Après la première installation le super-administrateur invite les utilisateurs
 
 <!-- SECTION:PLAN:BEGIN -->
 1. Enregistrer des invitations à usage unique et expirables, en conservant une empreinte du secret. 2. Permettre aux administrateurs autorisés de les créer et révoquer par e-mail. 3. Accepter atomiquement une invitation et attribuer seulement les permissions déléguées. 4. Ajouter les écrans et vérifier les scénarios essentiels.
+
+Permettre aux membres authentifiés de consulter la liste des membres ; limiter la liste des invitations et les actions d’invitation aux comptes ayant invite.users.
 <!-- SECTION:PLAN:END -->
 
 ## Implementation Notes
@@ -57,4 +59,8 @@ Après la première installation le super-administrateur invite les utilisateurs
 Stockage préparé pour invitation à usage unique, expiration, révocation et permissions ; aucun parcours d’envoi ni d’acceptation n’est encore exposé.
 
 Parcours d’invitation ajouté : envoi, création du compte par lien à usage unique, permission déléguée, expiration et révocation. Vérifications ciblées avec mail simulé : acceptation, réutilisation refusée, révocation, expiration et refus de délégation excessive. La réception spécifique par MailDev reste à vérifier.
+
+La page Membres est maintenant lisible par les comptes authentifiés sans permission invite.users. Pour ces comptes, seuls les membres sont chargés et affichés ; invitations et actions restent réservées aux comptes autorisés. Vérifié : bun run types:check et cargo check.
+
+Le serveur corrigé a été recompilé et relancé sur 127.0.0.1:8540. Vérification HTTP non authentifiée : /invitations redirige vers /login (302), comportement attendu ; le navigateur connecté n’était pas accessible à l’agent pour le test visuel.
 <!-- SECTION:NOTES:END -->

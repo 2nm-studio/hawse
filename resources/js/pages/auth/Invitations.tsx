@@ -14,7 +14,7 @@ import { Table, TableBody, TableCell, TableHead, TableHeader, TableRow } from '@
 type Member = { id: number; name: string; email: string; email_verified_at: string | null };
 type Invitation = { id: number; email: string; accepted_at: string | null; expires_at: string };
 
-export default function Invitations({ members, invitations }: { members: Member[]; invitations: Invitation[] }) {
+export default function Invitations({ members, invitations, can_invite }: { members: Member[]; invitations: Invitation[]; can_invite: boolean }) {
     const [inviteOpen, setInviteOpen] = useState(false);
     const pending = invitations.filter((invitation) => !invitation.accepted_at).length;
 
@@ -30,7 +30,7 @@ export default function Invitations({ members, invitations }: { members: Member[
                             </div>
                             <div className="rules-list-toolbar">
                                 <Badge color="gray">{members.length} membre{members.length === 1 ? '' : 's'}</Badge>
-                                <Button type="button" leadingIcon={MailPlus} onClick={() => setInviteOpen(true)}>Inviter une personne</Button>
+                                {can_invite && <Button type="button" leadingIcon={MailPlus} onClick={() => setInviteOpen(true)}>Inviter une personne</Button>}
                             </div>
                         </div>
                         {members.length === 0 ? (
@@ -73,7 +73,7 @@ export default function Invitations({ members, invitations }: { members: Member[
                     </CardContent>
                 </Card>
 
-                <Card className="members-list-card hawse-outlined-card">
+                {can_invite && <Card className="members-list-card hawse-outlined-card">
                     <CardContent className="rules-list-body">
                         <div className="rules-list-heading flex-col items-stretch sm:flex-row sm:items-center">
                             <div>
@@ -146,7 +146,7 @@ export default function Invitations({ members, invitations }: { members: Member[
                             <ArrowUpRight size={16} className="hawse-action-row-chevron" aria-hidden />
                         </Link>
                     </CardContent>
-                </Card>
+                </Card>}
             </div>
 
             <Dialog open={inviteOpen} onOpenChange={setInviteOpen}>

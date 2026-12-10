@@ -18,10 +18,14 @@ pub struct NewInvitation {
 }
 
 pub async fn index(user: Authenticated<User>) -> laravel::Result<Page> {
-    user.authorize(UserPolicy::invite, ()).await?;
-    let invitations = Invitation::query().get().await?;
+    let can_invite = user.can(UserPolicy::invite, ()).await?;
+    let invitations = if can_invite {
+        Invitation::query().get().await?
+    } else {
+        Vec::new()
+    };
     let members = User::query().order_by(User::name).get().await?;
-    Ok(inertia::render("auth/Invitations", props! { invitations, members }))
+    Ok(inertia::render("auth/Invitations", props! { invitations, members, can_invite }))
 }
 
 pub async fn store(user: Authenticated<User>, Valid(input): Valid<NewInvitation>) -> laravel::Result<Redirect> {

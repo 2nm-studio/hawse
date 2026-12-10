@@ -18,6 +18,13 @@ async fn administrator_invites_a_user_once(app: Application) -> laravel::Result<
         ])
         .await
         .assert_redirect_to("/invitations");
+    app.get("/invitations")
+        .acting_as(&admin)
+        .await
+        .assert_inertia()
+        .component("auth/Invitations")
+        .equals("can_invite", true)
+        .has_count("invitations", 1);
     let sent = mail.sent::<Message>();
     assert_eq!(sent.len(), 1);
     assert!(sent[0].has_to("invitee@example.test"));
@@ -53,6 +60,14 @@ async fn only_authorized_users_can_invite_and_revoked_links_fail(app: Applicatio
         .form([("email", "new@example.test")])
         .await
         .assert_forbidden();
+    app.get("/invitations")
+        .acting_as(&other)
+        .await
+        .assert_inertia()
+        .component("auth/Invitations")
+        .equals("can_invite", false)
+        .has_count("members", 2)
+        .has_count("invitations", 0);
     registrar.find_or_create_permission("invite.users", "web").await?;
     other.give_permission_to("invite.users").await?;
     app.post("/invitations")
@@ -68,6 +83,12 @@ async fn only_authorized_users_can_invite_and_revoked_links_fail(app: Applicatio
     let sent = mail.sent::<Message>();
     let link = sent[0].text().unwrap().split_whitespace().last().unwrap();
     let invitation = app::models::Invitation::query().first().await?.unwrap();
+    let viewer = User::factory().create().await?;
+    app.delete(&format!("/invitation-revocations/{}", invitation.id))
+        .acting_as(&viewer)
+        .await
+        .assert_forbidden();
+    app.assert_database_count("invitations", 1).await;
     app.delete(&format!("/invitation-revocations/{}", invitation.id))
         .acting_as(&admin)
         .await
