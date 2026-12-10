@@ -1,0 +1,19 @@
+"backlog/tasks/task-36 - Explore-OCI-image-layers.md"
+  s_a7dc29cf6d3c98::t_988bf0d3489099 7,65-66,72
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "0d411620cac357f575e3621942fddf5e06d95d9b",
+  "prompts": {},
+  "sessions": {
+    "s_a7dc29cf6d3c98": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a261b6-f8fe-7932-80a3-2b30d03ff803",
+        "model": "gpt-6-luna"
+      },
+      "human_author": "Mahmoud <mahmoudnjoya99@gmail.com>"
+    }
+  }
+}
