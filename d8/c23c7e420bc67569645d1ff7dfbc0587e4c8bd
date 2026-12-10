@@ -1,0 +1,28 @@
+"backlog/tasks/task-29 - Inviter-les-utilisateurs-et-attribuer-leurs-permissions.md"
+  s_7fbf8ac3460014::t_ed7c4628a50619 62-63
+  s_7fbf8ac3460014::t_ce84c1a0ae766a 8,64-65
+  s_7fbf8ac3460014::t_58e8698e48519f 52-53
+src/http/handlers/invitations.rs
+  s_7fbf8ac3460014::t_8102f62f8ba1e1 21-26,28
+resources/js/pages/auth/Invitations.tsx
+  s_7fbf8ac3460014::t_e317945e1a6314 17,33,76,149,191
+tests/invitations.rs
+  s_7fbf8ac3460014::t_e28147574b5461 86,88
+  s_7fbf8ac3460014::t_af1924c3aa44a4 21-27,63-70,87,89-91
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "d8c23c7e420bc67569645d1ff7dfbc0587e4c8bd",
+  "prompts": {},
+  "sessions": {
+    "s_7fbf8ac3460014": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a25baf-3e9d-7861-9f82-cf8fb6aafbcb",
+        "model": "gpt-6-luna"
+      },
+      "human_author": "Mahmoud <mahmoudnjoya99@gmail.com>"
+    }
+  }
+}
