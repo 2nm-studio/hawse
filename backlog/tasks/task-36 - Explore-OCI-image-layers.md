@@ -4,7 +4,7 @@ title: Explore OCI image layers
 status: Done
 assignee: []
 created_date: '2026-12-10T21:18:37Z'
-updated_date: '2026-12-10T23:39:22Z'
+updated_date: '2026-12-10T23:46:04Z'
 labels: []
 dependencies: []
 references:
@@ -41,6 +41,7 @@ Users must be able to inspect every tagged object in the connected registry, inc
 - [x] #4 A valid unknown or future media type remains inspectable through its generic manifest structure; it is not reported as unavailable solely because Hawse does not know its type.
 - [x] #5 A missing tag, access denial, registry failure, malformed JSON, and unsupported content encoding are reported distinctly from a valid unfamiliar manifest.
 - [x] #6 The page explicitly distinguishes schema/media types from registry protocol versions and does not claim a standardized Registry API V3.
+- [x] #7 Les badges système et architecture sont espacés du libellé de leur section.
 <!-- AC:END -->
 
 ## Implementation Plan
@@ -57,10 +58,14 @@ Validation: npm run types:check passed. bun run test --test registry_access pass
 Copy action now awaits the Clipboard API and announces visible animated success or failure feedback. Validation after the copy-feedback change: npm run types:check passed; bun run test --test registry_access passed (10/10). Rebuilt and restarted the 8540 server; unauthenticated HTTP probe reached the route and received the expected 302 login redirect. Embedded browser host was unavailable for a new visual session.
 
 Verification de la version élargie: bun run test --test registry_access passed (10/10), couvrant Docker schema 1 signé et non signé, manifests et indexes OCI/Docker, indexes imbriqués, artifact, media type futur, erreurs de décodage/JSON, refus et tag absent. bun run types:check passed; git diff --check passed. L’host navigateur CUA était indisponible, donc aucun contrôle visuel manuel pendant cette reprise.
+
+Dernier retour UI : le paragraphe explicatif redondant a été supprimé, et un espacement supérieur de 8 px a été ajouté aux badges Système et architecture. npm run types:check et bun run test --test registry_access passent (10/10). La vérification visuelle finale n’a pas pu être faite : l’accès à Google Chrome n’a pas été approuvé.
+
+Complément UI: suppression du paragraphe explicatif redondant; l’intitulé « Version du schéma (distincte de l’API Registry) » garde la distinction explicite dans la fiche. Ajout de mt-2 (8 px) au groupe de badges Système/architecture. Validation après ces retouches: bun run types:check passed, bun run test --test registry_access passed (10/10), git diff --check passed. CUA indisponible pour une capture manuelle.
 <!-- SECTION:NOTES:END -->
 
 ## Final Summary
 
 <!-- SECTION:FINAL_SUMMARY:BEGIN -->
-L’inspecteur de manifestes reconnaît les manifests Docker et OCI, index et artifacts; affiche les descripteurs, les champs génériques et les relations de plateforme; et expose les enfants par digest, y compris les index imbriqués. Les types inconnus valides restent lisibles, tandis que les erreurs du registre sont différenciées. La page précise que schema/media types ne déterminent pas la version de l’API Registry. Vérifié par 10 tests d’accès, le typecheck TypeScript et git diff --check. Contrôle visuel CUA indisponible.
+L’inspecteur reconnaît les manifests Docker/OCI, indexes et artifacts, affiche descripteurs et métadonnées de plateforme, et ouvre les manifests enfants par digest, y compris les indexes imbriqués. Les media types inconnus valides restent explorables; les erreurs sont différenciées. La page identifie le schéma comme distinct de l’API Registry et espace les badges système/architecture. Vérifié par 10 tests d’accès, le typecheck et git diff --check; vérification visuelle CUA indisponible.
 <!-- SECTION:FINAL_SUMMARY:END -->
