@@ -1,0 +1,26 @@
+"backlog/tasks/task-12 - Catalogue-cartes-et-tableau.md"
+  s_7fbf8ac3460014::t_e719b7be4736b3 49-50
+  s_7fbf8ac3460014::t_62e8186d60a0b8 45-46
+  s_7fbf8ac3460014::t_4ab74a41dbb084 8,25
+  s_7fbf8ac3460014::t_061ba6feb17d8d 47-48
+resources/js/pages/registry/Catalog.tsx
+  s_7fbf8ac3460014::t_c2c42e02ac8b89 28,34,45
+resources/css/app.css
+  s_7fbf8ac3460014::t_404b46ff92fb00 1226-1228,1520
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "f30d74f3007bf8a791ab2d8bd8a9080ca0894218",
+  "prompts": {},
+  "sessions": {
+    "s_7fbf8ac3460014": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a25baf-3e9d-7861-9f82-cf8fb6aafbcb",
+        "model": "gpt-6-luna"
+      },
+      "human_author": "Mahmoud <mahmoudnjoya99@gmail.com>"
+    }
+  }
+}
