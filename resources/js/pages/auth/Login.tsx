@@ -16,7 +16,7 @@ export default function Login() {
                 <Form action="/login" method="post">
                     {({ errors, processing }) => (
                         <FieldGroup>
-                            <Field><FieldLabel htmlFor="email">Adresse e-mail</FieldLabel><Input id="email" name="email" type="email" autoComplete="email" required />{errors.email && <FieldError>{errors.email}</FieldError>}</Field>
+                            <Field><FieldLabel htmlFor="username">Nom d’utilisateur ou adresse e-mail</FieldLabel><Input id="username" name="username" autoComplete="username" required />{errors.username && <FieldError>{errors.username}</FieldError>}</Field>
                             <Field><FieldLabel htmlFor="password">Mot de passe</FieldLabel><Input id="password" name="password" type="password" autoComplete="current-password" required />{errors.password && <FieldError>{errors.password}</FieldError>}</Field>
                             <Field orientation="horizontal" className="auth-remember"><Checkbox id="remember" name="remember" value="true" /><FieldLabel htmlFor="remember">Se souvenir de moi</FieldLabel></Field>
                             <Button disabled={processing} type="submit">{processing ? 'Connexion…' : 'Se connecter'}</Button>

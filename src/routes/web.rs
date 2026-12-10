@@ -37,6 +37,9 @@ pub fn routes(route: &mut Router) {
                 .middleware(Throttle::per_minute(6).bucket("verification-verify"));
             route.get("/account", account::show).middleware(RequireVerifiedEmail);
             route
+                .put("/account/username", account::update_username)
+                .middleware(RequireVerifiedEmail);
+            route
                 .get("/repositories", repositories::index)
                 .middleware(RequireVerifiedEmail);
             route

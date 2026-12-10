@@ -56,8 +56,10 @@ pub async fn store(
             laravel::abort!(404);
         }
         let permissions: Vec<String> = serde_json::from_str(&invitation.permissions)?;
+        let username = User::username_for_email(&invitation.email).await?;
         let user = create!(User {
             name: &input.name,
+            username: &username,
             email: &invitation.email,
             password: &input.password,
             email_verified_at: laravel::now().timestamp(),

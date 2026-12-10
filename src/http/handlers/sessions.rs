@@ -11,8 +11,8 @@ use crate::models::User;
 #[validate(anyone)]
 pub struct Login {
     #[transform(lowercase)]
-    #[validate(required, email)]
-    email: String,
+    #[validate(required, max_length(255))]
+    username: String,
     #[validate(required)]
     password: Password,
     #[serde(default)]
@@ -26,13 +26,16 @@ pub async fn create() -> Page {
 
 pub async fn store(auth: Auth<User>, login: ValidRequest<Login>) -> laravel::Result<Redirect> {
     let limit = Limit::per_minute(5);
-    let key = format!("login:{}|{}", login.email.to_lowercase(), login.request().ip());
+    let key = format!("login:{}|{}", login.username, login.request().ip());
     rate_limit::check(&key, limit).await??;
-    if let Err(error) = auth
-        .attempt(&login.email, &login.password)
-        .remember(login.remember)
-        .await
-    {
+    let username = if login.username.contains('@') {
+        User::first_where(User::email.eq(login.username.as_str()))
+            .await?
+            .map_or_else(|| login.username.clone(), |user| user.username)
+    } else {
+        login.username.clone()
+    };
+    if let Err(error) = auth.attempt(&username, &login.password).remember(login.remember).await {
         rate_limit::hit(&key, limit).await?;
         return Err(error);
     }

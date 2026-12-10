@@ -1,10 +1,12 @@
-import { Link } from '@inertiajs/react';
+import { Form, Link } from '@inertiajs/react';
 import { ArrowDownToLine, ArrowUpRight, ArrowUpToLine, Box, Clock3, Fingerprint, GitBranch, Layers3, ShieldCheck, Sparkles, Users, type LucideIcon } from 'lucide-react';
 import type { ReactNode } from 'react';
 import { AppShell } from '@/components/AppShell';
 import { Badge } from '@/components/ui/badge';
 import { Button } from '@/components/ui/button';
 import { Card, CardContent, CardGroup } from '@/components/ui/card';
+import { Field, FieldError, FieldGroup, FieldLabel } from '@/components/ui/field';
+import { Input } from '@/components/ui/input';
 import { Table, TableBody, TableCell, TableHead, TableHeader, TableRow } from '@/components/ui/table';
 
 type PreviewEvent = { id: string; actor: string; action: string; subject: string; time: string };
@@ -14,10 +16,35 @@ const previewEvents: PreviewEvent[] = [
     { id: 'evt-3', actor: 'pipeline-release', action: 'a consulté', subject: 'ml/embeddings:v7', time: 'Il y a 1 h' },
 ];
 
-export default function Account({ name, can_manage_registry, can_invite }: { name: string; can_manage_registry: boolean; can_invite: boolean }) {
+export default function Account({ name, username, can_manage_registry, can_invite }: { name: string; username: string; can_manage_registry: boolean; can_invite: boolean }) {
     return (
         <AppShell active="overview" title="Compte" eyebrow="ESPACE DE TRAVAIL" description="Les accès de vos clients au registre, puis les artefacts qu’ils utilisent." name={name}>
             <div className="@container/overview overview-page min-w-0 w-full">
+                <Card className="overview-section hawse-outlined-card" aria-label="Identifiant de connexion">
+                    <CardContent>
+                        <div className="section-title-row">
+                            <div>
+                                <p className="section-kicker">Votre compte</p>
+                                <h2>Identifiant de connexion</h2>
+                            </div>
+                            <Badge color="cyan" size="compact">Nom d’utilisateur</Badge>
+                        </div>
+                        <p className="section-description">Connectez-vous avec ce nom et votre mot de passe. Votre adresse e-mail reste inchangée.</p>
+                        <Form action="/account/username" method="put">
+                            {({ errors, processing }) => (
+                                <FieldGroup>
+                                    <Field>
+                                        <FieldLabel htmlFor="username">Nom d’utilisateur</FieldLabel>
+                                        <Input id="username" name="username" autoComplete="username" defaultValue={username} maxLength={64} required />
+                                        {errors.username && <FieldError>{errors.username}</FieldError>}
+                                    </Field>
+                                    <Button disabled={processing} type="submit">{processing ? 'Enregistrement…' : 'Enregistrer le nom'}</Button>
+                                </FieldGroup>
+                            )}
+                        </Form>
+                    </CardContent>
+                </Card>
+
                 <Card className="overview-priority hawse-outlined-card" aria-label="Priorités du produit">
                     <CardContent className="overview-priority-body">
                         <div className="overview-priority-hero">

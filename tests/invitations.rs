@@ -41,6 +41,7 @@ async fn administrator_invites_a_user_once(app: Application) -> laravel::Result<
     let user = User::first_where(User::email.eq("invitee@example.test"))
         .await?
         .unwrap();
+    assert_eq!(user.username, "invitee");
     assert!(user.has_permission_to("manage.registry_rules").await?);
     assert!(!user.has_role("super-admin").await?);
     app.get(link).await.assert_not_found();

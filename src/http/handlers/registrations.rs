@@ -44,8 +44,10 @@ pub async fn store(
         if !needed().await? {
             laravel::abort!(403);
         }
+        let username = User::username_for_email(&form.email).await?;
         let user = create!(User {
             name: &form.name,
+            username: &username,
             email: &form.email,
             password: &form.password
         })

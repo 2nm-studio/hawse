@@ -20,6 +20,7 @@ async fn users_can_register_and_log_out(app: Application) -> laravel::Result<()>
     let user = User::first_where(User::email.eq("alex@example.com"))
         .await?
         .expect("first user");
+    assert_eq!(user.username, "alex");
     assert!(!user.has_role("super-admin").await?);
     app.get("/account")
         .with_cookies_from(&response)
@@ -53,15 +54,60 @@ async fn users_can_log_in_and_wrong_password_is_rejected(app: Application) -> la
     let user = create!(User::factory() { password: "password123" }).await?;
     app.post("/login")
         .from("/login")
-        .form([("email", user.email.as_str()), ("password", "wrong-password")])
+        .form([("username", user.username.as_str()), ("password", "wrong-password")])
         .await
-        .assert_redirect_back_with_errors(&["email"])
+        .assert_redirect_back_with_errors(&["username"])
         .assert_guest();
     app.post("/login")
-        .form([("email", user.email.as_str()), ("password", "password123")])
+        .form([("username", user.username.as_str()), ("password", "password123")])
         .await
         .assert_redirect_to("/account")
         .assert_authenticated_as(&user);
+    app.post("/login")
+        .form([("username", user.email.as_str()), ("password", "password123")])
+        .await
+        .assert_redirect_to("/account")
+        .assert_authenticated_as(&user);
+    Ok(())
+}
+
+#[laravel::test]
+async fn users_can_change_their_username_but_not_claim_another_users(app: Application) -> laravel::Result<()> {
+    let user = User::factory().create().await?;
+    let other = User::factory().create().await?;
+
+    app.put("/account/username")
+        .acting_as(&user)
+        .form([("username", "new-name")])
+        .await
+        .assert_redirect_to("/account");
+    app.assert_database_has("users", json!({"id": user.id, "username": "new-name"}))
+        .await;
+    app.post("/login")
+        .form([("username", "new-name"), ("password", "password")])
+        .await
+        .assert_redirect_to("/account")
+        .assert_authenticated_as(&user);
+
+    app.put("/account/username")
+        .acting_as(&user)
+        .from("/account")
+        .form([("username", other.username.as_str())])
+        .await
+        .assert_redirect_back_with_errors(&["username"]);
+
+    Ok(())
+}
+
+#[laravel::test]
+async fn generated_usernames_are_unique_for_the_same_email_local_part(_app: Application) -> laravel::Result<()> {
+    create!(User::factory() {
+        email: "maria@example.test",
+        username: "maria",
+    })
+    .await?;
+
+    assert_eq!(User::username_for_email("maria@another.test").await?, "maria-2");
     Ok(())
 }
 

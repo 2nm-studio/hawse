@@ -260,6 +260,7 @@ async fn registry_credentials_require_a_verified_account(_app: Application) -> l
     let user = User::factory().create().await?;
     let pending = User::factory().unverified().create().await?;
     assert!(authenticate(&user.email, "password").await?.is_some());
+    assert!(authenticate(&user.username, "password").await?.is_some());
     assert!(authenticate(&user.email, "wrong").await?.is_none());
     assert!(authenticate(&pending.email, "password").await?.is_none());
     assert!(authenticate("missing@example.test", "password").await?.is_none());

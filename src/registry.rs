@@ -5,8 +5,13 @@ use serde::Serialize;
 use crate::models::{RegistryAccessRule, User};
 
 /// Authenticate registry credentials without creating a browser session.
-pub async fn authenticate(email: &str, password: &str) -> laravel::Result<Option<User>> {
-    let user = User::first_where(User::email.eq(email.to_lowercase())).await?;
+pub async fn authenticate(identifier: &str, password: &str) -> laravel::Result<Option<User>> {
+    let identifier = identifier.to_lowercase();
+    let user = if identifier.contains('@') {
+        User::first_where(User::email.eq(identifier.as_str())).await?
+    } else {
+        User::first_where(User::username.eq(identifier.as_str())).await?
+    };
     let Some(user) = user else {
         let _ = laravel::hash::make(password).await;
         return Ok(None);
