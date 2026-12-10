@@ -1,12 +1,13 @@
-use laravel::auth::Authenticated;
+use laravel::auth::{Authenticated, Authorizable};
 use laravel::config::Section;
 use laravel::http::client;
 use laravel::inertia::{self, Page, props};
 use laravel::prelude::*;
 use serde::Deserialize;
+use serde::Serialize;
 
 use crate::config::services::RegistryTokens;
-use crate::models::User;
+use crate::models::{RegistryAccessRule, RegistryAccessRulePolicy, User};
 use crate::registry::{self, Access};
 
 #[derive(Deserialize)]
@@ -17,6 +18,23 @@ struct Catalog {
 #[derive(Deserialize)]
 struct Tags {
     tags: Option<Vec<String>>,
+}
+
+#[derive(Serialize)]
+struct UserAccess {
+    id: u64,
+    name: String,
+    email: String,
+    actions: Vec<String>,
+    direct_rule_id: Option<u64>,
+    direct_actions: Vec<String>,
+}
+
+#[derive(Serialize)]
+struct MemberSummary {
+    id: u64,
+    name: String,
+    email: String,
 }
 
 pub async fn show(
@@ -34,48 +52,123 @@ pub async fn show(
     {
         laravel::abort!(404);
     }
-    let access = Access {
+    let requested_access = Access {
         resource_type: "repository".into(),
         name: name.clone(),
-        actions: vec!["pull".into()],
+        actions: vec!["pull".into(), "push".into(), "delete".into()],
     };
-    if registry::authorized_access(user.id, &access).await?.actions.is_empty() {
+    let can_manage_access = user.can(RegistryAccessRulePolicy::manage, ()).await?;
+    let own_actions = registry::authorized_access(user.id, &requested_access).await?.actions;
+    if !can_manage_access && own_actions.is_empty() {
         laravel::abort!(404);
     }
-    let (Some(base), Some(service), Some(issuer), Some(key_id), Some(key_path)) = (
-        &config.registry_url,
-        &config.service,
-        &config.issuer,
-        &config.key_id,
-        &config.private_key_path,
-    ) else {
-        laravel::abort!(503)
-    };
-    let key = tokio::fs::read(key_path).await?;
-    let token = registry::sign_token(issuer, &user.email, service, key_id, &key, &[access])?;
-    let url = format!("{}/v2/{name}/tags/list", base.trim_end_matches('/'));
     let mut tags = Vec::new();
-    let mut cursor = String::new();
-    loop {
-        let response = client::get(&url)
-            .token(&token)
-            .query([("n", "100"), ("last", cursor.as_str())])
-            .ensure_successful()
-            .await?;
-        let more = response.header("link").is_some();
-        let page: Tags = response.json()?;
-        let entries = page.tags.unwrap_or_default();
-        let next = entries.last().cloned();
-        tags.extend(entries);
-        if !more {
-            break;
-        }
-        let Some(next) = next.filter(|next| next != &cursor) else {
-            laravel::abort!(502)
+    let can_view_tags = can_manage_access || own_actions.iter().any(|action| action == "pull");
+    if can_view_tags {
+        let (Some(base), Some(service), Some(issuer), Some(key_id), Some(key_path)) = (
+            &config.registry_url,
+            &config.service,
+            &config.issuer,
+            &config.key_id,
+            &config.private_key_path,
+        ) else {
+            laravel::abort!(503)
         };
-        cursor = next;
+        let key = tokio::fs::read(key_path).await?;
+        let tag_access = Access {
+            resource_type: "repository".into(),
+            name: name.clone(),
+            actions: vec!["pull".into()],
+        };
+        let token = registry::sign_token(issuer, &user.email, service, key_id, &key, &[tag_access])?;
+        let url = format!("{}/v2/{name}/tags/list", base.trim_end_matches('/'));
+        let mut cursor = String::new();
+        loop {
+            let response = client::get(&url)
+                .token(&token)
+                .query([("n", "100"), ("last", cursor.as_str())])
+                .ensure_successful()
+                .await?;
+            let more = response.header("link").is_some();
+            let page: Tags = response.json()?;
+            let entries = page.tags.unwrap_or_default();
+            let next = entries.last().cloned();
+            tags.extend(entries);
+            if !more {
+                break;
+            }
+            let Some(next) = next.filter(|next| next != &cursor) else {
+                laravel::abort!(502)
+            };
+            cursor = next;
+        }
     }
-    Ok(inertia::render("registry/Repository", props! { name, tags }))
+    let (members, users_with_access) = if can_manage_access {
+        let rules = RegistryAccessRule::query().get().await?;
+        let users = User::query().order_by(User::name).get().await?;
+        let members = users
+            .iter()
+            .map(|member| MemberSummary {
+                id: member.id,
+                name: member.name.clone(),
+                email: member.email.clone(),
+            })
+            .collect::<Vec<_>>();
+        let users_with_access = users
+            .into_iter()
+            .filter_map(|member| {
+                let actions = granted_actions(member.id, &name, &rules);
+                let direct_rules = rules
+                    .iter()
+                    .filter(|rule| {
+                        rule.user_id == member.id
+                            && rule.resource_type == "repository"
+                            && rule.name_pattern == name
+                    })
+                    .collect::<Vec<_>>();
+                let direct_actions = ["pull", "push", "delete"]
+                    .into_iter()
+                    .filter(|action| {
+                        direct_rules.iter().any(|rule| {
+                            rule.actions.split(',').any(|granted| granted.trim() == *action)
+                        })
+                    })
+                    .map(str::to_owned)
+                    .collect();
+                (!actions.is_empty()).then_some(UserAccess {
+                    id: member.id,
+                    name: member.name,
+                    email: member.email,
+                    actions,
+                    direct_rule_id: direct_rules.first().map(|rule| rule.id),
+                    direct_actions,
+                })
+            })
+            .collect::<Vec<_>>();
+        (members, users_with_access)
+    } else {
+        (Vec::new(), Vec::new())
+    };
+    Ok(inertia::render(
+        "registry/Repository",
+        props! { name, tags, can_manage_access, can_view_tags, own_actions, members, users_with_access },
+    ))
+}
+
+fn granted_actions(user_id: u64, repository: &str, rules: &[RegistryAccessRule]) -> Vec<String> {
+    ["pull", "push", "delete"]
+        .into_iter()
+        .filter(|action| {
+            rules.iter().any(|rule| {
+                rule.user_id == user_id
+                    && rule.resource_type == "repository"
+                    && glob::Pattern::new(&rule.name_pattern)
+                        .is_ok_and(|pattern| pattern.matches(repository))
+                    && rule.actions.split(',').any(|granted| granted.trim() == *action)
+            })
+        })
+        .map(str::to_owned)
+        .collect()
 }
 
 pub async fn index(user: Authenticated<User>, config: Section<RegistryTokens>) -> laravel::Result<Page> {

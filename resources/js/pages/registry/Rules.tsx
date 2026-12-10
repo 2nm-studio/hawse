@@ -54,6 +54,10 @@ export default function Rules({ rules, users }: { rules: Rule[]; users: User[] }
                                     <TableBody>
                                         {rules.map((rule, index) => {
                                             const user = users.find((u) => u.id === rule.user_id);
+                                            const isRepository = !/[?*\[\]{}]/.test(rule.name_pattern);
+                                            const repositoryHref = isRepository
+                                                ? '/repositories/' + rule.name_pattern.split('/').map(encodeURIComponent).join('/')
+                                                : undefined;
                                             return (
                                                 <TableRow key={rule.id} index={index}>
                                                     <TableCell>
@@ -66,7 +70,7 @@ export default function Rules({ rules, users }: { rules: Rule[]; users: User[] }
                                                         </div>
                                                     </TableCell>
                                                     <TableCell className="text-center">
-                                                        <code className="rule-pattern-value inline-block max-w-[14rem] truncate">{rule.name_pattern}</code>
+                                                        <code className="rule-pattern-value inline-block max-w-[14rem] truncate" title={rule.name_pattern}>{repositoryHref ? <Link href={repositoryHref} aria-label={'Ouvrir le dépôt ' + rule.name_pattern} className="underline decoration-dotted underline-offset-2">{rule.name_pattern}</Link> : rule.name_pattern}</code>
                                                     </TableCell>
                                                     <TableCell className="text-center">
                                                         <RegistryRightsBadges actions={rule.actions} />

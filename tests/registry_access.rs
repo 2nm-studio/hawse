@@ -1,6 +1,7 @@
 use app::models::{RegistryAccessRule, User};
 use app::registry::{Access, authenticate, authorized_access};
 use base64::{Engine, engine::general_purpose::STANDARD};
+use laravel::http::client;
 use laravel::model::create;
 use laravel::testing::prelude::*;
 use spatie_permission::{HasRoles, PermissionRegistrar};
@@ -96,6 +97,67 @@ async fn repository_tags_require_pull_access(app: Application) -> laravel::Resul
     Ok(())
 }
 
+#[laravel::test]
+async fn push_only_users_can_check_their_rights_without_reading_tags(app: Application) -> laravel::Result<()> {
+    let user = User::factory().create().await?;
+    create!(RegistryAccessRule {
+        user_id: user.id,
+        resource_type: "repository",
+        name_pattern: "team/app",
+        actions: "push",
+    })
+    .await?;
+    app.get("/repositories/team/app")
+        .acting_as(&user)
+        .await
+        .assert_inertia()
+        .component("registry/Repository")
+        .equals("can_manage_access", false)
+        .equals("can_view_tags", false)
+        .equals("own_actions", serde_json::json!(["push"]))
+        .equals("tags", serde_json::json!([]))
+        .equals("users_with_access", serde_json::json!([]));
+    Ok(())
+}
+
+#[laravel::test(app = token_test_app)]
+async fn registry_managers_can_review_repository_access_without_personal_pull(app: Application) -> laravel::Result<()> {
+    let manager = User::factory().create().await?;
+    let member = User::factory().create().await?;
+    let registrar = laravel::resolve::<PermissionRegistrar>().await?;
+    let role = registrar.create_role("super-admin", "web", None).await?;
+    manager.assign_role(&role).await?;
+    create!(RegistryAccessRule {
+        user_id: member.id,
+        resource_type: "repository",
+        name_pattern: "team/*",
+        actions: "pull,push",
+    })
+    .await?;
+    let _http = client::fake().with(
+        "registry.test/v2/team/app/tags/list*",
+        serde_json::json!({ "tags": ["latest", "v1"] }),
+    );
+    app.get("/repositories/team/app")
+        .acting_as(&manager)
+        .await
+        .assert_inertia()
+        .component("registry/Repository")
+        .equals("can_manage_access", true)
+        .equals("can_view_tags", true)
+        .equals("own_actions", serde_json::json!([]))
+        .equals("tags", serde_json::json!(["latest", "v1"]))
+        .satisfies("users_with_access", |accesses: Vec<serde_json::Value>| {
+            accesses.iter().any(|access| {
+                access["id"] == serde_json::json!(member.id)
+                    && access["actions"] == serde_json::json!(["pull", "push"])
+            })
+        });
+    let path = std::env::temp_dir().join(format!("hawse-test-rsa-{}.pem", std::process::id()));
+    std::fs::remove_file(path)?;
+    Ok(())
+}
+
 #[laravel::test(app = token_test_app)]
 async fn token_endpoint_signs_only_the_granted_access(app: Application) -> laravel::Result<()> {
     let user = User::factory().create().await?;
@@ -108,7 +170,7 @@ async fn token_endpoint_signs_only_the_granted_access(app: Application) -> larav
     .await?;
     let credentials = STANDARD.encode(format!("{}:password", user.email));
     let response = app
-        .get("/v1/auth/?service=registry.test&scope=repository%3Ateam%2Fapp%3Apull%2Cpush")
+        .get("/v1/auth/?service=registry.test&scope=repository%3Ateam%2Fapp%3Apull%2Cpush%2Cdelete")
         .header("authorization", &format!("Basic {credentials}"))
         .await;
     response.assert_ok();
@@ -142,7 +204,15 @@ async fn administrators_manage_repository_rules(app: Application) -> laravel::Re
     let role = registrar.create_role("super-admin", "web", None).await?;
     admin.assign_role(&role).await?;
     app.get("/registry/rules").acting_as(&other).await.assert_forbidden();
-    app.get("/registry/rules").acting_as(&admin).await.assert_ok();
+    app.post("/registry/rules")
+        .acting_as(&other)
+        .form([
+            ("user_id", other.id.to_string().as_str()),
+            ("name_pattern", "team/*"),
+            ("actions", "pull"),
+        ])
+        .await
+        .assert_forbidden();
     app.post("/registry/rules")
         .acting_as(&admin)
         .form([
@@ -153,11 +223,23 @@ async fn administrators_manage_repository_rules(app: Application) -> laravel::Re
         .await
         .assert_redirect_to("/registry/rules");
     let rule = RegistryAccessRule::query().first().await?.expect("rule created");
+    app.get("/registry/rules")
+        .acting_as(&admin)
+        .await
+        .assert_inertia()
+        .component("registry/Rules")
+        .has_count("rules", 1)
+        .has_count("users", 2);
     let requested = Access::parse("repository:team/app:pull,push").unwrap();
     assert_eq!(
         authorized_access(other.id, &requested).await?.actions,
         vec!["pull", "push"]
     );
+    app.delete(&format!("/registry/rules/{}", rule.id))
+        .acting_as(&other)
+        .await
+        .assert_forbidden();
+    assert_eq!(RegistryAccessRule::query().first().await?.unwrap().id, rule.id);
     app.delete(&format!("/registry/rules/{}", rule.id))
         .acting_as(&admin)
         .await
@@ -204,7 +286,11 @@ async fn registry_access_is_limited_to_matching_user_and_repository(_app: Applic
     .await?;
     let requested = Access::parse("repository:team/app:pull,push").unwrap();
     assert_eq!(authorized_access(user.id, &requested).await?.actions, vec!["pull"]);
+    let all_actions = Access::parse("repository:team/app:pull,push,delete").unwrap();
+    assert_eq!(authorized_access(user.id, &all_actions).await?.actions, vec!["pull"]);
+    assert_eq!(authorized_access(other.id, &all_actions).await?.actions, vec!["push"]);
     let outside = Access::parse("repository:other/app:pull").unwrap();
     assert!(authorized_access(user.id, &outside).await?.actions.is_empty());
+    assert!(authorized_access(other.id, &outside).await?.actions.is_empty());
     Ok(())
 }

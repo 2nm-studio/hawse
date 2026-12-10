@@ -28,6 +28,7 @@ interface TabsContextValue {
   selectedIndex: number;
   idPrefix: string | undefined;
   activeLabel: boolean;
+  variant: "pill" | "underline";
 }
 
 const TabsContext = createContext<TabsContextValue | null>(null);
@@ -45,6 +46,8 @@ interface TabsProps extends Omit<HTMLAttributes<HTMLDivElement>, "onSelect"> {
   idPrefix?: string;
   /** When true, only the selected tab shows its text label. Requires icons on tabs. */
   activeLabel?: boolean;
+  /** Underline navigation for page sections; pill remains the default. */
+  variant?: "pill" | "underline";
   /** Pins the tabs to one step of the size ladder (default 36px, compact
    *  28px — see /docs/sizes). Omitted, they follow the surrounding
    *  SizeProvider. */
@@ -52,7 +55,7 @@ interface TabsProps extends Omit<HTMLAttributes<HTMLDivElement>, "onSelect"> {
 }
 
 const Tabs = forwardRef<HTMLDivElement, TabsProps>(
-  ({ children, selectedIndex, onSelect, idPrefix, activeLabel = false, size, className, ...props }, ref) => {
+  ({ children, selectedIndex, onSelect, idPrefix, activeLabel = false, variant = "pill", size, className, ...props }, ref) => {
     const containerRef = useRef<HTMLDivElement>(null);
     // Whether the pointer is over the list, for blur, which reads it at
     // the moment it runs.
@@ -146,7 +149,7 @@ const Tabs = forwardRef<HTMLDivElement, TabsProps>(
 
     const root = (
       <TabsContext.Provider
-        value={{ registerTab, hoveredIndex, selectedIndex, idPrefix, activeLabel }}
+        value={{ registerTab, hoveredIndex, selectedIndex, idPrefix, activeLabel, variant }}
       >
         {/* Root is merged into List via `render` so a single <div> is emitted,
             matching the previous DOM structure. Base UI owns role="tablist",
@@ -194,12 +197,13 @@ const Tabs = forwardRef<HTMLDivElement, TabsProps>(
                 // border box), so a plain max-w-full would clamp the list 8px
                 // too small and clip the first/last tab's ring.
                 "relative flex items-center gap-0.5 select-none overflow-x-auto max-w-[calc(100%_+_8px)] scrollbar-hide -mx-1 px-1 -my-1 py-1",
+                variant === "underline" && "border-b border-border gap-4",
                 className
               )}
               {...props}
             >
               {/* Selected pill */}
-              {selectedRect && (
+              {selectedRect && variant === "pill" && (
                 <motion.div
                   className={cn("absolute bg-active pointer-events-none", shape.bg)}
                   initial={false}
@@ -217,9 +221,18 @@ const Tabs = forwardRef<HTMLDivElement, TabsProps>(
                 />
               )}
 
+              {selectedRect && variant === "underline" && (
+                <motion.div
+                  className="absolute bottom-0 h-0.5 rounded-full bg-primary pointer-events-none"
+                  initial={false}
+                  animate={{ left: selectedRect.left, width: selectedRect.width, opacity: 1 }}
+                  transition={{ ...spring.moderate, opacity: { duration: 0.08 } }}
+                />
+              )}
+
               {/* Hover pill */}
               <AnimatePresence>
-                {hoverRect && !isHoveringSelected && (
+                {variant === "pill" && hoverRect && !isHoveringSelected && (
                   <motion.div
                     key={hoverRun}
                     className={cn("absolute bg-active pointer-events-none", shape.bg)}
@@ -309,7 +322,7 @@ const TabsItem = forwardRef<HTMLButtonElement, TabsItemProps>(
     }, []);
     const shape = useShape();
     const sizeClasses = useSize();
-    const { registerTab, hoveredIndex, selectedIndex, idPrefix, activeLabel } =
+    const { registerTab, hoveredIndex, selectedIndex, idPrefix, activeLabel, variant } =
       useTabs();
 
     useEffect(() => {
@@ -377,7 +390,7 @@ const TabsItem = forwardRef<HTMLButtonElement, TabsItemProps>(
           sizeClasses.control,
           sizeClasses.px,
           !collapseLabel && sizeClasses.gap,
-          shape.bg,
+          variant === "pill" ? shape.bg : "rounded-none",
           className
         )}
         {...props}

@@ -5,7 +5,7 @@ status: In Progress
 assignee:
   - '@codex'
 created_date: '2026-12-08T15:58:28Z'
-updated_date: '2026-12-08T20:23:17Z'
+updated_date: '2026-12-10T14:06:28Z'
 labels: []
 milestone: m-0
 dependencies: []
@@ -14,6 +14,9 @@ references:
   - resources/js/pages/auth/Account.tsx
   - resources/js/pages/registry/Catalog.tsx
   - src/routes/web.rs
+  - src/http/handlers/repositories.rs
+  - tests/registry_access.rs
+  - resources/js/pages/registry/Repository.tsx
 documentation:
   - doc-9
 modified_files:
@@ -146,8 +149,8 @@ modified_files:
   - resources/js/pages/auth/VerifyEmail.tsx
   - resources/js/pages/registry/Catalog.tsx
   - resources/js/pages/registry/Repository.tsx
-  - resources/js/pages/registry/Rules.tsx
   - skills-lock.json
+  - tests/registry_access.rs
 priority: high
 type: feature
 ordinal: 34000
@@ -166,7 +169,7 @@ Les pages actuelles partagent un panneau centré qui ne reflète pas le rôle ce
 - [ ] #3 Setup, connexion, vérification, acceptation d’invitation et erreurs ont des parcours distincts de la console.
 - [ ] #4 Accès, invitations, catalogue et dépôt réutilisent les pages Inertia avec props typées et données fixtures remplaçables.
 - [ ] #5 Les surfaces gouvernance, activité et copilote sont navigables et signalées comme aperçu quand elles n’ont pas encore de backend.
-- [ ] #6 Les parcours clés sont vérifiés visuellement dans le navigateur ; aucun test automatisé n’est ajouté ou exécuté.
+- [ ] #6 Les parcours de gestion des accès sont vérifiés dans le navigateur et par des tests automatisés sur les autorisations accordées et refusées.
 <!-- AC:END -->
 
 ## Implementation Plan

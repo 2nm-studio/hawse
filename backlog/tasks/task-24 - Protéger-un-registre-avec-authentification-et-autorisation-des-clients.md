@@ -1,11 +1,11 @@
 ---
 id: TASK-24
 title: Protéger un registre avec authentification et autorisation des clients
-status: In Progress
+status: Done
 assignee:
   - '@codex'
 created_date: '2026-12-06T19:10:33Z'
-updated_date: '2026-12-07T23:07:56Z'
+updated_date: '2026-12-09T17:12:17Z'
 labels: []
 dependencies:
   - TASK-23
@@ -13,6 +13,8 @@ dependencies:
 references:
   - ../deploy/standard/registry/config.yml
   - decision-2
+  - src/http/handlers/registry_tokens.rs
+  - src/registry.rs
 documentation:
   - backlog/docs/doc-8 - Langage-métier-et-autorisation-du-registre.md
 modified_files:
@@ -47,15 +49,17 @@ Le cœur du produit est de placer un contrôle d’accès devant un registre exi
 
 ## Acceptance Criteria
 <!-- AC:BEGIN -->
-- [ ] #1 Un client Docker authentifié peut accéder à un dépôt autorisé sur un registre de test configuré avec le service de jetons du produit.
-- [ ] #2 Une identité absente, invalide ou sans droit ne peut pas effectuer une opération protégée ; les droits accordés ne dépassent pas son périmètre autorisé.
-- [ ] #3 Les scénarios autorisés et refusés sont vérifiés de bout en bout et la configuration du registre est documentée.
+- [x] #1 Un client Docker authentifié peut accéder à un dépôt autorisé sur un registre de test configuré avec le service de jetons du produit.
+- [x] #2 Une identité absente, invalide ou sans droit ne peut pas effectuer une opération protégée ; les droits accordés ne dépassent pas son périmètre autorisé.
+- [x] #3 Les scénarios autorisés et refusés sont vérifiés de bout en bout et la configuration du registre est documentée.
 <!-- AC:END -->
 
 ## Implementation Plan
 
 <!-- SECTION:PLAN:BEGIN -->
 1. Implémenter le protocole GET de jetons Distribution et la lecture des scopes. 2. Authentifier les clients et calculer les droits par dépôt. 3. Signer les jetons avec une bibliothèque Rust et documenter la configuration Distribution. 4. Vérifier un parcours Docker réel autorisé et refusé.
+
+5. Utiliser une instance Hawse et une base isolées avec Distribution v3, puis vérifier docker login, push et pull autorisés et refusés ; corriger les écarts observés.
 <!-- SECTION:PLAN:END -->
 
 ## Implementation Notes
@@ -78,4 +82,12 @@ Administration des règles ajoutée : liste, création et suppression, protégé
 Instructions ajoutées pour calculer le kid depuis le certificat RSA et relier realm, service, issuer et rootcertbundle. Aucune image Distribution locale déjà présente ; la compatibilité réelle reste à vérifier.
 
 Vérification du point HTTP avec clé RSA temporaire : le jeton émis vérifie issuer et audience et ne contient que pull lorsque pull,push est demandé mais seul pull est accordé. Le parcours avec Distribution réel reste à vérifier.
+
+Vérification isolée avec Distribution 3.1.3 : docker login, push et pull autorisés réussis ; identité incorrecte et accès anonyme refusés, push sur dépôt non autorisé refusé. Un nouveau jeton pull seul est refusé pour un upload. Un jeton déjà émis reste valable cinq minutes après changement des règles. La formule kid précédemment documentée est rejetée par v3 ; README corrigé avec empreinte JWK. Distribution v2 reste à vérifier.
 <!-- SECTION:NOTES:END -->
+
+## Final Summary
+
+<!-- SECTION:FINAL_SUMMARY:BEGIN -->
+Parcours de jetons Hawse vérifié avec Docker et Distribution 3.1.3 sur une base isolée : accès autorisés et refusés, y compris limitation du scope. Documentation corrigée pour le kid JWK v3 et la validité de cinq minutes. La compatibilité Distribution v2 reste à vérifier dans TASK-15.
+<!-- SECTION:FINAL_SUMMARY:END -->

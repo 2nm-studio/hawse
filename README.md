@@ -27,7 +27,13 @@ Le service de jetons est exposé sur `/v1/auth/`. Un administrateur définit les
 depuis son compte ; un client utilise l’adresse et le mot de passe d’un compte vérifié.
 Configurez `REGISTRY_URL` (adresse du registre), `REGISTRY_TOKEN_SERVICE`, `REGISTRY_TOKEN_ISSUER`, `REGISTRY_TOKEN_KEY_ID` et
 `REGISTRY_TOKEN_PRIVATE_KEY_PATH`. La clé RSA privée doit être fournie séparément et rester
-hors de l’image. Pour calculer l’identifiant attendu par Distribution à partir du certificat :
+hors de l’image. Pour Distribution v3, calculez l’empreinte JWK du certificat avec Node.js :
+
+```sh
+node -e 'const c = require("node:crypto"), fs = require("node:fs"); const {e, kty, n} = c.createPublicKey(fs.readFileSync("registry-auth.crt")).export({format: "jwk"}); console.log(c.createHash("sha256").update(JSON.stringify({e, kty, n})).digest("base64url"))'
+```
+
+Pour Distribution v2, utilisez à la place l’identifiant libtrust :
 
 ```sh
 openssl x509 -in registry-auth.crt -pubkey -noout |
@@ -38,8 +44,10 @@ openssl x509 -in registry-auth.crt -pubkey -noout |
 
 Configurez Distribution avec `auth.token.realm` pointant vers l’URL HTTPS Hawse `/v1/auth/`,
 `service` et `issuer` identiques aux variables Hawse, et `rootcertbundle` pointant vers le
-certificat public correspondant à la clé privée. La compatibilité avec un registre réel reste
-à vérifier avant utilisation.
+certificat public correspondant à la clé privée. Montez la configuration sous
+`/etc/docker/registry/config.yml` pour v2 ou `/etc/distribution/config.yml` pour v3.
+Les jetons émis restent valides pendant cinq minutes : une modification des règles ne révoque
+pas les jetons déjà délivrés avant leur expiration.
 
 ## Tests
 

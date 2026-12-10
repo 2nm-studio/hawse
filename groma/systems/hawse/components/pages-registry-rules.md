@@ -5,10 +5,4 @@ status: stable
 groma:
   id: pages-registry-rules
   parent: hawse
-  code:
-    - scanner: react
-      file: resources/js/pages/registry/Rules.tsx
-    - scanner: typescript
-      file: resources/js/pages/registry/Rules.tsx
-      symbol: Rules
 ---

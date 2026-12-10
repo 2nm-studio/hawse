@@ -58,6 +58,9 @@ pub fn routes(route: &mut Router) {
                 .post("/registry/rules", registry_rules::store)
                 .middleware(RequireVerifiedEmail);
             route
+                .put("/registry/rules/{id}", registry_rules::update)
+                .middleware(RequireVerifiedEmail);
+            route
                 .delete("/registry/rules/{id}", registry_rules::destroy)
                 .middleware(RequireVerifiedEmail);
             route.post("/logout", sessions::destroy);
