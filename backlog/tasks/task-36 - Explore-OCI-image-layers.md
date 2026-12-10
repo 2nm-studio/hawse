@@ -4,7 +4,7 @@ title: Explore OCI image layers
 status: Done
 assignee: []
 created_date: '2026-12-10T21:18:37Z'
-updated_date: '2026-12-10T23:46:04Z'
+updated_date: '2026-12-10T23:47:21Z'
 labels: []
 dependencies: []
 references:
@@ -62,10 +62,12 @@ Verification de la version élargie: bun run test --test registry_access passed 
 Dernier retour UI : le paragraphe explicatif redondant a été supprimé, et un espacement supérieur de 8 px a été ajouté aux badges Système et architecture. npm run types:check et bun run test --test registry_access passent (10/10). La vérification visuelle finale n’a pas pu être faite : l’accès à Google Chrome n’a pas été approuvé.
 
 Complément UI: suppression du paragraphe explicatif redondant; l’intitulé « Version du schéma (distincte de l’API Registry) » garde la distinction explicite dans la fiche. Ajout de mt-2 (8 px) au groupe de badges Système/architecture. Validation après ces retouches: bun run types:check passed, bun run test --test registry_access passed (10/10), git diff --check passed. CUA indisponible pour une capture manuelle.
+
+Vérification visuelle finale confirmée par le développeur après rechargement de la page : l’espacement des badges est correct.
 <!-- SECTION:NOTES:END -->
 
 ## Final Summary
 
 <!-- SECTION:FINAL_SUMMARY:BEGIN -->
-L’inspecteur reconnaît les manifests Docker/OCI, indexes et artifacts, affiche descripteurs et métadonnées de plateforme, et ouvre les manifests enfants par digest, y compris les indexes imbriqués. Les media types inconnus valides restent explorables; les erreurs sont différenciées. La page identifie le schéma comme distinct de l’API Registry et espace les badges système/architecture. Vérifié par 10 tests d’accès, le typecheck et git diff --check; vérification visuelle CUA indisponible.
+L’inspecteur reconnaît les manifests Docker/OCI, indexes et artifacts, affiche leurs descripteurs et métadonnées de plateforme, et ouvre les manifests enfants, y compris les indexes imbriqués. Les media types inconnus valides restent explorables et les erreurs sont différenciées. La page distingue schéma et API Registry et espace les badges système/architecture. Vérifié par le typecheck, 10 tests registry_access et la confirmation visuelle du développeur après rechargement.
 <!-- SECTION:FINAL_SUMMARY:END -->
